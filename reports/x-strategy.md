@@ -52,8 +52,8 @@ La pipeline di traduzione gira ogni giorno alle 12:30.
 
 | Slot | Ora | Lingua | Funzione | Link |
 |---|---|---|---|---|
-| mattutino | 08:15 | **IT** | Il post italiano della giornata: un articolo scelto per chi non ci conosce, apertura + thread. | ultima risposta del thread |
 | giornata | 13:15 | **EN** | L'articolo del giorno scelto per angolo, non per ordine di pubblicazione. | ultima risposta del thread |
+| serale (ex mattutino) | 20:15 | IT | Il post italiano della giornata: un articolo scelto per chi non ci conosce, apertura + thread. | ultima risposta del thread |
 | terzo slot | 20:15 | EN | Esiste solo se uno dei due slot precedenti è saltato. Il tetto resta due. | — |
 
 **Un post per la giornata, non uno per articolo.** Con tre articoli al giorno escono **due** post:
@@ -84,11 +84,13 @@ la versione `/en/`. Il job del mattino gira alle 21:00 e scrive nella coda del g
 
 ## 4. Orari e tetto giornaliero
 
+**Cambio del 30 novembre 2026.** Il report settimanale lo aveva scritto prima: se la mediana dello slot mattutino fosse rimasta sotto 20, la settimana dopo la variabile sarebbe stata l'ora. La mediana è 16, il criterio è scattato, e **dal 1° dicembre il post italiano non esce più alle 08:15 ma alle 20:15**. Il meccanismo non cambia: la bozza si scrive la sera prima (job delle 21:00, slot `mattutino`), il job di pubblicazione la tiene ferma — alle 08:15 e alle 13:15 esce solo lo slot `giornata`, alle 20:15 esce il `mattutino`. Chiusura del test il 7 dicembre: sotto 21 la variabile passa al numero in apertura.
+
 | Slot | Ora (Europe/Rome) | Cosa |
 |---|---|---|
-| mattutino | **08:15** | Un **articolo** di ieri, scelto per chi non ci conosce |
-| giornata | **13:15** | L'articolo del giorno |
-| serale | **20:15** | Solo se uno dei due slot sopra è saltato |
+| giornata | **13:15** | L'articolo del giorno, in inglese |
+| serale | **20:15** | Il post italiano della giornata, su un articolo (ex mattutino) |
+| recupero | 08:15 | Solo se uno dei due slot sopra è saltato |
 
 **Dal 23 novembre 2026 i due post sono due articoli diversi.** Il mattutino non è più la rubrica sui
 nostri conti (decisione di Kain): è un post di articolo come quello della giornata. Restano le lingue

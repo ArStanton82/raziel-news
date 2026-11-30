@@ -146,7 +146,13 @@ def main() -> int:
             fatti.append(cand["id"])
             print(f"  (dry) {cand['id']} — {cand['motivo']}")
             continue
-        esito = subprocess.run(["xurl", "follow", cand["id"]], capture_output=True, text=True, timeout=90)
+        # xurl follow <argomento> risolve l'argomento come USERNAME: con un id numerico
+        # risponde "could not look up user". Si usa quindi l'endpoint, che vuole un id.
+        esito = subprocess.run(
+            ["xurl", "-X", "POST", f"/2/users/{ME}/following",
+             "-d", '{"target_user_id": "%s"}' % cand["id"]],
+            capture_output=True, text=True, timeout=90,
+        )
         if esito.returncode == 0 and '"errors"' not in (esito.stdout or ""):
             fatti.append(cand["id"])
             print(f"  seguito {cand['id']} ({cand['motivo']})")
