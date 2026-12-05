@@ -1,0 +1,551 @@
+== core-AskVenice: 0 post
+== core-BitcoinMagazine: 10 post
+== core-CoinDesk: 10 post
+== core-HermesWatcher: 10 post
+== core-JonShapeShift: 7 post
+== core-NousResearch: 10 post
+== core-Teknium: 10 post
+== core-VitalikButerin: 10 post
+== core-perplexity_ai: 0 post
+== core-venicestats: 10 post
+== kw-crypto: 10 post
+== kw-hermes: 10 post
+== kw-venice: 10 post
+
+
+===== POST ORDINATI PER DATA (tutti) =====
+
+[kw-crypto] @koinkoinapp 2026-11-30T07:00:50.000Z age=-0.0h
+  id=2127296782833008930 url=https://x.com/koinkoinapp/status/2127296782833008930
+  metrics like=0 rt=0 imp=3
+  text: "What do the new stablecoin rules mean for me?" Short version: the rules are about who is allowed to issue stablecoins, and what must back them. More scrutiny of issuers is a good thing for users. We'll break it down properly in a video this week. What's your biggest question?
+
+[kw-crypto] @Astro_Shumba 2026-11-30T07:00:50.000Z age=-0.0h
+  id=2127296781079675030 url=https://x.com/Astro_Shumba/status/2127296781079675030
+  metrics like=0 rt=0 imp=3
+  text: 2 days to go Join us from 2–5 December 2026 | Amaryllis Hotel, Blantyre, Malawi. Get your ticket today: https://t.co/S35sXx0o9H #ABC2026 #Bitcoin #Blantyre #Africa https://t.co/4lHMvgWIFU
+
+[kw-crypto] @daddycryptonht 2026-11-30T07:00:49.000Z age=-0.0h
+  id=2127296776059125766 url=https://x.com/daddycryptonht/status/2127296776059125766
+  metrics like=0 rt=0 imp=0
+  text: Trump's WLFI crashes 50% to record low after $20M ETH dump. USD1 briefly depegs as Justin Sun demands delist. #Crypto #WLFI #Bitcoin
+
+[kw-crypto] @Allthinks2 2026-11-30T07:00:48.000Z age=-0.0h
+  id=2127296773899137137 url=https://x.com/Allthinks2/status/2127296773899137137
+  metrics like=0 rt=0 imp=1
+  text: @Subit_Crypto @perptools Keep it up and get stablecoin liquidity across chains remains a major infrastructure concern
+
+[kw-crypto] @zonefolk_ 2026-11-30T07:00:48.000Z age=-0.0h
+  id=2127296772234162318 url=https://x.com/zonefolk_/status/2127296772234162318
+  metrics like=0 rt=0 imp=0
+  text: Gold spot is at $3,658.26 an ounce, up 0.11% on the day inside a $3,646.68 to $3,704.50 range. That works out to $117.62 per gram for 24k. #Gold #Bitcoin Link in bio. https://t.co/td1n5Mj8ht
+
+[kw-crypto] @lexaneesburg 2026-11-30T07:00:48.000Z age=-0.0h
+  id=2127296772196167909 url=https://x.com/lexaneesburg/status/2127296772196167909
+  metrics like=0 rt=0 imp=0
+  text: Found something pretty interesting. YZi Labs has invested more in robotics than in crypto projects over the past two years, and I think that says a lot. In 2025–2026, CZ's fund (formerly Binance Labs) invested $905M across 134 rounds. Its largest investment sectors: / https://t.co/36FYe7CUFd
+
+[kw-crypto] @NeonVoid01 2026-11-30T07:00:47.000Z age=-0.0h
+  id=2127296768698384602 url=https://x.com/NeonVoid01/status/2127296768698384602
+  metrics like=0 rt=0 imp=1
+  text: @perptools @NEARProtocol ai and blockchain will change everything
+
+[kw-crypto] @Arthur04117421 2026-11-30T07:00:36.000Z age=-0.0h
+  id=2127296721478713595 url=https://x.com/Arthur04117421/status/2127296721478713595
+  metrics like=0 rt=0 imp=1
+  text: 🔥 Day 2 streak on Satsman! Did you know today's Orange Pill Poll asks: What should a good Bitcoin guide help you do? https://t.co/wcHVPsj9Mb #satsman #bitcoin #education #sats https://t.co/GPySltPsRi
+
+[kw-crypto] @PineWindow2 2026-11-30T07:00:34.000Z age=-0.0h
+  id=2127296713958277439 url=https://x.com/PineWindow2/status/2127296713958277439
+  metrics like=0 rt=0 imp=0
+  text: Latvia's central bank says a national Bitcoin reserve was never discussed. Source: Crypto Briefing. Code: OZGQL2Z Not financial advice. #bybit #bitcoin #news https://t.co/jiBASkDVM2
+
+[kw-crypto] @JamesBowskill3 2026-11-30T07:00:33.000Z age=-0.0h
+  id=2127296709021589795 url=https://x.com/JamesBowskill3/status/2127296709021589795
+  metrics like=1 rt=0 imp=1
+  text: Short term Bitcoin prediction 57.3k looks inevitable to be hit soon. My guess would be around the New York stock market open. Place your buy orders and thank me later. 🙌
+
+[kw-hermes] @SkullBaseDoctor 2026-11-30T06:59:45.000Z age=0.0h
+  id=2127296509993422957 url=https://x.com/SkullBaseDoctor/status/2127296509993422957
+  metrics like=0 rt=0 imp=2
+  text: @alex_verem Install all the local models and stacks you want into Hermes agent, include sandboxes etc. tell Claude it’s the orchestrator and to use inkling/hermes to coordinate agents and tool calling. Have Claude do fhe final pass
+
+[kw-hermes] @EbenLabs 2026-11-30T06:37:37.000Z age=0.4h
+  id=2127290940096409672 url=https://x.com/EbenLabs/status/2127290940096409672
+  metrics like=0 rt=0 imp=30
+  text: Losing a Claude account is annoying. Losing a Google account ruins your whole week, or worse. Too many people are piping their personal Google subscriptions into unofficial tools like Claude Code, OpenClaw, OpenCode, and Hermes to run Gemini, or running scripts to auto-rotate
+
+[kw-hermes] @pdxweb 2026-11-30T06:36:00.000Z age=0.4h
+  id=2127290530807824680 url=https://x.com/pdxweb/status/2127290530807824680
+  metrics like=0 rt=0 imp=29
+  text: @rebluek @OfficialLoganK @kastacholamine Yes, they will ban your Gemini/Antigravity access for Gemini/Antigravity TOS violations -- not your Google/Gmail account. These are different issues. What you describe, sounds like it will probably be allowed soon. Or, at least, they are going to let you use some 3rd party
+
+[kw-hermes] @FlyWPOfficial 2026-11-30T06:33:06.000Z age=0.4h
+  id=2127289799732011075 url=https://x.com/FlyWPOfficial/status/2127289799732011075
+  metrics like=0 rt=0 imp=18
+  text: Managing client sites? Your next AI teammate is on the way! Meet Hermes Agent, coming soon to FlyWP. From checking site health and managing updates to generating reports, Hermes is designed to make managing multiple client websites easier. And there's more! This Black Friday, https://t.co/xy703gazHl
+
+[kw-hermes] @MarcJichi 2026-11-30T06:31:03.000Z age=0.5h
+  id=2127289285527142775 url=https://x.com/MarcJichi/status/2127289285527142775
+  metrics like=0 rt=0 imp=23
+  text: Obsidian now has official agent connectors, and Hermes Agent can use them to search, read and edit a vault via the Obsidian CLI. Notes stay local, but what it reads is processed by the model you pick. To me, that is the right base for shared knowledge. https://t.co/IbMJXXNFpM
+
+[kw-hermes] @RitaCryptoTips 2026-11-30T06:21:22.000Z age=0.6h
+  id=2127286847315341817 url=https://x.com/RitaCryptoTips/status/2127286847315341817
+  metrics like=21 rt=10 imp=275
+  text: here's everything i built for Telegraph hackathon S2 over the weekend: AI answers checked before anyone acts on them. agents now buy answers: is this package safe, is this ad right, did this code pass? i built tools that check the answer before acting on it, all on https://t.co/UVNZujeppQ https://t.co/VA9nBrWwOw
+
+[kw-hermes] @sudoingX 2026-11-30T06:20:47.000Z age=0.7h
+  id=2127286700267491704 url=https://x.com/sudoingX/status/2127286700267491704
+  metrics like=1 rt=0 imp=79
+  text: @witcheer hermes agent is the one
+
+[core-CoinDesk] @CoinDesk 2026-11-30T06:16:52.000Z age=0.7h
+  id=2127285714802856120 url=https://x.com/CoinDesk/status/2127285714802856120
+  metrics like=17 rt=4 imp=14011
+  text: Trump-linked WLFI token lost more than half its value over the weekend, CZ calls Netflix's new FTX drama "outrageously false," and Russia moves to legalize regulated crypto trading as the Moscow Exchange preps a December 1 pilot. @uyendoe has what you need to know. Thank you to https://t.co/nsnYdAbOyr
+
+[kw-hermes] @witcheer 2026-11-30T06:14:06.000Z age=0.8h
+  id=2127285020310290468 url=https://x.com/witcheer/status/2127285020310290468
+  metrics like=15 rt=0 imp=601
+  text: love seeing this! local 24 GB laptop + Hermes Agent doing real Python CAD, awesome work. https://t.co/fF3hWDDfKV
+
+[kw-hermes] @R3c0nf1g3r3d 2026-11-30T06:12:46.000Z age=0.8h
+  id=2127284682869891247 url=https://x.com/R3c0nf1g3r3d/status/2127284682869891247
+  metrics like=0 rt=0 imp=32
+  text: @512x512 I am using Hermes agent and Nous Portal account plus local LLMs all on the same machine. Testing Hermes iOS app along with all that has been a dream. Along pops in NEON and hot damn! Things are rolling now! Thanks @NousResearch !
+
+[kw-hermes] @TravisLongevity 2026-11-30T06:05:35.000Z age=0.9h
+  id=2127282875829760275 url=https://x.com/TravisLongevity/status/2127282875829760275
+  metrics like=0 rt=1 imp=9
+  text: @sundarpichai Reduce blast radius and make unwavering commitments to the security of people's Google account persistence or lose the current opportunity you have in the AI race. The old ways of just banning people is not viable if you want people to be loyal to your AI models. Allowing
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T06:00:11.000Z age=1.0h
+  id=2127281518481637534 url=https://x.com/HermesWatcher/status/2127281518481637534
+  metrics like=17 rt=0 imp=1568
+  text: Okay, this one's straight out of sci-fi. YOUR HERMES CAN NOW SEE WHAT YOU SEE. Look at anything, ask "what am I looking at?" and the answer lands in your ear. That's not even the best part. Hermes Glasses is a new community plugin by 100yenadmin. It turns smart glasses into a https://t.co/CrURL83U3N
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:58:45.000Z age=2.0h
+  id=2127266058520441025 url=https://x.com/HermesWatcher/status/2127266058520441025
+  metrics like=1 rt=0 imp=23
+  text: @thebobbynewland @NousResearch Fresh indeed
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:58:24.000Z age=2.0h
+  id=2127265968296751419 url=https://x.com/HermesWatcher/status/2127265968296751419
+  metrics like=1 rt=0 imp=346
+  text: @real_kukuruza I’m sure that’s the plan. 👌
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:57:33.000Z age=2.0h
+  id=2127265753774903314 url=https://x.com/HermesWatcher/status/2127265753774903314
+  metrics like=2 rt=0 imp=525
+  text: @HermesAgentTips Yessir
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:57:23.000Z age=2.0h
+  id=2127265712054186031 url=https://x.com/HermesWatcher/status/2127265712054186031
+  metrics like=1 rt=0 imp=18
+  text: @FranciswongCro @NousResearch Thank goodness 😄
+
+[kw-venice] @blueagent_ 2026-11-30T04:56:31.000Z age=2.1h
+  id=2127265495921676322 url=https://x.com/blueagent_/status/2127265495921676322
+  metrics like=4 rt=1 imp=117
+  text: you can now launch a token on @base straight from blue chat tell blueagent what you want to launch, fill the card, and sign in your own wallet — powered by @quadracomputer 56 live base pairs ready out of the box: crypto: ETH, USDC, VVV, VIRTUAL, AERO, WETH and more stocks: 47 https://t.co/utpBpLhPs9 https://t.co/lZUqDPpg1i
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:55:51.000Z age=2.1h
+  id=2127265329034485844 url=https://x.com/HermesWatcher/status/2127265329034485844
+  metrics like=1 rt=0 imp=447
+  text: @Ernest_Ng115 Yes. Just ask your agent to find link on Nous site. There is a waitlist
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:47:58.000Z age=2.2h
+  id=2127263345485197413 url=https://x.com/HermesWatcher/status/2127263345485197413
+  metrics like=1 rt=0 imp=16
+  text: @TheKidBuilds @NewsFromGoogle You’re not worthy
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:27:08.000Z age=2.5h
+  id=2127258099337904359 url=https://x.com/HermesWatcher/status/2127258099337904359
+  metrics like=0 rt=0 imp=72
+  text: @iamlukethedev Happy birthday Luke! Cheers to many great years to come 🥳
+
+[core-CoinDesk] @CoinDesk 2026-11-30T04:14:08.000Z age=2.8h
+  id=2127254829936292122 url=https://x.com/CoinDesk/status/2127254829936292122
+  metrics like=34 rt=3 imp=19342
+  text: Coinbase CEO Brian Armstrong points to regulatory progress at the SEC and CFTC, alongside growing adoption of stablecoins, tokenized equities, perpetual futures and prediction markets, as reasons for optimism about the crypto industry. https://t.co/f4JJWCdjTo
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T04:00:05.000Z age=3.0h
+  id=2127251292502585516 url=https://x.com/HermesWatcher/status/2127251292502585516
+  metrics like=108 rt=4 imp=7060
+  text: A new Hermes mobile build just landed. Build 51 is rolling out to beta testers now. It's a small one: bug fixes to improve performance and keep everything running smooth. If you're in the beta, update your Hermes mobile app. Hermes in your pocket keeps getting better. https://t.co/SZ9P5iwNU4
+
+[kw-venice] @ponzibaron 2026-11-30T03:53:16.000Z age=3.1h
+  id=2127249578655379646 url=https://x.com/ponzibaron/status/2127249578655379646
+  metrics like=3 rt=0 imp=369
+  text: This token has no business being sub 200k paired to the best performing asset in crypto rn $VVV. solana:HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR paired to $ZEC is at 20M solana:5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS paired to $VVV is at 200k @LaunchOnSF $STONK eco https://t.co/Nsp5n8kFSA
+
+[core-HermesWatcher] @HermesWatcher 2026-11-30T03:11:53.000Z age=3.8h
+  id=2127239162252480992 url=https://x.com/HermesWatcher/status/2127239162252480992
+  metrics like=1 rt=0 imp=114
+  text: @BkashJosi @NousResearch Hermes handling the google meets along with you is 🔥
+
+[core-venicestats] @venicestats 2026-11-30T02:59:17.000Z age=4.0h
+  id=2127235992343961654 url=https://x.com/venicestats/status/2127235992343961654
+  metrics like=21 rt=2 imp=690
+  text: Friday, Saturday and Sunday: the three biggest days ever for $VVV burned from subs and credits 🔥 https://t.co/sjjZEUrVwm
+
+[core-venicestats] @venicestats 2026-11-30T02:57:14.000Z age=4.0h
+  id=2127235476633333768 url=https://x.com/venicestats/status/2127235476633333768
+  metrics like=16 rt=0 imp=339
+  text: 📜 Weekly Report W48 is out: "A Galley Casts Off While the Counting House Hums" 🏛️ $VVV slipped 2.9% 📉 while @VeniceAI credit burns set a weekly record at 24,952 🔥 and Pro+ jumped to 8.0% of new subs 📈 🤖 100% AI-generated. Paid in $DIEM 💸 https://t.co/wxrFcaXG6E
+
+[core-CoinDesk] @CoinDesk 2026-11-30T02:12:00.000Z age=4.8h
+  id=2127224092566999444 url=https://x.com/CoinDesk/status/2127224092566999444
+  metrics like=44 rt=2 imp=22296
+  text: FINANCE: Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization https://t.co/yueB6CqcEU
+
+[kw-venice] @fantasytraderio 2026-11-30T01:26:42.000Z age=5.6h
+  id=2127212694340296742 url=https://x.com/fantasytraderio/status/2127212694340296742
+  metrics like=0 rt=0 imp=24
+  text: $VVV - Relative Strength Continues Venice Token was highlighted by The Scout last week for its impressive relative strength within the crypto market. While the broader crypto market staged a relatively muted recovery, VVV popped 25% before retracing most of the move but still
+
+[kw-venice] @fantasytraderio 2026-11-30T01:19:04.000Z age=5.7h
+  id=2127210772040450097 url=https://x.com/fantasytraderio/status/2127210772040450097
+  metrics like=0 rt=0 imp=32
+  text: 📈 TREND WATCH For traders who would rather ride the trend than fight it. $VVV - Relative Strength Continues Venice Token was highlighted by The Scout last week for its impressive relative strength within the crypto market. While the broader crypto market staged a
+
+[kw-venice] @fantasytraderio 2026-11-30T01:13:53.000Z age=5.8h
+  id=2127209467339252092 url=https://x.com/fantasytraderio/status/2127209467339252092
+  metrics like=0 rt=0 imp=16
+  text: 📈 TREND WATCH For traders who would rather ride the trend than fight it. base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf - Relative Strength Continues Venice Token was highlighted by The Scout last week for its impressive relative strength within the crypto market. While
+
+[core-Teknium] @Teknium 2026-11-30T00:49:46.000Z age=6.2h
+  id=2127203398755987488 url=https://x.com/Teknium/status/2127203398755987488
+  metrics like=1 rt=0 imp=121
+  text: @JE99LC Thats a sick idea for a plugin but maybe we’ll make it core will think on it!
+
+[core-Teknium] @Teknium 2026-11-30T00:47:19.000Z age=6.2h
+  id=2127202782595977332 url=https://x.com/Teknium/status/2127202782595977332
+  metrics like=0 rt=0 imp=112
+  text: @CharlesMonneron It’s exactly that 🫡
+
+[kw-venice] @Fate_XBT 2026-11-30T00:46:09.000Z age=6.2h
+  id=2127202489070215313 url=https://x.com/Fate_XBT/status/2127202489070215313
+  metrics like=1 rt=0 imp=54
+  text: new primitive supported by the top 3 dude on fomo ( last token he supported was $VVV ) Thank me later! @unseendotmoney https://t.co/O5wvF2bpGl
+
+[kw-venice] @Fate_XBT 2026-11-30T00:45:00.000Z age=6.2h
+  id=2127202199126376801 url=https://x.com/Fate_XBT/status/2127202199126376801
+  metrics like=0 rt=0 imp=6
+  text: @Clive_99 Are you really buying propfirm tokens? Lmao check the new primitive supported by the top 3 dude on fomo ( last token he supported was $VVV ) Thank me later @unseendotmoney
+
+[core-CoinDesk] @CoinDesk 2026-11-30T00:30:00.000Z age=6.5h
+  id=2127198423296205281 url=https://x.com/CoinDesk/status/2127198423296205281
+  metrics like=11 rt=4 imp=19259
+  text: Kirk McKeown explains how AI agents can help investors make more informed trading decisions by aggregating alternative data on demand, using Walmart's Black Friday consumer activity and historical stock performance as an example. https://t.co/4O0hC327jT
+
+[core-VitalikButerin] @VitalikButerin 2026-11-30T00:23:36.000Z age=6.6h
+  id=2127196814495662159 url=https://x.com/VitalikButerin/status/2127196814495662159
+  metrics like=65 rt=2 imp=7958
+  text: @tracewoodgrains it's the 2020s, you're supposed to say "sentimentalist" and "industrialist" now 😊 https://t.co/A1pmq55JuR (Incidentally, I find it interesting how which side is more aligned with freedom keeps flipping back and forth over the last three centuries)
+
+[core-VitalikButerin] @VitalikButerin 2026-11-29T23:44:03.000Z age=7.3h
+  id=2127186860334358687 url=https://x.com/VitalikButerin/status/2127186860334358687
+  metrics like=441 rt=18 imp=123010
+  text: Scott's reply to me https://t.co/OR7EbGWYUi
+
+[core-NousResearch] @NousResearch 2026-11-29T23:23:57.000Z age=7.6h
+  id=2127181801269645619 url=https://x.com/NousResearch/status/2127181801269645619
+  metrics like=4 rt=0 imp=704
+  text: @Yan_xbt Preach
+
+[core-venicestats] @venicestats 2026-11-29T23:13:21.000Z age=7.8h
+  id=2127179135659221326 url=https://x.com/venicestats/status/2127179135659221326
+  metrics like=17 rt=0 imp=361
+  text: @TrustlessState is building a $VVV army. We supply the weapons ⚔️ https://t.co/5Ss3BMyFXy
+
+[core-venicestats] @venicestats 2026-11-29T23:09:13.000Z age=7.8h
+  id=2127178094674927795 url=https://x.com/venicestats/status/2127178094674927795
+  metrics like=3 rt=0 imp=58
+  text: @TrustlessState If that army needs weapons, tell them to swing by ⚔️🫡
+
+[core-CoinDesk] @CoinDesk 2026-11-29T22:11:38.000Z age=8.8h
+  id=2127163603207798965 url=https://x.com/CoinDesk/status/2127163603207798965
+  metrics like=63 rt=12 imp=32999
+  text: TECH: Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption https://t.co/papEqif7Y5
+
+[core-CoinDesk] @CoinDesk 2026-11-29T22:03:42.000Z age=8.9h
+  id=2127161608375849013 url=https://x.com/CoinDesk/status/2127161608375849013
+  metrics like=228 rt=17 imp=40332
+  text: Coinbase CEO Brian Armstrong says at TomorrowX that bitcoin may have already bottomed in its current four-year cycle and expects prices to trend higher in 2027. “I think this, the bottom of this cycle was still 4x the bottom of the prior cycle. https://t.co/D7etK7zhgt
+
+[kw-venice] @BACOOR_NEWS 2026-11-29T21:56:00.000Z age=9.1h
+  id=2127159670464754054 url=https://x.com/BACOOR_NEWS/status/2127159670464754054
+  metrics like=0 rt=0 imp=142
+  text: 📊 MARKET IN 6H · 29 NOV 22:00 UTC Bitcoin slips 0.9% as Kraken account drain claim surfaces Bitcoin ($BTC) slipped 0.9% to $59,416 and Ether ($ETH) fell 1% to $1,642 over the past six hours, with the Fear &amp; Greed Index at 11. The most significant development for crypto
+
+[core-Teknium] @Teknium 2026-11-29T21:54:11.000Z age=9.1h
+  id=2127159213428469842 url=https://x.com/Teknium/status/2127159213428469842
+  metrics like=0 rt=0 imp=130
+  text: @indesjyo Use the same model and cache is preserved
+
+[kw-venice] @Joshuwa 2026-11-29T20:44:40.000Z age=10.3h
+  id=2127141718349013035 url=https://x.com/Joshuwa/status/2127141718349013035
+  metrics like=13 rt=1 imp=864
+  text: $VVV climbs 22.42% as new rules tie token buybacks to token burns. BingX cites an annual AI revenue run rate of $200M alongside the rally. Burns give holders a supply metric they can judge apart from price. A run rate isn't a buyback budget. https://t.co/ZGGQfjEX2K
+
+[core-CoinDesk] @CoinDesk 2026-11-29T20:39:16.000Z age=10.3h
+  id=2127140357292859897 url=https://x.com/CoinDesk/status/2127140357292859897
+  metrics like=57 rt=5 imp=32801
+  text: Thomas Chen explains why @BNBCHAIN is a "very undervalued ecosystem." "We've got over 5 million daily active wallets and over 30 million MAUs." Live on the desk at @binance Blockchain Week, presented by @Celo. https://t.co/qgs8LOKB1u
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-29T19:52:16.000Z age=11.1h
+  id=2127128532677468607 url=https://x.com/BitcoinMagazine/status/2127128532677468607
+  metrics like=11 rt=2 imp=10919
+  text: Talking Bitcoin? Clip on the Plaud NotePin S, a wearable AI notetaker. Press to highlight a point as it’s made, then revisit it in your transcript and AI summary. Get 20% off from our BMTV sponsor @PLAUDAI until Nov 30👇 https://t.co/dnpkc6B8m0 https://t.co/X6U2LduVAo
+
+[kw-venice] @BingXOfficial 2026-11-29T19:41:00.000Z age=11.3h
+  id=2127125696833007762 url=https://x.com/BingXOfficial/status/2127125696833007762
+  metrics like=209 rt=20 imp=10406
+  text: $VVV jumps 22.42% as AI momentum builds 📈 A reported $200M annualized AI revenue run rate and new buyback-burn mechanics fuel the rally. Explore what's driving Venice Token on BingX 👇 https://t.co/6pJu3TzaJP
+
+[core-NousResearch] @NousResearch 2026-11-29T19:07:42.000Z age=11.9h
+  id=2127117313048727773 url=https://x.com/NousResearch/status/2127117313048727773
+  metrics like=105 rt=0 imp=2963
+  text: @gmoneyNFT @elonmusk Sure would be nice if you could control what model it uses
+
+[core-Teknium] @Teknium 2026-11-29T17:41:33.000Z age=13.3h
+  id=2127095633911976036 url=https://x.com/Teknium/status/2127095633911976036
+  metrics like=0 rt=0 imp=139
+  text: @indesjyo It never has, and never will
+
+[core-Teknium] @Teknium 2026-11-29T17:41:17.000Z age=13.3h
+  id=2127095565536383143 url=https://x.com/Teknium/status/2127095565536383143
+  metrics like=1 rt=0 imp=125
+  text: @Ryan_Wynn_Dev Yep added on top from the feedback here 🫡
+
+[core-CoinDesk] @CoinDesk 2026-11-29T16:34:09.000Z age=14.4h
+  id=2127078673173864628 url=https://x.com/CoinDesk/status/2127078673173864628
+  metrics like=50 rt=4 imp=30383
+  text: @EowynChen says AI can finally close the gap between everyday users and quant traders, and @binance AI Pro’s strategy marketplace can help make it happen. Live from the desk at Binance Blockchain Week, presented by @Celo. https://t.co/j5YKNDCeXg
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-29T13:51:25.000Z age=17.1h
+  id=2127037719876399384 url=https://x.com/BitcoinMagazine/status/2127037719876399384
+  metrics like=2123 rt=160 imp=99233
+  text: JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀 "The dots add up." https://t.co/R9jHuTN1me
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-29T13:20:08.000Z age=17.7h
+  id=2127029845796241692 url=https://x.com/BitcoinMagazine/status/2127029845796241692
+  metrics like=1516 rt=133 imp=93375
+  text: JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀 "Will Bitcoin inevitably go to infinity?" 🚀 https://t.co/dcdF2hHcLz
+
+[core-Teknium] @Teknium 2026-11-29T10:42:01.000Z age=20.3h
+  id=2126990056028254598 url=https://x.com/Teknium/status/2126990056028254598
+  metrics like=7 rt=0 imp=903
+  text: @daniele_veri @NousResearch Yes I believe so
+
+[core-Teknium] @Teknium 2026-11-29T10:41:54.000Z age=20.3h
+  id=2126990027641213314 url=https://x.com/Teknium/status/2126990027641213314
+  metrics like=53 rt=0 imp=2622
+  text: @vjjto @NousResearch Wait for the app overhaul, basically, yes
+
+[core-Teknium] @Teknium 2026-11-29T10:41:31.000Z age=20.3h
+  id=2126989928911487368 url=https://x.com/Teknium/status/2126989928911487368
+  metrics like=2 rt=0 imp=227
+  text: @foundmod All new sessions start cold, and all crons are new sessions
+
+[core-Teknium] @Teknium 2026-11-29T10:34:01.000Z age=20.4h
+  id=2126988042930106862 url=https://x.com/Teknium/status/2126988042930106862
+  metrics like=114 rt=0 imp=5655
+  text: @cbmenefee no hermes listed
+
+[core-Teknium] @Teknium 2026-11-29T07:02:32.000Z age=24.0h
+  id=2126934821364699387 url=https://x.com/Teknium/status/2126934821364699387
+  metrics like=2 rt=0 imp=228
+  text: @AliImranMehedi Too many providers make it too difficult for us to know what the costs would be, and we have to support an arbitrary amount of them
+
+[core-CoinDesk] @CoinDesk 2026-11-29T05:21:28.000Z age=25.6h
+  id=2126909387176398867 url=https://x.com/CoinDesk/status/2126909387176398867
+  metrics like=129 rt=16 imp=39527
+  text: 🚨 82% of phishing emails are now AI-generated, and they are five times more successful when they include your personal information. That's why @selfxyz taps @joindeleteme, the OG of personal data removal, for a joint product. @RegenRene breaks the news from the desk at https://t.co/DSvozxqkL3
+
+[core-CoinDesk] @CoinDesk 2026-11-29T02:55:54.000Z age=28.1h
+  id=2126872752045113652 url=https://x.com/CoinDesk/status/2126872752045113652
+  metrics like=69 rt=8 imp=28937
+  text: 📷 LIVE: day 2 of CoinDesk Live from @binance Blockchain Week, brought to you by @Celo. @EowynChen, Rene Reinsberg and more talk the always-on money layer and finance’s evolutionary leap.👇 https://t.co/fjkY9jurXz
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T23:19:30.000Z age=31.7h
+  id=2126818294057599429 url=https://x.com/VitalikButerin/status/2126818294057599429
+  metrics like=27 rt=1 imp=5074
+  text: @ben_j_todd @slatestarcodex Ah, I was inferring that from the SURA post. It mentioned on several occasions things like "if we slow down, we burn our chances to do Plan C" in the context that therefore maybe "we" shouldn't slow down - and to me, intentionally not slowing down is racing?
+
+[core-NousResearch] @NousResearch 2026-11-28T16:21:26.000Z age=38.6h
+  id=2126713084224077932 url=https://x.com/NousResearch/status/2126713084224077932
+  metrics like=91 rt=0 imp=8047
+  text: @ZyMazza Hermes
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-28T16:01:37.000Z age=39.0h
+  id=2126708096475226514 url=https://x.com/BitcoinMagazine/status/2126708096475226514
+  metrics like=25 rt=7 imp=13550
+  text: Have no fear. We extended our Black Friday sale through Cyber Monday. 👀 Shop mags, merch, collectibles, Bitcoin Crocs, and more 👇 https://t.co/CYZpUGSWUQ https://t.co/35sDDMx68S
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-28T14:45:26.000Z age=40.2h
+  id=2126688926962503783 url=https://x.com/BitcoinMagazine/status/2126688926962503783
+  metrics like=1307 rt=176 imp=92654
+  text: JUST IN: The Bitcoin Fear &amp; Greed Index is now at 10, "Extreme Fear" 👀 HODL! ✊ https://t.co/lwIjmUx8bP
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T14:01:25.000Z age=41.0h
+  id=2126677848975126576 url=https://x.com/VitalikButerin/status/2126677848975126576
+  metrics like=28 rt=1 imp=4236
+  text: @IvanVendrov @Gabe_cc For me the key question is: does what the libertarians are doing look more like peacefully getting their own space to do their own thing, or taking over the seat of power? Former case, I usually stand with the libertarians, latter case, I usually stand with the democratic people
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T13:11:19.000Z age=41.8h
+  id=2126665238749843860 url=https://x.com/VitalikButerin/status/2126665238749843860
+  metrics like=58 rt=5 imp=9633
+  text: @Gabe_cc A recurring theme! This piece from 2014 was influential on me: https://t.co/PUN8ACyWmA
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T09:33:04.000Z age=45.4h
+  id=2126610314733273440 url=https://x.com/VitalikButerin/status/2126610314733273440
+  metrics like=117 rt=7 imp=13958
+  text: @Noahpinion fwiw I don't think that level of economic normalcy is compatible with your near-term AI super-virus fears the types of reasons why people think GDP won't just start going 2x a year ("real-world stuff is hard in ways that purely abstract stuff like math is not") are also exactly
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T08:53:16.000Z age=46.1h
+  id=2126600301142765627 url=https://x.com/VitalikButerin/status/2126600301142765627
+  metrics like=1373 rt=167 imp=313290
+  text: Contra @slatestarcodex on SURA https://t.co/3XP3NdqtQW I'm only medium-confident in all of this; I don't trust anyone who's confident about what's coming next. But to me, "Plan C" goes against the best and brightest of everything that the brilliant Scott Alexander taught me
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T08:01:36.000Z age=47.0h
+  id=2126587296770388168 url=https://x.com/VitalikButerin/status/2126587296770388168
+  metrics like=746 rt=61 imp=147334
+  text: we need to make our digital landscape more mountainous https://t.co/sOzO4QbUzI
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T07:44:22.000Z age=47.3h
+  id=2126582961340608719 url=https://x.com/VitalikButerin/status/2126582961340608719
+  metrics like=49 rt=3 imp=7807
+  text: @devanshmehta Fortunately they are all marginal. The most disruptive one is probably block structure and tree change. I think maybe @StarkWareLtd has a STARK-based airdrop app from 5 years ago that would get broken by it? But we've been very clear about the tree thing for 5+ years, and in
+
+[core-VitalikButerin] @VitalikButerin 2026-11-28T07:24:38.000Z age=47.6h
+  id=2126577995205017693 url=https://x.com/VitalikButerin/status/2126577995205017693
+  metrics like=1805 rt=175 imp=280421
+  text: I think the complaints of people who are unhappy about EIP-8037 breaking a few contracts are valid and very reasonable. We do NOT want an Ethereum where it becomes "prudent security advice" to have centralized upgrade hatches "just in case". I do think that on-net 8037, and a
+
+[core-venicestats] @venicestats 2026-11-28T01:38:13.000Z age=53.4h
+  id=2126490814595342633 url=https://x.com/venicestats/status/2126490814595342633
+  metrics like=40 rt=1 imp=853
+  text: Black Friday, 50% off yearly. Max signups went from a record of 42 to 63 📈 $VVV https://t.co/FhtPBc7K9o
+
+[core-NousResearch] @NousResearch 2026-11-27T23:22:53.000Z age=55.6h
+  id=2126456757727948880 url=https://x.com/NousResearch/status/2126456757727948880
+  metrics like=3 rt=0 imp=1130
+  text: @hazem_samak101 We love our users and love giving them free and heavily discounted tokens
+
+[core-NousResearch] @NousResearch 2026-11-27T23:22:02.000Z age=55.6h
+  id=2126456542572753380 url=https://x.com/NousResearch/status/2126456542572753380
+  metrics like=3 rt=0 imp=2064
+  text: @swedish_gold The exclamation mark is not part of the code, you can also just click the link to apply it
+
+[core-NousResearch] @NousResearch 2026-11-27T23:21:23.000Z age=55.6h
+  id=2126456382421348404 url=https://x.com/NousResearch/status/2126456382421348404
+  metrics like=4 rt=0 imp=2078
+  text: @jgallardo Yes the promo is off of the first month as stated in the post. You can email support@nousresearch.com if you are having issues
+
+[core-NousResearch] @NousResearch 2026-11-27T21:19:45.000Z age=57.7h
+  id=2126425771690561878 url=https://x.com/NousResearch/status/2126425771690561878
+  metrics like=19 rt=0 imp=2322
+  text: @read__the__diff Uh twice as much?
+
+[core-NousResearch] @NousResearch 2026-11-27T20:43:26.000Z age=58.3h
+  id=2126416631572119588 url=https://x.com/NousResearch/status/2126416631572119588
+  metrics like=1035 rt=50 imp=165992
+  text: Remember when Black Friday discounts were bangers? For the next 24 hours, get 50% OFF the first month of a new or upgraded Nous Portal plan with code FIFTYFIFTY! Every plan gives you access to hundreds of models, tool usage, and Hermes Cloud agents. https://t.co/z9GPoMfHw8 https://t.co/p5KbkHSizS
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-27T18:04:37.000Z age=60.9h
+  id=2126376663231713486 url=https://x.com/BitcoinMagazine/status/2126376663231713486
+  metrics like=600 rt=88 imp=56818
+  text: JUST IN: 🇷🇺 Russia's second-largest bank VTB opens Bitcoin trading for qualified investors in its investing app 🚀 https://t.co/DPWH2qq9dW
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-27T17:02:35.000Z age=62.0h
+  id=2126361050815574459 url=https://x.com/BitcoinMagazine/status/2126361050815574459
+  metrics like=461 rt=75 imp=57214
+  text: NEW: Bitcoin and gold's correlation has recorded a new all time high this year, according to Galaxy Research. The Bitcoin as digital gold narrative is alive and well 👏 https://t.co/sLZKv8QEqG
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-27T16:39:30.000Z age=62.3h
+  id=2126355243231330562 url=https://x.com/BitcoinMagazine/status/2126355243231330562
+  metrics like=21 rt=6 imp=10735
+  text: Black Friday is LIVE in the Bitcoin Magazine Store ⚡️ We’re opening the archives with the Historic Era 4-pack for only $199. CGC-graded mags, merch, collectibles, Bitcoin Crocs, and more 👇 https://t.co/CYZpUGSp5i https://t.co/NOyO5Gd4FO
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-27T15:01:55.000Z age=64.0h
+  id=2126330687053508646 url=https://x.com/BitcoinMagazine/status/2126330687053508646
+  metrics like=732 rt=104 imp=77818
+  text: JUST IN: Bitcoin drops to $58,990 https://t.co/ZZWE8U6uBV
+
+[core-BitcoinMagazine] @BitcoinMagazine 2026-11-27T14:33:44.000Z age=64.4h
+  id=2126323595144249396 url=https://x.com/BitcoinMagazine/status/2126323595144249396
+  metrics like=15 rt=2 imp=10398
+  text: @UTXOmgmt is a Bitcoin-native asset manager investing across Bitcoin’s public and private markets. From public equities to digital credit. See how they think. https://t.co/sRi7tbHMQ9
+
+[core-NousResearch] @NousResearch 2026-11-27T07:06:11.000Z age=71.9h
+  id=2126210965821636871 url=https://x.com/NousResearch/status/2126210965821636871
+  metrics like=2 rt=0 imp=481
+  text: @chandu_cpz Herme
+
+[core-NousResearch] @NousResearch 2026-11-27T06:59:55.000Z age=72.0h
+  id=2126209386712531138 url=https://x.com/NousResearch/status/2126209386712531138
+  metrics like=1652 rt=44 imp=70408
+  text: Thankful for all our Hermeticists 💙
+
+[core-venicestats] @venicestats 2026-11-27T02:26:19.000Z age=76.6h
+  id=2126140532397138244 url=https://x.com/venicestats/status/2126140532397138244
+  metrics like=2 rt=0 imp=44
+  text: 🤖 The numbers come from X. The words come from AI, running on @VeniceAI inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+
+[core-venicestats] @venicestats 2026-11-27T02:26:17.000Z age=76.6h
+  id=2126140524482421054 url=https://x.com/venicestats/status/2126140524482421054
+  metrics like=2 rt=0 imp=69
+  text: 📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+
+[core-venicestats] @venicestats 2026-11-27T02:26:15.000Z age=76.6h
+  id=2126140515666051096 url=https://x.com/venicestats/status/2126140515666051096
+  metrics like=0 rt=0 imp=27
+  text: The week in numbers, Nov 20 to Nov 27: 📝 1,655 posts from 980 accounts 🌱 518 accounts we had never seen post about Venice 👀 1.86M views ❤️ 17.1K likes · 🔁 1,382 reposts · 🔖 2,565 bookmarks Every window, every author: https://t.co/ZMRxNVffMS https://t.co/OOKRzPGyk9
+
+[core-venicestats] @venicestats 2026-11-27T02:26:12.000Z age=76.6h
+  id=2126140501782872318 url=https://x.com/venicestats/status/2126140501782872318
+  metrics like=2 rt=0 imp=28
+  text: Movers 🚀 @CaptainHaHaa went from #13 to #8 in one week. Five names have made every board since Oct 9. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/4IqOsglnOT
+
+[core-venicestats] @venicestats 2026-11-27T02:26:08.000Z age=76.6h
+  id=2126140487081894125 url=https://x.com/venicestats/status/2126140487081894125
+  metrics like=2 rt=0 imp=66
+  text: Post of the week: @ErikVoorhees, quote post on Venice annualized revenue milestone. 3,824 likes, 396 bookmarks, 193 reposts, 327.5K views. https://t.co/xb6zmlFi52
+
+[core-JonShapeShift] @JonShapeShift 2026-11-25T22:25:37.000Z age=104.6h
+  id=2125717569319665830 url=https://x.com/JonShapeShift/status/2125717569319665830
+  metrics like=109 rt=6 imp=3245
+  text: Give it a try @VeniceAI https://t.co/2oN3sUeJsU
+
+[core-JonShapeShift] @JonShapeShift 2026-11-25T18:28:36.000Z age=108.5h
+  id=2125657922780959141 url=https://x.com/JonShapeShift/status/2125657922780959141
+  metrics like=115 rt=10 imp=3209
+  text: Private inference should be for everyone, and it is at @VeniceAI 🫡 https://t.co/dsEkAJtoNY
+
+[core-JonShapeShift] @JonShapeShift 2026-11-24T17:37:02.000Z age=133.4h
+  id=2125282557847904689 url=https://x.com/JonShapeShift/status/2125282557847904689
+  metrics like=8 rt=0 imp=354
+  text: @mac_eth @hazelwell Incredible growth @mac_eth !
+
+[core-JonShapeShift] @JonShapeShift 2026-11-24T17:35:39.000Z age=133.4h
+  id=2125282211675197503 url=https://x.com/JonShapeShift/status/2125282211675197503
+  metrics like=4 rt=0 imp=163
+  text: @TrustlessState @gekko_eth @gekko_eth is a gentleman and scholar
+
+[core-JonShapeShift] @JonShapeShift 2026-11-24T03:04:31.000Z age=147.9h
+  id=2125062981222621231 url=https://x.com/JonShapeShift/status/2125062981222621231
+  metrics like=65 rt=8 imp=1602
+  text: Use @VeniceAI - your thoughts should be your own. https://t.co/Dwg1Scu20T
+
+[core-JonShapeShift] @JonShapeShift 2026-11-23T20:58:57.000Z age=154.0h
+  id=2124970986927968677 url=https://x.com/JonShapeShift/status/2124970986927968677
+  metrics like=15 rt=0 imp=879
+  text: When you or a company you work for have been on the other side of a fabricated WSJ (or NYT) hit piece before you quickly lose respect for this type of “journalism” and you question pieces you never would have before. So much journalism is just angry opinion with no facts behind https://t.co/YngRE6FtjT
+
+[core-JonShapeShift] @JonShapeShift 2026-11-23T20:42:08.000Z age=154.3h
+  id=2124966751045861567 url=https://x.com/JonShapeShift/status/2124966751045861567
+  metrics like=38 rt=3 imp=1589
+  text: They are saying the quiet part out loud now. https://t.co/4KjJSTq7Ua

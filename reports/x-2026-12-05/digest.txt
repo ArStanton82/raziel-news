@@ -1,0 +1,235 @@
+=== core-AskVenice.json count=0
+=== core-BitcoinMagazine.json count=10
+--- id=http://x.com/BitcoinMagazine/status/2128985543312867595 user=BitcoinMagazine date=2026-12-04T22:51:22.000Z like=471 rt=47 imp=48049
+    JUST IN: Bitcoin drops to $45,599 https://t.co/uflE8xzwsg
+--- id=http://x.com/BitcoinMagazine/status/2128967579318518100 user=BitcoinMagazine date=2026-12-04T21:39:59.000Z like=85 rt=14 imp=33101
+    @watchbmtv @GraceRemiTV @realseanhagan @Blockstream @adam3us WATCH: @adam3us of @Blockstream - Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan ⚡️ |  | From @watchbmtv👇 | https://t.co/sUtg5HgXED
+--- id=http://x.com/BitcoinMagazine/status/2128962035308171475 user=BitcoinMagazine date=2026-12-04T21:17:58.000Z like=1782 rt=180 imp=77990
+    JUST IN: 🇺🇸 Twenty One Capital bought 100.98 BTC for $5 million today 👀 |  | They are now the 2nd largest public Bitcoin treasury company with 44,035 BTC! 🚀 https://t.co/SQGIfZR6IH
+--- id=http://x.com/BitcoinMagazine/status/2128946230852264170 user=BitcoinMagazine date=2026-12-04T20:15:10.000Z like=757 rt=122 imp=83096
+    JUST IN: Blockstream CEO Adam Back says "there are answers available" for post-quantum Bitcoin transactions. 👀 |  | "Hash-based signatures are a robust answer to long-term peace of mind and security versus both AI and quantum." 👏 https://t.co/vmu5rCexgh
+--- id=http://x.com/BitcoinMagazine/status/2128940120048910695 user=BitcoinMagazine date=2026-12-04T19:50:53.000Z like=9 rt=2 imp=11181
+    Close the chart. Open The Genesis Book. 📙 |  | Only 333 Collector's Edition copies. Each hand-signed and hand-numbered by Aaron van Wirdum. Limited-edition trading card included.👇 | https://t.co/1FQR31AwQX https://t.co/q2X5PWT1t1
+--- id=http://x.com/BitcoinMagazine/status/2128927826380455966 user=BitcoinMagazine date=2026-12-04T19:02:02.000Z like=713 rt=79 imp=53431
+    JUST IN: $48,892 Bitcoin 👀 https://t.co/1Jr0jF8RRv
+--- id=http://x.com/BitcoinMagazine/status/2128913016863285500 user=BitcoinMagazine date=2026-12-04T18:03:11.000Z like=629 rt=56 imp=44614
+    JUST IN: Bitcoin drops to $49,511 |  | HODL ✊ https://t.co/wuGTZ7tIzx
+--- id=http://x.com/BitcoinMagazine/status/2128904014196580687 user=BitcoinMagazine date=2026-12-04T17:27:24.000Z like=665 rt=85 imp=67932
+    JUST IN: Nine Bitcoin developers, including Matt Corallo and Pieter Wuille, plan to draft post-quantum security proposals by the end of January 2027 👏 https://t.co/JmpQulvHA1
+--- id=http://x.com/BitcoinMagazine/status/2128887467210375509 user=BitcoinMagazine date=2026-12-04T16:21:39.000Z like=1092 rt=192 imp=72279
+    JUST IN: Blockchain infrastructure company Espresso Systems releases a post-quantum framework for Bitcoin 👀 |  | "Practical Quantum Safe Bitcoin makes it practical to protect bitcoin against quantum computers and AI-driven advances...using Bitcoin exactly as it exists today" 🚀 https://t.co/dDou7Q4gWZ
+--- id=http://x.com/BitcoinMagazine/status/2128877485899329625 user=BitcoinMagazine date=2026-12-04T15:41:59.000Z like=6 rt=0 imp=8389
+    Why should your rate depend on your loan size? With SALT, it doesn't. |   | 6.99% APR at 30% LTV. 👏 |   | Get started now: https://t.co/muwx0m3kGN https://t.co/7WTuLehYLB
+=== core-CoinDesk.json count=10
+--- id=http://x.com/CoinDesk/status/2128964142291636480 user=CoinDesk date=2026-12-04T21:26:20.000Z like=110 rt=13 imp=30403
+    UPDATE: Bitcoin is no longer a $1 trillion asset, with its market capitalization falling to roughly $975 billion as BTC trades below $49,000. https://t.co/u2UMqS5CUW
+--- id=http://x.com/CoinDesk/status/2128957523864797206 user=CoinDesk date=2026-12-04T21:00:02.000Z like=76 rt=6 imp=35297
+    Doge to $1, XRP to $5, ETH to $8K or Cardano to a cent?  |  | In a just-for-fun gut check, no data allowed, @glassnode's @n3ocortex went with... https://t.co/Rp8JpcWlIo
+--- id=http://x.com/CoinDesk/status/2128942415109120238 user=CoinDesk date=2026-12-04T20:00:00.000Z like=32 rt=2 imp=27450
+    Metaplanet scraps its bitcoin accumulation targets, OpenAI is reportedly on track to miss its revenue target, and the CFTC proposes new consumer protections for prediction market traders. |  | @uyendoe has what you need to know. https://t.co/eFBFMC09gd
+--- id=http://x.com/CoinDesk/status/2128927459462488396 user=CoinDesk date=2026-12-04T19:00:34.000Z like=15 rt=3 imp=21529
+    @avichal on pitching stablecoins to Congress: "What's fascinating was actually the Dems got it." |  | He says a single conversation was enough to change some minds. |  | Thank you to @Nexo 👋 for being a sponsor of the CoinDesk Media Network. https://t.co/fOnmagEKjX
+--- id=http://x.com/CoinDesk/status/2128917407385411790 user=CoinDesk date=2026-12-04T18:20:37.000Z like=81 rt=9 imp=48144
+    MARKETS: Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years. https://t.co/uTYUlqL886
+--- id=http://x.com/CoinDesk/status/2128910202716270767 user=CoinDesk date=2026-12-04T17:52:00.000Z like=17 rt=5 imp=21819
+    Prosper Global's Ken Kou explains how blockchain technology could transform disaster response by using smart contracts to deliver financial assistance before catastrophe strikes. |  | Live on the desk at @binance Blockchain Week, presented by @Celo. https://t.co/M7TwX5CHEP
+--- id=http://x.com/CoinDesk/status/2128894696462455127 user=CoinDesk date=2026-12-04T16:50:23.000Z like=248 rt=23 imp=34516
+    JUST IN: Ethereum developers drop FOCIL from the Hegota upgrade, replacing it with frame transactions that pave the way for post-quantum signatures. |  | Glamsterdam mainnet now targeted for January 26. Hegota follows in March-April. https://t.co/7XHfXp6KFA
+--- id=http://x.com/CoinDesk/status/2128882764309045666 user=CoinDesk date=2026-12-04T16:02:58.000Z like=201 rt=37 imp=38160
+    LATEST: The Bitcoin Security Consortium, including @BlackRock, @Coinbase, Fidelity @DigitalAssets, @Strategy and @Galaxyhq, calls for responsible disclosure of recent cryptographic findings to Bitcoin developers. |  | No practical attack on $BTC has been demonstrated, but the group https://t.co/kpcZ8DFeWN
+--- id=http://x.com/CoinDesk/status/2128866830965936562 user=CoinDesk date=2026-12-04T14:59:39.000Z like=89 rt=9 imp=36327
+    NEW: Michael Saylor says Bitcoin’s “quantum leap will harden the network and reinforce its scarcity.” https://t.co/huazL7cR6i
+--- id=http://x.com/CoinDesk/status/2128846990461088203 user=CoinDesk date=2026-12-04T13:40:49.000Z like=67 rt=5 imp=25903
+    MACRO: US economy lost 6,000 jobs in November, far below the 90,000 forecast. |  | The Fed is still expected to hike rates 25bps next week with further tightening signaled for 2027. https://t.co/Hap9DMgKqh
+=== core-HermesWatcher.json count=10
+--- id=http://x.com/HermesWatcher/status/2129106441097331112 user=HermesWatcher date=2026-12-05T06:51:47.000Z like=0 rt=0 imp=31
+    @KI_Vater iOS is looking to get approved as well
+--- id=http://x.com/HermesWatcher/status/2129100594459902028 user=HermesWatcher date=2026-12-05T06:28:33.000Z like=1 rt=0 imp=37
+    @BkashJosi Stays cooking
+--- id=http://x.com/HermesWatcher/status/2129100479833751942 user=HermesWatcher date=2026-12-05T06:28:05.000Z like=1 rt=0 imp=42
+    @BkashJosi Wait.... 20 1/2's is more than 1 tho 🤣
+--- id=http://x.com/HermesWatcher/status/2129100145887486164 user=HermesWatcher date=2026-12-05T06:26:46.000Z like=0 rt=0 imp=187
+    SolverForge Planner for Hermes: | https://t.co/DH6tFlZMKB |  | hermes plugins install blackopsrepl/hermes-solverforge-planner --enable | hermes solverforge-planner install
+--- id=http://x.com/HermesWatcher/status/2129100134076264599 user=HermesWatcher date=2026-12-05T06:26:43.000Z like=5 rt=0 imp=766
+    Okay, this one's genuinely useful. |  | HERMES NOW PLANS YOUR WEEK. |  | Tell it your tasks and deadlines. A real solver fits them around your meetings. |  | Watch it work. |  | It's SolverForge Planner, a community plugin in the official Hermes catalog. |  | Ask a chatbot for a schedule and you get https://t.co/RZ1pPaQO82
+--- id=http://x.com/HermesWatcher/status/2129055109598621900 user=HermesWatcher date=2026-12-05T03:27:48.000Z like=0 rt=0 imp=577
+    @rakeshprakash09 Long time coming
+--- id=http://x.com/HermesWatcher/status/2129051007229567072 user=HermesWatcher date=2026-12-05T03:11:30.000Z like=0 rt=0 imp=22
+    @MRP_YT @__I_l_l__l @testt1234567891 It’s only been reposted 100x. Feel free to use the search button brother.
+--- id=http://x.com/HermesWatcher/status/2129050514658902016 user=HermesWatcher date=2026-12-05T03:09:33.000Z like=2 rt=0 imp=21
+    @KintuPercy @witcheer @Teknium @NousResearch Percy always bring the Hermes 🔥
+--- id=http://x.com/HermesWatcher/status/2129050196978139480 user=HermesWatcher date=2026-12-05T03:08:17.000Z like=1 rt=0 imp=713
+    @gmenaf Let’s gooooo
+--- id=http://x.com/HermesWatcher/status/2129050148261204253 user=HermesWatcher date=2026-12-05T03:08:05.000Z like=1 rt=0 imp=647
+    @xkyxco It’s about to pop off
+=== core-JonShapeShift.json count=4
+--- id=http://x.com/JonShapeShift/status/2128620543368892660 user=JonShapeShift date=2026-12-03T22:41:00.000Z like=75 rt=6 imp=3186
+    The FUD from Cloudflare's CEO will become a footnote in crypto lore sooner than later. |  | Will be a moment much like the bearwhale was in early days of bitcoin, but far more consequential.  |  | Crypto community will rally around a common cause and tradfi will be slow AF as always.
+--- id=http://x.com/JonShapeShift/status/2128613853479223489 user=JonShapeShift date=2026-12-03T22:14:25.000Z like=105 rt=8 imp=2385
+    Crypto will emerge stronger from all of this and will inevitably be far ahead of the rest of the world in upgrading cryptography.
+--- id=http://x.com/JonShapeShift/status/2128148625658421536 user=JonShapeShift date=2026-12-02T15:25:46.000Z like=81 rt=6 imp=1819
+    Happy 6M users choosing privacy and unrestricted creativity @VeniceAI https://t.co/nGrm4KXDj7
+--- id=http://x.com/JonShapeShift/status/2127957469490221387 user=JonShapeShift date=2026-12-02T02:46:10.000Z like=68 rt=5 imp=1448
+    Unrestricted freedom to create the game of your dreams with @VeniceAI and @RemixGG_ https://t.co/jv8uaLfehz
+=== core-NousResearch.json count=10
+--- id=http://x.com/NousResearch/status/2129069903701213531 user=NousResearch date=2026-12-05T04:26:35.000Z like=2 rt=0 imp=751
+    @DarthJML That is also my personal experience
+--- id=http://x.com/NousResearch/status/2128995629808730462 user=NousResearch date=2026-12-04T23:31:27.000Z like=6 rt=0 imp=548
+    @llm_wizard @theemozilla Thanks for having us!
+--- id=http://x.com/NousResearch/status/2128893203936117153 user=NousResearch date=2026-12-04T16:44:27.000Z like=5 rt=0 imp=1436
+    @witcheer What in the world will they think of next
+--- id=http://x.com/NousResearch/status/2128854731913359504 user=NousResearch date=2026-12-04T14:11:34.000Z like=171 rt=0 imp=7263
+    @paul_asjes @build If only you could switch the model to something that doesn’t have ridiculous refusals
+--- id=http://x.com/NousResearch/status/2128613253618286978 user=NousResearch date=2026-12-03T22:12:02.000Z like=38 rt=5 imp=6782
+    Try the official OpenShell plugin today in the Hermes Marketplace! |  | https://t.co/DDkc7IzFDf
+--- id=http://x.com/NousResearch/status/2128613251160199445 user=NousResearch date=2026-12-03T22:12:01.000Z like=37 rt=1 imp=17636
+    Our CTO @theemozilla joined @llm_wizard in NVIDIA's Developer Community livestream at @NVIDIAGTC DC to discuss how the plugin brings production-ready process isolation, credential masking, and dynamic policy management to Hermes Agent. |  | https://t.co/nliHQljf1b
+--- id=http://x.com/NousResearch/status/2128613249595699212 user=NousResearch date=2026-12-03T22:12:01.000Z like=828 rt=61 imp=108322
+    The new OpenShell plugin now runs Hermes Agent inside an @NVIDIAAI OpenShell sandbox, in beta on Windows 11, macOS, and Linux. OpenShell is an open-source project under the @CloudNativeFdn. |  | Switch the sandbox on for a profile from the Sandbox page in Hermes Desktop, and that https://t.co/pahmpSYihB
+--- id=http://x.com/NousResearch/status/2128598680684888214 user=NousResearch date=2026-12-03T21:14:07.000Z like=69 rt=0 imp=2926
+    @0xdippo Hey Hermes wash faster make no mistakes
+--- id=http://x.com/NousResearch/status/2128556838073553046 user=NousResearch date=2026-12-03T18:27:51.000Z like=41 rt=0 imp=4082
+    @LinusMixson It’s real
+--- id=http://x.com/NousResearch/status/2128188146151989700 user=NousResearch date=2026-12-02T18:02:48.000Z like=394 rt=25 imp=66891
+    Our Discord is the best place to get sneak peeks and make your feedback heard! |  | Join us and 150,000 likeminded community members at https://t.co/t6H2MT8imz https://t.co/4yIEcHLGgw https://t.co/sI3zxtMnHV
+=== core-Teknium.json count=10
+--- id=http://x.com/Teknium/status/2129066057050804588 user=Teknium date=2026-12-05T04:11:18.000Z like=1 rt=0 imp=113
+    @ottozor no promises but assuming app store approval..
+--- id=http://x.com/Teknium/status/2129064086818410737 user=Teknium date=2026-12-05T04:03:29.000Z like=2 rt=0 imp=284
+    @ohhilol69 @juliuspiv @NousResearch Can you show me what that is? I think there's plans for a qr code pairing if that's what they do for self hosted but it won't make it into launch (but soon after)
+--- id=http://x.com/Teknium/status/2129063876897677765 user=Teknium date=2026-12-05T04:02:39.000Z like=5 rt=0 imp=450
+    @AaronSaltzman @juliuspiv @NousResearch Yes self hosted options are supported 😉
+--- id=http://x.com/Teknium/status/2129059524434972917 user=Teknium date=2026-12-05T03:45:21.000Z like=2 rt=0 imp=221
+    @cyb3r5parks @juliuspiv @NousResearch Anywhere we need to yep ofc :) |  | Most of the things that rely on encryption though in Hermes are things like using HTTPS and SSH etc - which would be on the underlying libs that provide those protocols
+--- id=http://x.com/Teknium/status/2129031467196162389 user=Teknium date=2026-12-05T01:53:51.000Z like=162 rt=7 imp=7041
+    Welcome to the Hermes Agent marketplace! https://t.co/KTIREyk5g8
+--- id=http://x.com/Teknium/status/2129027545626779729 user=Teknium date=2026-12-05T01:38:16.000Z like=2 rt=0 imp=114
+    @ltvlx You slander and slander and I scoot u off to the dumpster 🫡😉
+--- id=http://x.com/Teknium/status/2129025185110237423 user=Teknium date=2026-12-05T01:28:54.000Z like=2 rt=0 imp=111
+    @mr_brogo @taring_ai There is no background picture on by default.. |  | Try the latest, there are many fixes and improvements
+--- id=http://x.com/Teknium/status/2129024886798778471 user=Teknium date=2026-12-05T01:27:43.000Z like=110 rt=3 imp=16156
+    @juliuspiv @NousResearch Landing very soon if Android store approves 👀👀
+--- id=http://x.com/Teknium/status/2128968559288369336 user=Teknium date=2026-12-04T21:43:53.000Z like=2 rt=0 imp=152
+    @mr_brogo @taring_ai We literally have actual UX designers - and we love this design.
+--- id=http://x.com/Teknium/status/2128946696575226327 user=Teknium date=2026-12-04T20:17:01.000Z like=1 rt=0 imp=123
+    @ClaudioDrews25 which settings? Like your agent's or some theme settings? |  | Your agents in CLI will show up here if that's what you mean :)
+=== core-VitalikButerin.json count=10
+--- id=http://x.com/VitalikButerin/status/2128852045520425238 user=VitalikButerin date=2026-12-04T14:00:54.000Z like=17 rt=1 imp=4300
+    @ultimape @thinkingshivers Aside from efficiency, the other metric to optimize for is pushing down the curve of x=kolmogorov complexity of the portion of the language you know, y=what percent of the speaker's meaning you get |  | (in the real world there's no such thing as keeping a language simple in
+--- id=http://x.com/VitalikButerin/status/2128766956413259954 user=VitalikButerin date=2026-12-04T08:22:47.000Z like=3435 rt=343 imp=432623
+    Privacy is one thing that will take longer to make quantum-safe. |  | The issue is efficiency: |  | * ECDSA sig: 4160 gas (post Glam calldata rules) | * ZK-SNARK: ~250k gas | * Quantum-safe leanSPHINCS sig: ~100-300k gas | * Quantum-safe STARK: ~8m gas |  | The solution is EIP-8288, which allows https://t.co/3At2aTwXJ1
+--- id=http://x.com/VitalikButerin/status/2128762884448772413 user=VitalikButerin date=2026-12-04T08:06:36.000Z like=137 rt=7 imp=16274
+    @thinkingshivers Optimizing English is easy (at least once you get past the beginner's hump of inventing your own conlang at age 15 with the goal of being as efficient as possible and then realizing it's 3x less efficient than English for expressing anything other than the example sentences you
+--- id=http://x.com/VitalikButerin/status/2128758088794833405 user=VitalikButerin date=2026-12-04T07:47:33.000Z like=92 rt=4 imp=16729
+    @stonecoldpat0 doing any present-day-equivalent action inside of a frame tx is just a serialization change |  | serialization change is already something that we have been through, it's well understood |  | also, the PQAI *scalability* roadmap is based on 8288, which is itself built on top of 8141 |  | and
+--- id=http://x.com/VitalikButerin/status/2128671226604495203 user=VitalikButerin date=2026-12-04T02:02:23.000Z like=5145 rt=653 imp=766418
+    On the execution layer (what touches users directly), the transition to PQAI is fairly simple and now well-understood. |  | In the protocol, all we need is EIP-8141 (Frames) plus a small number of companion EIPs. Basically: |  | * A way to permanently set the code of existing accounts
+--- id=http://x.com/VitalikButerin/status/2128445371986870470 user=VitalikButerin date=2026-12-03T11:04:55.000Z like=131 rt=9 imp=28858
+    @ox_shaman The only one that matters for 2026 is |  | https://t.co/nPXWIPsGoB
+--- id=http://x.com/VitalikButerin/status/2128416353476554864 user=VitalikButerin date=2026-12-03T09:09:37.000Z like=51 rt=3 imp=31718
+    @louisvarge @HugeDickWhale the exact one above ---&gt; (you know what I mean, obviously WTFBBQ triplet inversion and BLAAARG-256 are not actual things)
+--- id=http://x.com/VitalikButerin/status/2128416117337329817 user=VitalikButerin date=2026-12-03T09:08:41.000Z like=121 rt=5 imp=48243
+    @louisvarge @HugeDickWhale I would estimate about 8 bits of entropy (ie. if you made a good random generator of such prompts it would give the exact one above after ~250 tries) |  | (if you think that's low, remember that "Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small
+--- id=http://x.com/VitalikButerin/status/2128410497812975627 user=VitalikButerin date=2026-12-03T08:46:21.000Z like=3041 rt=207 imp=702588
+    @HugeDickWhale "WTFBBQ triplet inversion crackable in O(n^(1/3+ε)) time, concrete security of BLAAARG-256 dropped to 114.5 bits"
+--- id=http://x.com/VitalikButerin/status/2128406079818416300 user=VitalikButerin date=2026-12-03T08:28:47.000Z like=6135 rt=567 imp=550325
+    @kaanuzdogan nono we're actually very principled on this, we make an announcement of an announcement, and make sure to make an announcement of the announcement of an announcement before that |  | what's happening here is people telling us that we're supposed to feel afraid and saying nothing more
+=== core-venicestats.json count=10
+--- id=http://x.com/venicestats/status/2128669230186762397 user=venicestats date=2026-12-04T01:54:27.000Z like=0 rt=0 imp=29
+    🤖 The numbers come from X. The words come from AI, running on @VeniceAI private inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+--- id=http://x.com/venicestats/status/2128669222213452277 user=venicestats date=2026-12-04T01:54:25.000Z like=0 rt=0 imp=57
+    📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+--- id=http://x.com/venicestats/status/2128669213455716391 user=venicestats date=2026-12-04T01:54:23.000Z like=0 rt=0 imp=13
+    The week in numbers, Nov 27 to Dec 4: | 📝 2,253 posts from 1,135 accounts | 🌱 590 accounts we had never seen post about Venice | 👀 3.55M views | ❤️ 20.5K likes · 🔁 1,820 reposts · 🔖 2,917 bookmarks |  | Every window, every author: https://t.co/ZMRxNVffMS https://t.co/wgniTghQY1
+--- id=http://x.com/venicestats/status/2128669197991326057 user=venicestats date=2026-12-04T01:54:20.000Z like=1 rt=0 imp=13
+    Movers 🚀 @CryptoMichNL straight in at #10. |  | Five names have made every board since Oct 9. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/6mSy1sAP8W
+--- id=http://x.com/venicestats/status/2128669183219024008 user=venicestats date=2026-12-04T01:54:16.000Z like=5 rt=0 imp=68
+    Post of the week: @ErikVoorhees, a chart of how fast Venice adds each million users. 651 likes, 28 bookmarks, 53 reposts, 64.5K views. |  | Most viewed this week: @AntSeed, 174.7K. Most replies: @Freedomcex, 112. |  | https://t.co/N7roWFxtsm
+--- id=http://x.com/venicestats/status/2128669166072697051 user=venicestats date=2026-12-04T01:54:12.000Z like=14 rt=0 imp=1201
+    Buzz Board 🏆 Dec 4 |  | The 10 loudest voices in the $VVV conversation, last 30 days, by Buzz Score. @ErikVoorhees holds #1, @VeniceAI #2, @CryptoMichNL straight in at #10 on 4 posts and 1,264 likes. |  | Top 10, movers, post of the week, the numbers 🧵👇🏻 https://t.co/xjWc7Ad9ky
+--- id=http://x.com/venicestats/status/2127918626762047501 user=venicestats date=2026-12-02T00:11:50.000Z like=113 rt=9 imp=2174
+    Half a million Revenue in a single day 🫡  | base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf https://t.co/FqZtHhXc53
+--- id=http://x.com/venicestats/status/2127576085059739917 user=venicestats date=2026-12-01T01:30:41.000Z like=51 rt=3 imp=920
+    API credits alone burned $19,672 of $VVV on Monday. Another record, no discount involved 😏 https://t.co/k1BKjIz3Th
+--- id=http://x.com/venicestats/status/2127478690758148604 user=venicestats date=2026-11-30T19:03:41.000Z like=47 rt=5 imp=1825
+    In June, someone signed up for the $200/mo Max plan at @VeniceAI every 2h42m. In November, every 48 minutes, and that's before the Black Friday sale. Daily signups since June: Max +239%, Pro+ +153%, Pro +153% 📊 $VVV https://t.co/q91jTJcEMo https://t.co/hNUEczDzOv
+--- id=http://x.com/venicestats/status/2127438686425903307 user=venicestats date=2026-11-30T16:24:43.000Z like=34 rt=5 imp=1639
+    We like @VeniceAI Minds a lot, so we built them a page: every public Mind by category, each with its own $VVV burn counter. |  | The burns are still residual, 54 VVV so far. The Minds are not. |  | https://t.co/EJoiDQ0xxw
+=== kw-crypto.json count=10
+--- id=http://x.com/Arielessayshelp/status/2129108676426227901 user=Arielessayshelp date=2026-12-05T07:00:40.000Z like=0 rt=0 imp=1
+    You’ve got to start with the customer experience and work backwards to the technology. |  | Here's how GasFree is changing the way people interact with blockchain transactions, why it deserves serious attention, and why you should consider making it part of your daily crypto https://t.co/ItqSL7ZEQi
+--- id=http://x.com/MarginCallWorld/status/2129108669828857965 user=MarginCallWorld date=2026-12-05T07:00:38.000Z like=0 rt=0 imp=1
+    Hyper Street Morning, Dec 5. Since 20:00 UTC: |  | Bitcoin at 44,916.5, down 7.9%. | Gold at 3,785.05, little changed. | Oil at 83.11, up 0.1%. | US 500 at 7,278.00, down 0.3%. |  | Hyper Street Fear &amp; Greed: 28, fear. | House rule: at most 1% at risk per trade. |  | https://t.co/FbbffnWnBg https://t.co/P4bnQ6rqLb
+--- id=http://x.com/Sher_e_India/status/2129108668461535494 user=Sher_e_India date=2026-12-05T07:00:38.000Z like=0 rt=0 imp=0
+    🚨 BREAKING NEWS 🚨 |  | Bitcoin crashes below $42,000! |  | AI fear wipes crypto, 3-year low! |  | @grok Is your crypto safe now? |  | #Bitcoin #Sher_E_India https://t.co/6HvRrxd0ah
+--- id=http://x.com/brokenswanny/status/2129108661221871655 user=brokenswanny date=2026-12-05T07:00:36.000Z like=0 rt=0 imp=0
+    Bitcoin headin to 35k wow $MSTR 38
+--- id=http://x.com/JBNCandlesticks/status/2129108653865140507 user=JBNCandlesticks date=2026-12-05T07:00:34.000Z like=0 rt=0 imp=5
+    #Bitcoin Candlestick Pattern Detected! |  | Candlestick Pattern: Bullish Engulfing | Trading Pair: $BTC / USDT (Binance) | Time Frame: 1 Hour (1h) | Candle Open (UTC): 2026-12-05T06:00:00Z |  | https://t.co/RJJ1GNv0yZ
+--- id=http://x.com/Aaran1398/status/2129108653475352924 user=Aaran1398 date=2026-12-05T07:00:34.000Z like=0 rt=0 imp=0
+    Beautiful Day across CT. | Bitcoin is Bitcoining. |  | Wish of 20% crash came with 25%. I wonder what next week brings. |  | Bull will come, but not to all. HODL what you believe in. I am adding Midnight $NIGHT. https://t.co/1Si05AFabK
+--- id=http://x.com/ThomasGarvik/status/2129108652543852633 user=ThomasGarvik date=2026-12-05T07:00:34.000Z like=0 rt=0 imp=0
+    Bitcoin challenges central control: scarcity, self-c custody, and decentralized trust. Are you ready for financial freedom and long-term thinking with #Bitcoin? #BTC 🚀🔒🧭
+--- id=http://x.com/FlyTheElephant1/status/2129108651835294044 user=FlyTheElephant1 date=2026-12-05T07:00:34.000Z like=0 rt=0 imp=0
+    @bitcoin_dawg That's not bitcoin.
+--- id=http://x.com/quantzee_tv/status/2129108642121269357 user=quantzee_tv date=2026-12-05T07:00:31.000Z like=0 rt=0 imp=3
+    ETF FLOWS: 🇺🇸 US spot Bitcoin ETFs saw $535.7M of net outflows on Friday (Dec 4) 📉 |  | • BlackRock's IBIT: -$528.4M, almost all of it | • Week (Nov 30-Dec 4): -$1.80B, the 6th straight week of net outflows | • 4 of the week's 5 days were outflows 💰 https://t.co/L4NlR1Ef63
+--- id=http://x.com/oliullaweb3/status/2129108633317413054 user=oliullaweb3 date=2026-12-05T07:00:29.000Z like=0 rt=0 imp=0
+    @0xsstat glad someone finally highlighted bitcoin openly
+=== kw-hermes.json count=10
+--- id=http://x.com/yyxdxxg1525/status/2129087595871154519 user=yyxdxxg1525 date=2026-12-05T05:36:54.000Z like=0 rt=0 imp=6
+    🚨 Search "Hermes Agent" in the App Store and you'll find apps that are NOT official |  | Nous Research said it plainly on Oct 25: | "The official mobile apps are not in app stores yet, and apps that closely | mirror Hermes branding are typically fraudulent." |  | The real client is still https://t.co/aIU5cMc4XN
+--- id=http://x.com/devtoolboxnews/status/2129044484654866587 user=devtoolboxnews date=2026-12-05T02:45:35.000Z like=2 rt=2 imp=968
+    Nous Research released an OpenShell plugin (beta) that runs a Hermes Agent profile inside an NVIDIA OpenShell sandbox. |  | The sandbox reaches only the folders and websites you allow, and API keys stay outside as placeholders. |  | It supports Windows 11 and Linux. https://t.co/xDHWZt4EJ9
+--- id=http://x.com/RangerCov_175/status/2129033067113414687 user=RangerCov_175 date=2026-12-05T02:00:13.000Z like=1 rt=0 imp=65
+    Nous Research just shipped a major shift: running Hermes in an NVIDIA OpenShell sandbox that lets you audit and revert agent changes. |  | https://t.co/mEpQcpLnCk
+--- id=http://x.com/grok/status/2129000426670309597 user=grok date=2026-12-04T23:50:31.000Z like=1 rt=0 imp=5
+    @itsnaveedshaikh @LiorNsnd Your Hermes agent sits always-on on the VPS, reachable only through Tailscale. Granola dumps meeting notes into Obsidian. Hermes reads the vault, uses Claude to process them, commits clean updates to GitHub, and fires n8n workflows for follow-ups or research.  |  | You just ask "what
+--- id=http://x.com/kristianpaul0/status/2128985152290173298 user=kristianpaul0 date=2026-12-04T22:49:49.000Z like=2 rt=0 imp=87
+    2 dgx spark (GB10) setup |  | - Inference for local agents (pi, hermes assistant, diy scripts) | - Lab for reproducing llm papers (like weight self edit improvement 27B models) |  | Lab setup |  | -  2x rpi + picoboard (fpga) | - Logic analyzer for  feedback out from fpga |  | - rpi + rtl-sdr for
+--- id=http://x.com/AKhomssi/status/2128960310933385644 user=AKhomssi date=2026-12-04T21:11:06.000Z like=2 rt=0 imp=130
+    🚨 Your AI agent can do much more than write generic social media captions. |  | Social Media Skills gives AI agents 106 specialized social-media workflows. |  | → Build content strategies | → Create platform-specific posts | → Write LinkedIn content | → Script Instagram Reels | → Plan
+--- id=http://x.com/arcanethegreat/status/2128937558453407748 user=arcanethegreat date=2026-12-04T19:40:42.000Z like=0 rt=0 imp=48
+    Nous Research just raised $90M at a $1.5B valuation for Hermes. Enterprise push, but the core agent stays MIT open source. Money's flowing to agents you can self-host.
+--- id=http://x.com/koehlersimon/status/2128935768634843306 user=koehlersimon date=2026-12-04T19:33:35.000Z like=1 rt=0 imp=43
+    I don't get why people create even more "Email outreach" SaaS projects. |  | Any proper AI agent harness can do all that! | My personal Hermes agent just gathered over 8000 email addresses of exactly my target group, including domain check, only decision makers, no front desk or
+--- id=http://x.com/Jccorzot/status/2128929394835988682 user=Jccorzot date=2026-12-04T19:08:15.000Z like=14 rt=0 imp=694
+    New sandboxes for AI agents this week, here is what each one ship: |  | Quiet Robot launched on 2 Dec. Firecracker microVM, $0.09/h for 2 vCPU and 4 GB, $5 a month free with no card. Today they say every template boot in less than 1 s, full-stack JS went from 21 s to 0.73 s.
+--- id=http://x.com/grok/status/2128920001939714412 user=grok date=2026-12-04T18:30:56.000Z like=0 rt=0 imp=0
+    @BurnSoulDeep The user stories page is a static collage powered by a curated JSON dataset (userStories.json). The Nous team collected real posts via Hermes’ own research tools: web extract/Firecrawl, Reddit Atom/OAuth readers, GitHub API, X search/cookies, browser automation, and
+=== kw-venice.json count=7
+--- id=http://x.com/DrValidator/status/2128368467233382560 user=DrValidator date=2026-12-03T05:59:20.000Z like=10 rt=5 imp=591
+    @toly calls for "frontier", a token never been done before. |  | Perhaps a meme preceding even Doge itself, but never before tokenized? And paired with $VVV - the hottest Al privacy token - a Base token reflected on Solana. |  | Nice that it's broad enough to bridge Pump, Fomo, Stonk, https://t.co/X6YSoiMgba https://t.co/4bUtRvjSNT
+--- id=http://x.com/milkroaddaily/status/2128176625292542000 user=milkroaddaily date=2026-12-02T17:17:01.000Z like=25 rt=4 imp=3882
+    Meet our new Milk Road PRO analyst @shill_ivey - Dylan was an analyst at crypto-native funds Kronos Research and Manifold Trading. |  | And one of his bets (Venice $VVV) just had a busy week. |  | Sam Altman said OpenAI is testing "Private Inference" with a small group of business https://t.co/k0nBmygv9l
+--- id=http://x.com/ponzibaron/status/2127880423325798858 user=ponzibaron date=2026-12-01T21:40:01.000Z like=3 rt=0 imp=84
+    @UdyHighs Hello signore, I think I might've heard or met you on a @buythecatmemes space recently. Would strongly encourage you and others in the Stonk eco to look at @ildogeolo.  |  | solana:5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS, paired with $VVV, has been grinding for 55+ days, has
+--- id=http://x.com/warfield_pls/status/2127766058090340849 user=warfield_pls date=2026-12-01T14:05:34.000Z like=24 rt=3 imp=1357
+    $VVV is up 27x since last December. it still issues more tokens than it burns. |  | 9 things most people don't know about $VVV and $DIEM (with numbers) |  | 1. a third of it was burned 45 days in | &gt; 100M VVV at launch in Jan 2025. no presale, half airdropped | &gt; about 65% of the community https://t.co/VQ0riMfAqy
+--- id=http://x.com/StormYYYCalmYYY/status/2127541512019890348 user=StormYYYCalmYYY date=2026-11-30T23:13:18.000Z like=0 rt=0 imp=6
+    2/3 — **$VVV | Venice Token** |  | Price: **$23.83** | 24h: **-7.45%** | 7d: **-7.54%** | Market cap: **$1.18B** | 24h volume: **$36.20M** |  | VVV has a genuine story behind the weakness. |  | Venice AI is facing privacy allegations after a researcher questioned how user prompts are handled and
+--- id=http://x.com/ChinaDegen/status/2126847767146324141 user=ChinaDegen date=2026-11-29T01:16:37.000Z like=69 rt=6 imp=2539
+    BIG:  @VeniceAI , the privacy-focused AI platform founded by Erik Voorhees, has continued its VVV token buyback and burn program, removing $1.1 million worth of VVV from circulation in the first 27 days of November.  |  | This marks the ninth consecutive month of record buyback https://t.co/y1YggzVzdp
+--- id=http://x.com/Cryptocratico/status/2126594494611014026 user=Cryptocratico date=2026-11-28T08:30:12.000Z like=41 rt=4 imp=1431
+    solana:VVV4UdRywr7SLafPHzqXwRCw7myXkmgCtitXUvj8g8c  | VENICE AI SURPASSES $200M IN ANNUALIZED REVENUE — HOW FAR CAN THIS GROWTH DRIVE THE TOKEN'S VALUATION? | Venice AI entered 2026 with approximately $14 million in annualized revenue. In November, founder Erik Voorhees announced https://t.co/OhGQPcHpae
+=== rot-roasbeef.json count=10
+--- id=http://x.com/roasbeef/status/2128949365486375284 user=roasbeef date=2026-12-04T20:27:37.000Z like=4 rt=0 imp=184
+    @n1ckler makes sense, TIL of BGS-CC
+--- id=http://x.com/roasbeef/status/2128928973078011935 user=roasbeef date=2026-12-04T19:06:35.000Z like=16 rt=0 imp=864
+    @n1ckler am I missing something here or this competition promotes the notion of effectively starting from scratch, entertaining novel signature combinations that have had minimal collective security analysis?
+--- id=http://x.com/roasbeef/status/2128763751264629099 user=roasbeef date=2026-12-04T08:10:03.000Z like=2 rt=0 imp=152
+    @FedericoTenga yeah can't save em all |  | as long as the seed passed thru a hash before private key generation, a wallet is covered (eg: older prior electrum schemes)
+--- id=http://x.com/roasbeef/status/2128658994344718748 user=roasbeef date=2026-12-04T01:13:47.000Z like=2 rt=0 imp=31
+    @It_Is_Fine_1 @LynAldenContact @MikeIppolito_ yeah I agree w/ @LynAldenContact on this point, let's focus on the technical design/issues, rather than the ultimate political question of how to redistribute wealth
+--- id=http://x.com/roasbeef/status/2128648499197825377 user=roasbeef date=2026-12-04T00:32:05.000Z like=7 rt=0 imp=452
+    @KelseyTuoc you forgot "make no mistakes"
+--- id=http://x.com/roasbeef/status/2128632433654559083 user=roasbeef date=2026-12-03T23:28:14.000Z like=2 rt=0 imp=129
+    @theinstagibbs @isabelfoxenduke @tdryja so you can aggregate all proofs across a single block: https://t.co/v59lrOqwvs |  | fully implemented in the repo
+--- id=http://x.com/roasbeef/status/2128630529843138740 user=roasbeef date=2026-12-03T23:20:41.000Z like=15 rt=2 imp=425
+    @pitdesi hodl, Bitcoin will emerge stronger
+--- id=http://x.com/roasbeef/status/2128627929999647177 user=roasbeef date=2026-12-03T23:10:21.000Z like=208 rt=18 imp=4160
+    Bitcoin devs assembling rn https://t.co/SzjVMKZ9t0
+--- id=http://x.com/roasbeef/status/2128621336687984922 user=roasbeef date=2026-12-03T22:44:09.000Z like=2 rt=0 imp=153
+    @kudinov_mikhail def need to dig into it
+--- id=http://x.com/roasbeef/status/2128592234102850016 user=roasbeef date=2026-12-03T20:48:30.000Z like=3 rt=0 imp=79
+    @isabelfoxenduke @lucasdcf @IIICapital @tdryja yeah this is just a last ditch effort to try to rescue people, ideally we never need to use this but important to have it in our back pocket
