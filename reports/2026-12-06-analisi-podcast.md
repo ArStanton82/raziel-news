@@ -63,26 +63,46 @@ Senza questi, il podcast esiste come file, non come podcast: Apple Podcasts rifi
 
 ## 7. Costi verificati
 
-Prova fatta oggi: 233 caratteri, quattro voci, sintesi riuscita su tutte. Whisper ha ritrascritto gli audio quasi alla lettera, quindi il testo esce intellegibile in italiano.
+Prova fatta oggi: quattro voci femminili su quattro modelli, con un testo che contiene sigle, cifre scritte e nomi propri. Poi ritrascritte con Whisper per misurare la dizione: è il test che conta, perché un accento sbagliato resta invisibile finché non lo si ascolta.
+
+Risultato del test di dizione:
+
+| Voce | Dizione italiana | Verdetto |
+|---|---|---|
+| `Vindemiatrix` (gemini-3-1-flash, locale it-IT) | perfetta, conserva "Consiglio" e "DIEM" | **da usare** |
+| `CalmWoman` (minimax, language=Italian) | corretta, ma stacca "DIEM" in "di Em" | seconda scelta |
+| `Mia` (gradium) | quasi: "Conselho" al posto di "Consiglio" | terza scelta |
+| `Valentina` e `Sergio` (gradium) | **spagnole**: "el crédito", "trobate" | scartate |
+| `Sarah` (elevenlabs) | corretta ma con accento inglese | scartata |
+| `if_sara`, `im_nicola` (kokoro) | corrette, timbro metallico e piatto | solo pilota |
 
 Prezzo per milione di caratteri sul listino Venice, e costo di una puntata da 8 minuti (8.700 caratteri):
 
-| Modello | Voci italiane | Per puntata | Al mese (4 puntate) |
-|---|---|---|---|
-| `tts-kokoro` | `if_sara`, `im_nicola` | 0,03 $ | 0,12 $ |
-| `tts-gradium-v1` | `Valentina`, `Sergio`, `Mia`, `Maximilian` | 0,41 $ | 1,65 $ |
-| `tts-chatterbox-hd` (clonabile) | clone della voce di Kain | 0,44 $ + clone | 1,74 $ + clone |
-| `tts-elevenlabs-turbo-v2-5` | `Sarah` | 0,54 $ | 2,17 $ |
-| `tts-minimax-speech-02-hd` | nessuna dedicata | 1,09 $ | 4,35 $ |
-| `tts-gemini-3-1-flash` | `Vindemiatrix` | 1,63 $ | 6,52 $ |
+| Modello / voce | Per puntata | Al mese (4 puntate) |
+|---|---|---|
+| `tts-kokoro` | 0,03 $ | 0,12 $ |
+| `tts-gradium-v1` `Mia` | 0,41 $ | 1,65 $ |
+| `tts-minimax-speech-02-hd` `CalmWoman` | 1,09 $ | 4,35 $ |
+| `tts-gemini-3-1-flash` `Vindemiatrix` | 1,63 $ | 6,52 $ |
 
 Hosting: 0. R2 dentro il piano gratuito.
 
+Scelta consigliata: **Vindemiatrix con trattamento "macchina" leggero**. 6,52 $ al mese è il prezzo della dizione pulita, e non è un prezzo da decidere a naso: le tre alternative costano meno e si sentono peggio.
+
 Nota: i cloni Chatterbox scadono 7 giorni dopo la creazione: per usare la voce di Kain va ri-clonata ogni settimana, quindi non è un'operazione una tantum.
+
+## 7-bis. Il timbro "macchina" si aggiunge in post, non si chiede al modello
+
+Chiedere a un modello una voce "che si capisca che è una macchina" lo porta verso il robot da cartone animato alle spese della dizione. La strada giusta è il contrario: si prende la voce con la dizione migliore e si aggiunge un carattere digitale con un filtro, dosabile.
+
+Catena leggera: passa-alto 105 Hz, taglio a 9.800 Hz, riduzione di risoluzione a 12 bit, compressione morbida. Catena marcata: passa-alto 180 Hz, taglio a 7.000 Hz, 8 bit. In entrambi i casi, dopo, normalizzazione a -16 LUFS.
+
+Il filtro non deve mangiare la dizione: le due catene sono state ritrascritte con Whisper dopo il trattamento e il testo resta integro. Resta il numero fisso (105/180 Hz, 7.000/9.800 Hz, 12/8 bit) così il timbro non cambia da puntata a puntata.
+
 
 ## 8. Rischi onesti
 
-1. **La voce sintetica italiana è la parte debole.** Kokoro è un modello da 82 milioni di parametri: regge, ma si sente che è sintetica. Gradium è il primo gradino accettabile. Sotto Kokoro si risparmia 1,50 $ al mese, non si guadagna qualità.
+1. **La voce sintetica italiana è la parte debole, e le voci "italiane" non sono tutte italiane.** Gradium etichetta Valentina e Sergio come voci della sua lista, ma sono spagnole e leggono l'italiano con accento. Le uniche due voci native decenti costano dieci volte tanto. Sotto Vindemiatrix si risparmia 5 $ al mese e si sente.
 2. **Nessun pubblico audio.** Gli ascoltatori attuali sono su X e leggono. Un podcast parte da zero ascolti anche con 231 articoli dietro.
 3. **La cadenza settimanale è l'unica sostenibile.** Quotidiana significa 4 copioni a settimana: si svuota in un mese.
 4. **Il tempo umano.** Il gate d'ascolto di 10 minuti a puntata è il vero costo, e non è in dollari.
