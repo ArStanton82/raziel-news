@@ -95,6 +95,35 @@ def candidati() -> list[dict]:
             visti.add(uid)
             fuori.append({"id": uid, "motivo": "follower"})
 
+    # Terza fonte (dal 7 dicembre 2026): chi ha messo like ai nostri ultimi post.
+    # La chiama main() solo quando le prime due fonti non bastano piu'.
+    return fuori
+
+
+def da_like(visti: set[str]) -> list[dict]:
+    fuori: list[dict] = []
+    recenti = xurl(
+        f"/2/users/{ME}/tweets?max_results=50&exclude=replies,retweets"
+        "&tweet.fields=created_at,conversation_id"
+    )
+    limite = time.time() - 7 * 86400
+    post = [
+        t for t in (recenti.get("data") or [])
+        if t.get("conversation_id") == t["id"]
+        and time.mktime(time.strptime(t["created_at"][:19], "%Y-%m-%dT%H:%M:%S")) > limite
+    ][:6]
+    for tweet in post:
+        piaciuti = xurl(
+            f"/2/tweets/{tweet['id']}/liking_users?max_results=100&user.fields=public_metrics"
+        )
+        for utente in piaciuti.get("data", []) or []:
+            uid = str(utente.get("id") or "")
+            if not uid or uid in visti or uid == ME:
+                continue
+            if (utente.get("public_metrics") or {}).get("followers_count", 0) < MIN_FOLLOWER_AUTORE:
+                continue
+            visti.add(uid)
+            fuori.append({"id": uid, "motivo": "like"})
     return fuori
 
 
@@ -126,15 +155,25 @@ def main() -> int:
         return 0
 
     elenco = candidati()
+    visti = {c["id"] for c in elenco}
     if not elenco:
         print("nessun candidato (menzioni e follower recenti gia' a posto)")
-        return 0
 
     stato = stato_relazione([c["id"] for c in elenco[:150]])
     da_seguire = [
         c for c in elenco
         if "following" not in stato.get(c["id"], [])
     ][:restano]
+
+    if len(da_seguire) < restano:
+        # menzioni e follower recenti si esauriscono: si allarga ai like sui post degli ultimi giorni
+        extra = da_like(visti)
+        if extra:
+            stato_extra = stato_relazione([c["id"] for c in extra[:100]])
+            da_seguire += [
+                c for c in extra
+                if "following" not in stato_extra.get(c["id"], [])
+            ][:restano - len(da_seguire)]
 
     if not da_seguire:
         print("tutti i candidati sono gia' seguiti: niente da fare")
