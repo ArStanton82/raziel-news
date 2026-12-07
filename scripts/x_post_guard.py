@@ -37,6 +37,9 @@ MIN_LATO = 900              # lato minimo dell'immagine
 RAPPORTO_MIN, RAPPORTO_MAX = 1.60, 1.86   # 16:9 = 1,78
 
 LINK = re.compile(r"https?://|www\.|t\.co/", re.I)
+# Un post con immagine porta in coda un URL media di 23 caratteri + spazio, che X conta nel limite di 280
+SCARTO_MEDIA = 24
+PREZZO = re.compile(r"[$€£]\s?\d|\d\s?[$€£]|\d[\d.,]*\s?%|\bmilion|\bmiliard|\bbillion|\bmillion|\bloss|\bperdit|\bcost|\bcosto", re.I)
 MENTION = re.compile(r"(?<![\w@])@[A-Za-z0-9_]{2,}")
 HASHTAG = re.compile(r"(?<!\w)#\w+")
 EMOJI = re.compile(
@@ -111,16 +114,19 @@ def controlla(draft: dict, pubblicati: list[str]) -> tuple[list[str], list[str]]
     avvisi: list[str] = []
     testo = draft.get("text") or ""
     thread = draft.get("thread") or []
+    # con un media X aggiunge 23 caratteri + spazio al testo pubblicato: il limite va scalato qui
+    scarto = SCARTO_MEDIA if (draft.get("media_id") or draft.get("image_path")) else 0
+    limite_apertura = APERTURA_MAX - scarto
 
     if not testo.strip():
         problemi.append("testo vuoto")
     else:
         if len(testo) < MIN_CARATTERI:
             problemi.append(f"apertura troppo corta ({len(testo)} caratteri, minimo {MIN_CARATTERI})")
-        if len(testo) > APERTURA_MAX:
+        if len(testo) > limite_apertura:
             if thread:
                 problemi.append(
-                    f"apertura lunga {len(testo)} caratteri (massimo {APERTURA_MAX}): "
+                    f"apertura lunga {len(testo)} caratteri (massimo {limite_apertura} con immagine): "
                     "il resto va nei pezzi del thread"
                 )
             elif len(testo) > MAX_CARATTERI:
@@ -141,6 +147,11 @@ def controlla(draft: dict, pubblicati: list[str]) -> tuple[list[str], list[str]]
                 problemi.append(f"emoji nel {etichetta}")
             if SEGNAPOSTO.search(testo_controllato):
                 problemi.append(f"segnaposto non risolto nel {etichetta}")
+        if not PREZZO.search(testo[:256]):
+            avvisi.append(
+                "nessun prezzo, perdita o costo nei primi 256 caratteri (regola del 7 dicembre: "
+                "la conseguenza si ancora a una cifra che tocca il portafoglio del lettore)"
+            )
 
     if thread and not isinstance(thread, list):
         problemi.append(f"campo thread non e' una lista: {type(thread).__name__}")

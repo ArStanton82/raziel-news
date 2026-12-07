@@ -254,9 +254,26 @@ impressioni. Da qui il link **in coda al thread**, che almeno non spezza l'apert
 **Il testo lungo non si vede.** Il 100% dei post di novembre superava i 280 caratteri (mediana 1.459):
 nella timeline si vedeva un troncamento. Da qui apertura sotto i 280 caratteri e corpo in thread.
 
+**Attenzione all'URL media.** Un post con immagine porta in coda, aggiunto da X, un URL `t.co` di 23
+caratteri più uno spazio: contano nel limite di 280, quindi **il testo dell'apertura deve stare sotto
+251 caratteri** quando il post ha un'immagine (e l'immagine ce l'ha sempre). La guardia
+`scripts/x_post_guard.py` lo impone: soglia 251 con media, 275 senza. Dal 26 novembre al 7 dicembre
+la soglia era 275 anche con l'immagine e 9 post su 13 sono usciti troncati.
+
 **La reach si misura sui follower attivi.** `active_follower_count` del profilo: **170** su 403
 follower. La reach mediana va calcolata su 170, non su 403 (sezione 8). Misurare su 403 fa sembrare
 il canale tre volte più morto di com'è.
+
+**La regola del prezzo (dal 7 dicembre 2026).** Lo spostamento delle 08:15 alle 20:15 è stato chiuso
+dal report del 7 dicembre: lo slot è a 8,5 di mediana, sotto la soglia di 21 scritta il 30 novembre.
+La variabile di questa settimana è quindi il contenuto dell'apertura: **ogni post porta nei primi 250
+caratteri un prezzo, una perdita o un costo che tocchi il portafoglio di chi legge, oppure non esce.**
+Vale la cifra del lettore, non quella dell'oggetto della notizia: il burn di 34 milioni di token è
+struttura, il token a 0,41 dollari con −18% in tre giorni è prezzo. Se lunedì 14 dicembre lo slot
+serale resta sotto 21 la variabile diventa il tema (fuori Venice dalla sera, massimo due post Venice a
+settimana); se sale sopra 21 la variabile passa alla chiusura e la domanda deve chiedere
+un'esperienza, non un'opinione. La guardia avverte, senza bloccare, quando nei primi caratteri non
+c'è nessuna cifra di prezzo, perdita o costo.
 
 **Cosa non penalizza** (verificato nel codice, così non ci si torna sopra): pubblicare dall'API,
 l'immagine generata (nessun label per i media AI), l'orario, la frequenza di due post al giorno.
