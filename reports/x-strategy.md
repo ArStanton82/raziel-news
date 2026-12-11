@@ -160,6 +160,35 @@ sia scritto qui invece di essere scoperto a fine mese sul dashboard.
 
 ---
 
+## 4-ter. Il credito dell'API X (prepagato, dal febbraio 2026)
+
+L'API di X non è più ad abbonamento: si compra un **saldo prepagato**, scalato a ogni richiesta. Quando
+il saldo è a zero **le scritture tornano 402 `credits depleted`** con `billing_url: https://console.x.com`;
+letture e caricamento media continuano a funzionare, il che rende il guasto insidioso — sembra tutto
+operativo finché non si pubblica. Le credenziali non c'entrano: un 401 è token, un 402 è saldo.
+
+Listino che conta per noi (console.x.com, verificato l'11 dicembre 2026):
+
+| Azione | Costo |
+|---|---|
+| Post: Create (con media) | 0,015 $ per richiesta |
+| **Post: Create con URL** | **0,200 $ per richiesta** |
+| User Interaction (follow) | 0,015 $ per richiesta |
+| Post: Read | 0,005 $ per risorsa, deduplicata nella giornata UTC |
+
+Conseguenza pratica: **la risposta col link è la voce più cara di tutte**, dieci volte il post stesso.
+Un post completo costa quindi ~0,215 $, una giornata a due post ~0,43 $ più i follow-back (~0,18 $ per
+dodici). Non è una ragione per spostare il link nel corpo (il formato della sezione 5-quinquies resta),
+ma è la ragione per cui il saldo va tenuto largo: un giro di ricarica da 20 $ copre circa un mese.
+
+**Cosa si fa quando arriva un 402.** La bozza non esce e resta `pronta`, già passata dalla guardia: non
+si riscrive niente, si ricarica su console.x.com e la si pubblica al primo giro successivo. Il media
+caricato scade dopo 24 ore, quindi prima di riprovare si ricarica l'immagine. Se il saldo resta a zero
+per più giorni, la coda accumula e il primo che riparte pubblica arretrato: va scelto cosa esce e cosa
+diventa vecchio. **La ricarica la fa solo Kain**, l'agente non ha carta sul profilo X.
+
+---
+
 ## 5. Il ciclo di pubblicazione (draft → guardia → pubblicazione automatica)
 
 **Dal 7 ottobre 2026 i post escono senza approvazione umana**, per decisione di Kain: la revisione
