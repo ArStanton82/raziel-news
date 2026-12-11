@@ -50,16 +50,19 @@ def click_post(page):
 
 
 def newest_tweet_id(page):
-    """Legge l'id del post piu' recente dal profilo (il composer appena chiuso)."""
+    """Legge l'id del post piu' recente dal profilo (il composer appena chiuso).
+    Il post fissato sta in cima: si prende SEMPRE il piu' alto numericamente
+    (gli snowflake sono monotoni), mai il primo incontrato nel DOM."""
     page.goto("https://x.com/Ar_Stanton", wait_until="domcontentloaded", timeout=60000)
     page.wait_for_timeout(4000)
     links = page.locator('a[href*="/status/"]')
+    ids = []
     for i in range(links.count()):
         href = links.nth(i).get_attribute("href") or ""
         m = re.search(r"/status/(\d+)", href)
         if m:
-            return m.group(1)
-    return None
+            ids.append(int(m.group(1)))
+    return str(max(ids)) if ids else None
 
 
 def main():
