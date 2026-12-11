@@ -17,10 +17,18 @@ norm=[]
 for c in cookies:
     if not c.get("domain"):
         c["domain"]=".x.com"
-    if "sameSite" not in c:
-        c["sameSite"]="Lax"
-    # playwright vuole url oppure domain/path
-    norm.append({k:c[k] for k in ("name","value","domain","path","expires","httpOnly","secure","sameSite") if k in c})
+    # normalizza sameSite per Playwright: Strict|Lax|None
+    ss = c.get("sameSite")
+    if ss in (None, "no_restriction", "unspecified"):
+        c["sameSite"] = "None"
+    elif isinstance(ss, str):
+        low = ss.lower()
+        if low == "lax": c["sameSite"] = "Lax"
+        elif low == "strict": c["sameSite"] = "Strict"
+        elif low == "none": c["sameSite"] = "None"
+        else: c["sameSite"] = "Lax"
+    # playwright vuole domain/path, rimuovi storeId/session
+    norm.append({k:c[k] for k in ("name","value","domain","path","expires","httpOnly","secure","sameSite") if k in c and c[k] is not None})
 print(f"Importo {len(norm)} cookie da {src}")
 with sync_playwright() as p:
     ctx=p.chromium.launch_persistent_context(PROFILE, headless=True, channel="chromium", args=["--no-sandbox","--disable-dev-shm-usage"])
