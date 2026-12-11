@@ -42,7 +42,11 @@
     (printf "/images/og/v2/default.png")
     (printf "/images/og/v2/%s/default.png" $lingua)
     (printf "/images/og/v3/default.png")
-    (printf "/images/og/v3/%s/default.png" $lingua)) -}}
+    (printf "/images/og/v3/%s/default.png" $lingua)
+    (cond (eq $lingua "it") "/images/og-home-v5.png" (printf "/images/og-home-v5-%s.png" $lingua))) -}}
+{{/* v5 (dal 2026-12-11, richiesta di Kain): la card di ripiego — home e pagine
+     informative — è la testata del sito com'è oggi (barra, nastro, banner),
+     fotografata da scripts/og_home.py. Versionata fuori da og/ (ignorata da git). */}}
 {{- range $ripieghi }}{{ if fileExists (printf "static%s" .) }}{{ $immagine = . }}{{ end }}{{ end -}}
 {{- if and .IsPage .File (eq .Section "posts") -}}
     {{- $nome := .File.ContentBaseName -}}
