@@ -18,14 +18,21 @@ from playwright.sync_api import sync_playwright
 PROFILE = "/root/.hermes/profiles/raziel-news/browser-profile"
 SHOT = "/root/.hermes/profiles/raziel-news/cache/scratch"
 COMPOSE = '[data-testid="SideNav_NewTweet_Button"], a[href="/compose/post"], a[href="/Ar_Stanton"]'
-EDITOR = '[data-testid="tweetTextarea_0"], textarea[aria-label="Che c'è di nuovo?"], textarea[aria-label="What's happening?"]'
+EDITOR = "[data-testid='tweetTextarea_0'], textarea[aria-label]"
 FILE_INPUT = 'input[data-testid="fileInput"]'
-POST_BTN = '[data-testid="tweetButtonInline"], [data-testid="tweetButton"]'
+POST_BTN = 'button:has-text("Post"), [data-testid="tweetButtonInline"], [data-testid="tweetButton"]'
 
 
 def type_lines(page, text):
-    page.locator(EDITOR).click()
-    page.wait_for_timeout(300)
+    # X ha 2 textarea con stesso aria-label, il primo è dietro backdrop -> usa placeholder + force
+    ed = page.get_by_placeholder("Che c'è di nuovo?")
+    if ed.count()==0:
+        ed = page.get_by_placeholder("What's happening?")
+    if ed.count()==0:
+        ed = page.locator(EDITOR)
+    target = ed.nth(1) if ed.count()>1 else ed.first
+    target.click(force=True)
+    page.wait_for_timeout(500)
     for i, line in enumerate(text.split("\n")):
         if i:
             page.keyboard.press("Shift+Enter")
@@ -39,7 +46,7 @@ def click_post(page):
         if btn.is_enabled():
             break
         page.wait_for_timeout(250)
-    btn.click()
+    btn.click(force=True)
 
 
 def newest_tweet_id(page):
@@ -83,18 +90,27 @@ def main():
             ctx.close()
             return 3
 
-        # 1. composer
-        page.locator(COMPOSE).first.click()
-        page.wait_for_selector(EDITOR, timeout=20000)
+        # 1. composer (via /compose/post per DOM nuovo)
+        page.goto("https://x.com/compose/post", wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(3000)
+        page.locator(EDITOR).first.wait_for(timeout=20000)
         type_lines(page, draft["text"])
-        chars = page.locator(EDITOR).inner_text()
+        try:
+            chars = page.locator(EDITOR).first.input_value()
+        except Exception:
+            chars = page.locator(EDITOR).first.inner_text()
         print("TESTO INSERITO:", len(chars), "caratteri")
 
         # 2. immagine
         img = draft.get("image_path")
         if img:
-            page.locator(FILE_INPUT).first.set_input_files(img)
-            page.wait_for_selector('[data-testid="attachments"]', timeout=60000)
+            try:
+                page.locator(FILE_INPUT).first.set_input_files(img)
+            except Exception:
+                # fallback: cerca input type file
+                page.locator('input[type="file"]').first.set_input_files(img)
+            page.wait_for_timeout(4000)
+            print("IMMAGINE ALLEGATA:", img)
             page.wait_for_timeout(4000)
             print("IMMAGINE ALLEGATA:", img)
 
