@@ -139,7 +139,7 @@ nella routine, comunque sia grossa.
    deployato: il link è la prima risposta e deve rispondere 200 al momento della pubblicazione; se il
    post è in inglese deve esistere già la pagina `/en/`, tradotta subito invece di aspettare le 12:30.
    Verifica del 200 con User-Agent da browser **prima** della pubblicazione, non dopo.
-5. **Tutto il resto resta identico.** Immagine generata obbligatoria, link solo nella prima risposta,
+5. **Tutto il resto resta identico.** Immagine obbligatoria (screenshot del titolo, sezione 5-bis), link solo nella prima risposta,
    guardia meccanica come ultimo cancello, nessun hashtag, nessuna emoji, nessuna menzione, 1.500
    caratteri consigliati come limite di leggibilità, nessuna risposta automatica in più.
 
@@ -154,7 +154,7 @@ ignora le chiavi che non conosce.
 da un'automazione impazzita: la prima sessione che li legge li tratta come guasto, li segnala a Kain o
 li cancella. L'eccezione vale solo se lascia scritto che era un'eccezione.
 
-**Il costo di un urgente** è quello di un post normale più la ricerca: 0,18 DIEM per l'immagine e
+**Il costo di un urgente** è quello di un post normale più la ricerca: l'immagine (screenshot del titolo) è gratis, restano
 qualche centesimo di dollaro di letture API. Non è una ragione per non farlo, ed è bene che il numero
 sia scritto qui invece di essere scoperto a fine mese sul dashboard.
 
@@ -311,54 +311,42 @@ scaricarle da Impostazioni → "Under the Hood" e vanno lette quando arrivano.
 
 ---
 
-## 5-bis. Immagine del post (obbligatoria)
+## 5-bis. Immagine del post (obbligatoria): lo screenshot del titolo
 
-**Ogni post pubblicato porta un'illustrazione generata.** Senza immagine la card non si vede e il
-post scorre via.
+**Dall'11 dicembre 2026, per decisione di Kain, i post non portano più un'illustrazione generata.**
+L'immagine di ogni post è lo **screenshot della testata dell'articolo** così come appare su
+raziel.news: occhiello del tema, titolo, data e sommario, nel tema scuro del sito. Ogni parola
+dentro l'immagine è quella dell'articolo (nessun testo inventato da un modello) e il costo è zero:
+niente Venice, niente DIEM.
 
 | | |
 |---|---|
-| Modello | **`nano-banana-pro`** con preset `Pop Art` — 0,18 DIEM per generazione (scelta di Kain) |
-| Fallback | `z-image-turbo` — 0,01 DIEM, subentra da solo se il primo fallisce |
-| Stile | **fisso nello script** (`x_image.STILE`): pop art a fumetto, serigrafia, tinte piatte, mezzitoni, contorni neri spessi |
-| Script | `python3 scripts/x_image.py --prompt "<soggetto>" --out x-queue/images/<id>.png` |
-| Formato | 16:9, risoluzione 1K (~1376×768) |
-| Costo | ~0,36 DIEM al giorno con due post |
+| Script | `python3 scripts/x_screenshot.py --article content/posts/<nome>.md --out x-queue/images/<id>.png` |
+| Lingua | il file dell'articolo nella lingua del post: `<nome>.md` per l'italiano, `<nome>.en.md` per l'inglese |
+| Rendering | build Hugo locale + Chromium (Playwright, venv `xtools`): il sito live non serve, Cloudflare sfida i browser headless |
+| Formato | PNG 16:9, 1920×1080, tema scuro; una testata lunga si riduce in scala, non si taglia |
+| Costo | zero |
 
-`hide_watermark` è **sempre True**. Senza, Venice stampa la firma "Venice" in basso a sinistra e il
-post sembra contenuto di terzi. Verificato il 5 ottobre 2026: con `hide_watermark: true` l'immagine
-è pulita. `safe_mode` è True.
+Lo script si rilancia da solo con il python del venv `xtools`, quindi si chiama con `python3`
+come gli altri. Esce con `ERRORE` se l'articolo non è nel build (bozza, data futura, file
+inesistente): in quel caso la bozza non va in coda senza immagine.
 
-Da evitare per un sito di notizie: `lustify-*` (contenuti adulti) e `wai-Illustrious` (anime).
+`scripts/x_image.py` (illustrazione pop art con `nano-banana-pro`, 0,18 DIEM) resta nel repo come
+storia ma **non si usa più per i post**: rimetterlo nel giro è una decisione di Kain.
 
-### Regole del prompt immagine
-
-Il prompt si scrive in inglese e contiene **solo il soggetto**: il registro grafico (preset + template
-`STILE`) lo applica lo script, quindi non si ripete e **non si passano `--model` né `--preset`** da
-riga di comando — il predefinito è nano-banana-pro con Pop Art. Deve descrivere **una cosa concreta**,
-non un concetto astratto ("solitudine digitale" non è un'immagine; "un'enorme moneta in piedi su un
-piedistallo pallido" lo è).
-
-Obbligatorio nel soggetto:
-- **un solo oggetto-icona che riempie il riquadro** — non una scena con scrivania e sfondo, non la categoria;
-- `bright, high contrast` — la miniatura su X è piccola, le immagini scure spariscono nel feed;
-- palette coerente con il sito: bianco caldo, blu profondo, un accento ambra;
-- niente testo, lettere, numeri o loghi: la clausola è già nel template, non serve ripeterla.
-
-L'immagine si genera **al momento della bozza**, così Kain la vede insieme alla richiesta di
-approvazione. Il job di pubblicazione carica il file e lo aggancia al post.
-
-### Campi aggiunti alla coda
+### Campi della coda
 
 ```json
 {
-  "image_prompt": "testo del prompt usato",
-  "image_path": "/root/.hermes/profiles/raziel-news/x-queue/images/2026-10-06-en-1.png",
+  "image_prompt": null,
+  "image_source": "screenshot",
+  "image_path": "/root/.hermes/profiles/raziel-news/x-queue/images/2026-12-12-en-1.png",
   "media_id": null
 }
 ```
 
-`media_id` lo scrive il job di pubblicazione dopo l'upload.
+`media_id` lo scrive il job di pubblicazione dopo l'upload. La guardia controlla l'immagine come
+prima (esiste, PNG o JPEG, almeno 900 px, 16:9).
 
 ### Pubblicare con l'immagine (verificato il 5 ottobre 2026)
 
@@ -367,7 +355,7 @@ xurl media upload <image_path>            # -> data.id ; richiede OAuth2, NON OA
 xurl -X POST /2/tweets -d '{"text":"...","media":{"media_ids":["<MEDIA_ID>"]}}'
 ```
 
-Il testo resta senza link: il link va nella prima risposta, l'immagine nel post principale.
+Il testo resta senza link: il link va in coda al thread, l'immagine nel post principale.
 
 ---
 
