@@ -5,6 +5,7 @@ draft: false
 categories: ["Omarchy"]
 tags: ["Omarchy 4.6.1", "ISO riproducibili", "Secure Boot", "systemd-boot", "Omacom Foundation", "Microsoft", "NVIDIA", "Snapdragon"]
 summary: "Dieci giorni dopo la 4.6, la patch 4.6.1 aggiunge ISO riproducibili con timestamp bloccato e .buildinfo: puoi verificare cosa installi."
+url: /2026/12/omarchy-4-6-1-iso-riproducibili-chi-firma-la-macchina/
 ---
 
 Il 10 dicembre Omarchy ha messo fuori la 4.6.1. Non è una feature release, è una patch — linux-omarchy 7.3.6-17 su x86_64, fix per NVIDIA 620.85 e Chromium, più una riga che vale più del resto: le ISO di rilascio ora sono riproducibili, con `SOURCE_DATE_EPOCH` bloccato e file `.buildinfo` pubblicati.
