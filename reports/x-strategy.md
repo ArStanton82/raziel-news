@@ -4,10 +4,11 @@ Documento operativo · versione 2.2 · 20 dicembre 2026
 Profilo che lo esegue: `raziel-news`. Questo file è la fonte di verità: se una regola qui
 contraddice un'abitudine o un vecchio job, vince questo file.
 
-**v2.2 — 20 dicembre 2026.** I post li pubblica Kain a mano: i tre job della linea articoli
-(`x-draft-mattutino`, `x-draft-giornaliero`, `x-pubblica-approvati`) sono in pausa da oggi, e la
-coda `x-queue/` non deve più essere alimentata né pubblicata automaticamente. Resta valida tutta la
-sintassi del documento (formati, guardia, regola "un post = un articolo"): è il manuale di chi
+**v2.2 — 20 dicembre 2026.** I post li pubblica Kain a mano: i job della linea X
+(`x-draft-mattutino`, `x-draft-giornaliero`, `x-pubblica-approvati`, `x-follow-back`) sono in
+pausa da oggi, e la coda `x-queue/` non deve più essere alimentata né pubblicata automaticamente
+(nessuna bozza si prepara di routine: se serve, si scrive in chat su richiesta). Resta valida tutta
+la sintassi del documento (formati, guardia, regola "un post = un articolo"): è il manuale di chi
 pubblica. Restano attivi la ricerca fonti su X (letture via API, costo ~0,005 $ l'una) e tutta la
 pipeline editoriale del sito. Il file `x-queue/PAUSA` ferma solo la pubblicazione via API; i post
 escono via web (`scripts/x_publish_web.py`) e, da oggi, manualmente.
