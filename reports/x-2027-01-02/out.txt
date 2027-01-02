@@ -1,0 +1,396 @@
+==================== core-AskVenice.json posts= 0
+==================== core-BitcoinMagazine.json posts= 10
+--- BitcoinMagazine 2138998789222650136 2027-01-01T14:00:26.000Z
+TEXT: Why should your rate depend on your loan size? With SALT, it doesn't.   6.99% APR at 30% LTV. 👏   Get started now: https://t.co/muwx0m3kGN https://t.co/gJt7dDmXnl
+METRICS: {'bookmark_count': 2, 'impression_count': 11500, 'like_count': 8, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://saltlending.com/bmtv/?utm_source=splashcards&utm_campaign=52783658-BMTV', 'https://x.com/BitcoinMagazine/status/2138998789222650136/photo/1']
+--- BitcoinMagazine 2138995193093529605 2027-01-01T13:46:09.000Z
+TEXT: Investing in Bitcoin’s acceleration. @UTXOmgmt allocates across public and private markets for allocators who want a disciplined way into Bitcoin. https://t.co/sRi7tbHMQ9
+METRICS: {'bookmark_count': 0, 'impression_count': 9961, 'like_count': 12, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://www.utxo.management/']
+--- BitcoinMagazine 2138991395373232152 2027-01-01T13:31:03.000Z
+TEXT: Historical Bitcoin price on New Year's Day! 🥂   2011 - $0.30 2012 - $5.29 2013 - $13.33 2014 - $752 2015 - $315  2016 - $435  2017 - $997  2018 - $13,465 2019 - $3,808 2020 - $7,171 2021 - $29,300  2022 - $47,100 2023 - $16,565  2024 - $42,670 2025 - $94,456 2026 - $88,684 2027 https://t.co/Rp4SwPGSYV
+METRICS: {'bookmark_count': 50, 'impression_count': 111999, 'like_count': 852, 'quote_count': 31, 'reply_count': 171, 'retweet_count': 147}
+URLS: ['https://x.com/BitcoinMagazine/status/2138991395373232152/photo/1']
+--- BitcoinMagazine 2138787320614539540 2027-01-01T00:00:08.000Z
+TEXT: BREAKING: Bitcoin closes two consecutive years in the red for the first time in history. https://t.co/xlRCyiiFCb
+METRICS: {'bookmark_count': 128, 'impression_count': 163137, 'like_count': 3351, 'quote_count': 81, 'reply_count': 268, 'retweet_count': 386}
+URLS: ['https://x.com/BitcoinMagazine/status/2138787320614539540/photo/1']
+--- BitcoinMagazine 2138745615165362363 2026-12-31T21:14:25.000Z
+TEXT: Bitcoin is on track to record its shallowest bear market year in history 👀  2014: −57.5% 2018: −72.3% 2022: −64.1% 2026: −42.9%  HODL! https://t.co/rDEBKfvMbr
+METRICS: {'bookmark_count': 32, 'impression_count': 81969, 'like_count': 909, 'quote_count': 24, 'reply_count': 115, 'retweet_count': 153}
+URLS: ['https://x.com/BitcoinMagazine/status/2138745615165362363/photo/1']
+--- BitcoinMagazine 2138728479709356482 2026-12-31T20:06:19.000Z
+TEXT: JUST IN: The number of addresses holding Bitcoin grew by nearly 1.9 million in 2026, despite the price falling 43% 👀  Adoption continues 🚀 https://t.co/cynxzLalEB
+METRICS: {'bookmark_count': 48, 'impression_count': 113596, 'like_count': 1923, 'quote_count': 18, 'reply_count': 146, 'retweet_count': 192}
+URLS: ['https://x.com/BitcoinMagazine/status/2138728479709356482/photo/1', 'https://x.com/BitcoinMagazine/status/2138728479709356482/photo/2']
+--- BitcoinMagazine 2138663168758968733 2026-12-31T15:46:48.000Z
+TEXT: JUST IN: Bitcoin miners just mined 20 blocks in 60 minutes, the most since 2022 🚀 https://t.co/OL0D0xH4aw
+METRICS: {'bookmark_count': 56, 'impression_count': 121758, 'like_count': 1616, 'quote_count': 19, 'reply_count': 122, 'retweet_count': 139}
+URLS: ['https://x.com/BitcoinMagazine/status/2138663168758968733/photo/1']
+--- BitcoinMagazine 2138650179712492000 2026-12-31T14:55:11.000Z
+TEXT: "Raise your hand if you were hacked in 2026" https://t.co/MrzmqMjprM
+METRICS: {'bookmark_count': 146, 'impression_count': 127099, 'like_count': 2274, 'quote_count': 42, 'reply_count': 65, 'retweet_count': 359}
+URLS: ['https://x.com/BitcoinMagazine/status/2138650179712492000/photo/1']
+--- BitcoinMagazine 2138636668001456151 2026-12-31T14:01:30.000Z
+TEXT: JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 1,060 BTC worth $53.2 million yesterday 👀  Ending the year with a bang 💥 https://t.co/q9V5sOkY6a
+METRICS: {'bookmark_count': 25, 'impression_count': 91968, 'like_count': 1870, 'quote_count': 32, 'reply_count': 183, 'retweet_count': 291}
+URLS: ['https://x.com/BitcoinMagazine/status/2138636668001456151/photo/1']
+--- BitcoinMagazine 2138434618428662110 2026-12-31T00:38:37.000Z
+TEXT: JUST IN: $51,063 Bitcoin 🚀 https://t.co/eDcNG6ZncO
+METRICS: {'bookmark_count': 25, 'impression_count': 74417, 'like_count': 2220, 'quote_count': 28, 'reply_count': 97, 'retweet_count': 267}
+URLS: ['https://x.com/BitcoinMagazine/status/2138434618428662110/photo/1']
+==================== core-CoinDesk.json posts= 10
+--- CoinDesk 2139007738705301656 2027-01-01T14:36:00.000Z
+TEXT: Hear Chris at @consensus2027, Feb 1–3 https://t.co/vJiyMGYfsM
+METRICS: {'bookmark_count': 0, 'impression_count': 6928, 'like_count': 6, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 1}
+URLS: ['https://go.coindesk.com/chk27_cdx']
+--- CoinDesk 2139007738323603479 2027-01-01T14:36:00.000Z
+TEXT: 🏦 Most of the pipeline now comes from banks, wealth managers and investment firms, says @Bullish Exchange President @cjrtyrer, at Consensus Hong Kong last year.  31 DAYS until the major players return to Hong Kong. https://t.co/9WEyRlW902
+METRICS: {'bookmark_count': 3, 'impression_count': 44701, 'like_count': 70, 'quote_count': 2, 'reply_count': 41, 'retweet_count': 5}
+URLS: ['https://x.com/CoinDesk/status/2139007738323603479/video/1']
+--- CoinDesk 2138790556843032872 2027-01-01T00:13:00.000Z
+TEXT: Will 2027 be a defining year for crypto?  CoinDesk’s 2027 Look-Ahead examines the emerging trends, institutional shifts and technological breakthroughs that could reshape the digital asset industry.  https://t.co/4HtSGVjqpH
+METRICS: {'bookmark_count': 5, 'impression_count': 29510, 'like_count': 63, 'quote_count': 2, 'reply_count': 43, 'retweet_count': 8}
+URLS: ['https://www.coindesk.com/focus/2027-look-ahead']
+--- CoinDesk 2138728146283434482 2026-12-31T20:05:00.000Z
+TEXT: INSIGHT: Crypto's center of gravity moves to New York  As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.  https://t.co/kYnoLspjg1
+METRICS: {'bookmark_count': 9, 'impression_count': 36292, 'like_count': 118, 'quote_count': 6, 'reply_count': 49, 'retweet_count': 11}
+URLS: ['https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york']
+--- CoinDesk 2138696699581522291 2026-12-31T18:00:02.000Z
+TEXT: Stay ahead of the market with the CoinDesk app.      Exclusively sponsored by @Grayscale Investments    https://t.co/RlvGwsEzFB https://t.co/NsmCa2Z9Zt
+METRICS: {'bookmark_count': 0, 'impression_count': 26070, 'like_count': 15, 'quote_count': 0, 'reply_count': 8, 'retweet_count': 1}
+URLS: ['https://linktr.ee/coindeskapp', 'https://x.com/CoinDesk/status/2138696699581522291/photo/1']
+--- CoinDesk 2138674043947458684 2026-12-31T16:30:01.000Z
+TEXT: Who's right about bitcoin's quantum risk: crypto insiders or Wall Street?  @Anchorage's @dlawant breaks down the divide.  Thank you to @Nexo 👋 for being a sponsor of the CoinDesk Media Network. https://t.co/GhsCBVIAHN
+METRICS: {'bookmark_count': 1, 'impression_count': 29975, 'like_count': 53, 'quote_count': 0, 'reply_count': 32, 'retweet_count': 5}
+URLS: ['https://x.com/CoinDesk/status/2138674043947458684/video/1']
+--- CoinDesk 2138652875022619082 2026-12-31T15:05:54.000Z
+TEXT: Gate’s founder just published his 2026 year-end letter. @han_gate on a year of falling prices, rising hacks, and why verifiable trust is becoming the real competitive moat in crypto. https://t.co/llGuQDmxL2
+METRICS: {'bookmark_count': 1, 'impression_count': 28397, 'like_count': 23, 'quote_count': 0, 'reply_count': 8, 'retweet_count': 4}
+URLS: ['https://twitter.com/Gate/status/2138515791762935943']
+--- CoinDesk 2138645100431654941 2026-12-31T14:35:00.000Z
+TEXT: Catch Tom at @consensus2027, Feb 1–3 https://t.co/vJiyMGYNik
+METRICS: {'bookmark_count': 0, 'impression_count': 6532, 'like_count': 3, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://go.coindesk.com/chk27_cdx']
+--- CoinDesk 2138645099710222681 2026-12-31T14:35:00.000Z
+TEXT: Institutional adoption of crypto is “dramatically different” and “much stickier” than it once was, says @ThomasUhm of QRT, at Consensus Hong Kong.  32 DAYS until the people driving institutional adoption are back. https://t.co/KhuFFySYdn
+METRICS: {'bookmark_count': 10, 'impression_count': 50985, 'like_count': 99, 'quote_count': 2, 'reply_count': 22, 'retweet_count': 15}
+URLS: ['https://x.com/CoinDesk/status/2138645099710222681/video/1']
+--- CoinDesk 2138373811053715663 2026-12-30T20:37:00.000Z
+TEXT: Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds  https://t.co/dsB5gWsdJv
+METRICS: {'bookmark_count': 4, 'impression_count': 38177, 'like_count': 64, 'quote_count': 2, 'reply_count': 42, 'retweet_count': 8}
+URLS: ['https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds']
+==================== core-HermesWatcher.json posts= 10
+--- HermesWatcher 2139247850995482978 2027-01-02T06:30:07.000Z
+TEXT: The change, now in v1.1.3: https://t.co/crCol3He4t
+METRICS: {'bookmark_count': 0, 'impression_count': 143, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://github.com/NousResearch/hermes-agent/pull/180614']
+--- HermesWatcher 2139247839163404566 2027-01-02T06:30:04.000Z
+TEXT: 🚨 NEW IN HERMES AGENT 1.1.3 🚨  Set up a repeating job by typing one sentence.  Routines in Hermes Desktop now has a text box at the top. Type what you want and when, like "Every weekday at 8, summarize the news," and Hermes sets it up for you. No long setup form to fill out. https://t.co/XDiBS3X15G
+METRICS: {'bookmark_count': 1, 'impression_count': 670, 'like_count': 4, 'quote_count': 0, 'reply_count': 3, 'retweet_count': 0}
+URLS: ['https://x.com/HermesWatcher/status/2139247839163404566/video/1']
+--- HermesWatcher 2139210115492532279 2027-01-02T04:00:10.000Z
+TEXT: Everything in this release: https://t.co/8R7I18KxD0
+METRICS: {'bookmark_count': 0, 'impression_count': 427, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3']
+--- HermesWatcher 2139210103081623690 2027-01-02T04:00:07.000Z
+TEXT: 🚨 HERMES AGENT CAN NOW SEARCH INSIDE THE FILES IT MADE YOU 🚨  The Library just got a big upgrade in version 1.1.3. Search for a phrase you remember, and you can find a text file even if you forgot its name.  You can also go back through all your older chats, 30 at a time. https://t.co/ju4zmIDOAy
+METRICS: {'bookmark_count': 5, 'impression_count': 1562, 'like_count': 10, 'quote_count': 0, 'reply_count': 2, 'retweet_count': 1}
+URLS: ['https://x.com/HermesWatcher/status/2139210103081623690/video/1']
+--- HermesWatcher 2139197018186870825 2027-01-02T03:08:08.000Z
+TEXT: @Teknium @mark_s @fatc88 Y’all are better than me. I just click on their profile for the second laugh. I’m still trying to figure out how 3 out of every 4 of these dudes run the world’s largest AI consulting agency 😂
+METRICS: {'bookmark_count': 0, 'impression_count': 178, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- HermesWatcher 2139172377636565135 2027-01-02T01:30:13.000Z
+TEXT: Setup guide for running Hermes on your own computer: https://t.co/DVKvPmgnpE
+METRICS: {'bookmark_count': 2, 'impression_count': 672, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://hermes-agent.nousresearch.com/docs/user-guide/local-models']
+--- HermesWatcher 2139172365775122625 2027-01-02T01:30:10.000Z
+TEXT: RUN HERMES AGENT WITH NO INTERNET, NO ACCOUNT AND NO API KEY.  Download an AI model once, and your chats run right on your own computer.  Not sure which model yours can handle? Hermes Desktop checks for you and color-codes every one on its list before you download anything. https://t.co/kfOj7HdgGO
+METRICS: {'bookmark_count': 53, 'impression_count': 4923, 'like_count': 81, 'quote_count': 2, 'reply_count': 8, 'retweet_count': 10}
+URLS: ['https://x.com/HermesWatcher/status/2139172365775122625/video/1']
+--- HermesWatcher 2139134634411827640 2027-01-01T23:00:14.000Z
+TEXT: Canary downloads: https://t.co/eTQh9xKZKE
+METRICS: {'bookmark_count': 5, 'impression_count': 907, 'like_count': 3, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://hermes-assets.nousresearch.com/releases/canary/index.html']
+--- HermesWatcher 2139134622453895539 2027-01-01T23:00:11.000Z
+TEXT: 🚨 HERMES AGENT JUST GOT A MUCH SMALLER APP 🚨  Meet Hermes Light. The full Mac app is an 882 MB download. This one is just 156 MB.  That means a faster download, less space taken up and a much lighter way to get Hermes on your laptop. It's out in early testing right now.  Here's https://t.co/Ibwd27kLld
+METRICS: {'bookmark_count': 70, 'impression_count': 11812, 'like_count': 147, 'quote_count': 0, 'reply_count': 11, 'retweet_count': 9}
+URLS: ['https://x.com/HermesWatcher/status/2139134622453895539/video/1']
+--- HermesWatcher 2139096876268032140 2027-01-01T20:30:12.000Z
+TEXT: Everything in this release: https://t.co/8R7I18KxD0
+METRICS: {'bookmark_count': 4, 'impression_count': 1143, 'like_count': 2, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3']
+==================== core-JonShapeShift.json posts= 4
+--- JonShapeShift 2138706521089614089 2026-12-31T18:39:04.000Z
+TEXT: I had very ambitious targets for our growth this year, we have lapped all of them.  Looking forward to keeping this train rolling in 2027 🫡  See you all in the new year frens. https://t.co/RvG4lu4wB1
+METRICS: {'bookmark_count': 10, 'impression_count': 5764, 'like_count': 201, 'quote_count': 2, 'reply_count': 20, 'retweet_count': 13}
+URLS: ['https://twitter.com/erikvoorhees/status/2138675746977837272']
+--- JonShapeShift 2138380843043475476 2026-12-30T21:04:56.000Z
+TEXT: The only truly private data is data that is not retained.  This is why @VeniceAI keeps nothing, your thoughts are your own.
+METRICS: {'bookmark_count': 5, 'impression_count': 4716, 'like_count': 152, 'quote_count': 1, 'reply_count': 9, 'retweet_count': 10}
+--- JonShapeShift 2138351168535556514 2026-12-30T19:07:01.000Z
+TEXT: Been a big month, going live with @TrustlessState now. https://t.co/8Z9AoVETU0
+METRICS: {'bookmark_count': 5, 'impression_count': 3947, 'like_count': 60, 'quote_count': 0, 'reply_count': 4, 'retweet_count': 9}
+URLS: ['https://twitter.com/bankless/status/2138350954969719195']
+--- JonShapeShift 2137667938006233233 2026-12-28T21:52:07.000Z
+TEXT: You can give @VeniceAI a try and leave the panopticon behind. https://t.co/AYWaFccjwy
+METRICS: {'bookmark_count': 2, 'impression_count': 2570, 'like_count': 86, 'quote_count': 2, 'reply_count': 3, 'retweet_count': 8}
+URLS: ['https://twitter.com/erikvoorhees/status/2137666829585670300']
+==================== core-NousResearch.json posts= 10
+--- NousResearch 2139091116498759937 2027-01-01T20:07:19.000Z
+TEXT: Hermes Marketplace now has an Agent Catalog.  Browse ready-made agents like an inbox manager, study coach, PR supervisor, or game dev studio, and add one to your setup in a single click.  https://t.co/bxGcyuO36h  The three tiers of agents: Official - built by the Hermes team https://t.co/z6CHouvpCS
+METRICS: {'bookmark_count': 631, 'impression_count': 422239, 'like_count': 2928, 'quote_count': 59, 'reply_count': 92, 'retweet_count': 166}
+URLS: ['https://hermesagent.com/marketplace?kind=agents', 'https://x.com/NousResearch/status/2139091116498759937/video/1']
+--- NousResearch 2138798834352566782 2027-01-01T00:45:53.000Z
+TEXT: @iamjasonlevin Hermes is here for all your testicular queries
+METRICS: {'bookmark_count': 15, 'impression_count': 23451, 'like_count': 887, 'quote_count': 14, 'reply_count': 30, 'retweet_count': 32}
+--- NousResearch 2138410859865281007 2026-12-30T23:04:13.000Z
+TEXT: @Teknium Whoa
+METRICS: {'bookmark_count': 0, 'impression_count': 3581, 'like_count': 42, 'quote_count': 0, 'reply_count': 3, 'retweet_count': 0}
+--- NousResearch 2138044258816864485 2026-12-29T22:47:28.000Z
+TEXT: @pelaseyed Hermes doesn't do that
+METRICS: {'bookmark_count': 0, 'impression_count': 3126, 'like_count': 90, 'quote_count': 1, 'reply_count': 8, 'retweet_count': 1}
+--- NousResearch 2137999210826047572 2026-12-29T19:48:28.000Z
+TEXT: @vmiss33 Requisite
+METRICS: {'bookmark_count': 0, 'impression_count': 4157, 'like_count': 27, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- NousResearch 2137998229702906251 2026-12-29T19:44:34.000Z
+TEXT: @LuchoGarbino The hype is real
+METRICS: {'bookmark_count': 1, 'impression_count': 3454, 'like_count': 76, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- NousResearch 2137960477926035818 2026-12-29T17:14:33.000Z
+TEXT: @beck__c You can also make a team!
+METRICS: {'bookmark_count': 2, 'impression_count': 3902, 'like_count': 33, 'quote_count': 0, 'reply_count': 2, 'retweet_count': 0}
+--- NousResearch 2137949211450896866 2026-12-29T16:29:47.000Z
+TEXT: @DakotaW727 Progress from anywhere
+METRICS: {'bookmark_count': 1, 'impression_count': 1808, 'like_count': 27, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- NousResearch 2137946308547932486 2026-12-29T16:18:15.000Z
+TEXT: @SteliosJFrankis Maybe slightly above average
+METRICS: {'bookmark_count': 0, 'impression_count': 2138, 'like_count': 11, 'quote_count': 0, 'reply_count': 2, 'retweet_count': 0}
+--- NousResearch 2137914664759550430 2026-12-29T14:12:31.000Z
+TEXT: @imrsinghh Better than ever
+METRICS: {'bookmark_count': 0, 'impression_count': 983, 'like_count': 17, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+==================== core-SECGov.json posts= 0
+==================== core-Teknium.json posts= 10
+--- Teknium 2139240017281364190 2027-01-02T05:58:59.000Z
+TEXT: @dreamchyzw ye seems so
+METRICS: {'bookmark_count': 0, 'impression_count': 66, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- Teknium 2139236282685624360 2027-01-02T05:44:09.000Z
+TEXT: @filligerr Never experience it with claude, astra, or grok 5 now
+METRICS: {'bookmark_count': 0, 'impression_count': 61, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- Teknium 2139212014102913039 2027-01-02T04:07:43.000Z
+TEXT: @DuskUnzzz Improvements are on the way ^_^
+METRICS: {'bookmark_count': 0, 'impression_count': 252, 'like_count': 2, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- Teknium 2139206320507249089 2027-01-02T03:45:05.000Z
+TEXT: @kimmonismus workin on somethin https://t.co/edkLVGRsu0
+METRICS: {'bookmark_count': 4, 'impression_count': 1566, 'like_count': 45, 'quote_count': 0, 'reply_count': 4, 'retweet_count': 0}
+URLS: ['https://x.com/Teknium/status/2139206320507249089/photo/1']
+--- Teknium 2139204378305401053 2027-01-02T03:37:22.000Z
+TEXT: @linguinelabs There is 1 :)
+METRICS: {'bookmark_count': 0, 'impression_count': 91, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- Teknium 2139204270708981943 2027-01-02T03:36:57.000Z
+TEXT: @Corey_AngeL_ cuz they told me not to say
+METRICS: {'bookmark_count': 0, 'impression_count': 260, 'like_count': 2, 'quote_count': 0, 'reply_count': 2, 'retweet_count': 0}
+--- Teknium 2139204167407378565 2027-01-02T03:36:32.000Z
+TEXT: @nategraville @andersjw_ @grok @MiaAI_lab Oh was just adding context to the thread xo
+METRICS: {'bookmark_count': 0, 'impression_count': 84, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- Teknium 2139197495658111161 2027-01-02T03:10:01.000Z
+TEXT: @nategraville @andersjw_ @grok @MiaAI_lab No - it clearly states that you cant use grokbot to develop AI models with them, because you may end up using claude unknowingly, and elon has to comply with their TOS (which does ban it)
+METRICS: {'bookmark_count': 0, 'impression_count': 127, 'like_count': 2, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- Teknium 2139194673587798306 2027-01-02T02:58:49.000Z
+TEXT: Game dev is going to have a big 2027 https://t.co/o0vATm0E2u
+METRICS: {'bookmark_count': 14, 'impression_count': 6753, 'like_count': 134, 'quote_count': 0, 'reply_count': 13, 'retweet_count': 10}
+URLS: ['https://twitter.com/GuideboardLabs/status/2139182297366642996']
+--- Teknium 2139193910752944363 2027-01-02T02:55:47.000Z
+TEXT: @mark_s @fatc88 @HermesWatcher These people so cray lol
+METRICS: {'bookmark_count': 0, 'impression_count': 275, 'like_count': 3, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+==================== core-VitalikButerin.json posts= 10
+--- VitalikButerin 2138436713571860567 2026-12-31T00:46:57.000Z
+TEXT: In all kinds of subtle and unsubtle ways, much of the nature we know and love is often the work of brilliant and hard-working human beings.  Sometimes entire forests and lakes are made from scratch.  Sometimes complex structures are built to protect areas from flooding, https://t.co/aCuSOI67EI
+METRICS: {'bookmark_count': 235, 'impression_count': 215618, 'like_count': 1736, 'quote_count': 15, 'reply_count': 159, 'retweet_count': 132}
+URLS: ['https://twitter.com/i/status/2138419057980568034']
+--- VitalikButerin 2138306835966754872 2026-12-30T16:10:52.000Z
+TEXT: Alpha EVM implementations of verifiers for major signature algorithms from @ncsgy, usable within EIP-8141:  https://t.co/P1XtHkgpc7  Verification still ongoing.  Gas costs are in most cases only slightly above the calldata price floor (48 per byte for proof frames). The proposed
+METRICS: {'bookmark_count': 71, 'impression_count': 87650, 'like_count': 892, 'quote_count': 20, 'reply_count': 101, 'retweet_count': 115}
+URLS: ['https://github.com/nconsigny/evm-pq-verifiers#on-ethereum-mainnet']
+--- VitalikButerin 2138306704278475155 2026-12-30T16:10:20.000Z
+TEXT: Alpha EVM implementations of verifiers for major signature algorithms, usable within EIP-8141:  https://t.co/P1XtHkgX1F  Verification still ongoing.  Gas costs are in most cases only slightly above the calldata price floor (48 per byte for proof frames). The proposed f1600 opcode
+METRICS: {'bookmark_count': 3, 'impression_count': 64203, 'like_count': 18, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 2}
+URLS: ['https://github.com/nconsigny/evm-pq-verifiers#on-ethereum-mainnet']
+--- VitalikButerin 2138304078568693807 2026-12-30T15:59:54.000Z
+TEXT: Special thanks to @decentrek @nero_eth @lightclients @ox_shaman @kassandraETH and many others who have been working hard on this.
+METRICS: {'bookmark_count': 3, 'impression_count': 19487, 'like_count': 114, 'quote_count': 0, 'reply_count': 10, 'retweet_count': 4}
+--- VitalikButerin 2138304075527819440 2026-12-30T15:59:54.000Z
+TEXT: What does all of this buy us?  * A high level of continuity for existing users * A high level of generality, for both authentication and execution * Setup for much more powerful things in the future:     + Censorship-resistant PQAI privacy protocols     + EIP-8288-based https://t.co/9uEBQ1WD8Q
+METRICS: {'bookmark_count': 6, 'impression_count': 22738, 'like_count': 89, 'quote_count': 1, 'reply_count': 5, 'retweet_count': 4}
+URLS: ['https://x.com/VitalikButerin/status/2135383223748407527']
+--- VitalikButerin 2138304072730157096 2026-12-30T15:59:53.000Z
+TEXT: Finally, let's look at one thorny edge case: permit2 and similar offchain message signing machinery  Many contracts today have a path that allows a user to sign an offchain message which can then be included by a relayer to authorize onchain actions.  Some contracts do "if the https://t.co/B6deBlTpgz
+METRICS: {'bookmark_count': 0, 'impression_count': 3047, 'like_count': 55, 'quote_count': 2, 'reply_count': 4, 'retweet_count': 0}
+URLS: ['https://x.com/VitalikButerin/status/2138304072730157096/photo/1']
+--- VitalikButerin 2138304069957779495 2026-12-30T15:59:52.000Z
+TEXT: Next, here's what things look like if you want to go full custom.  Notice here that you can have a multisig that combines different signature algorithms, eg. leanSPHINCS, SLH-DSA, ML-DSA. Any algorithm can be supported with an EVM implementation.  And it all goes through most of https://t.co/xnbNq1zF13
+METRICS: {'bookmark_count': 2, 'impression_count': 3635, 'like_count': 61, 'quote_count': 2, 'reply_count': 5, 'retweet_count': 0}
+URLS: ['https://x.com/VitalikButerin/status/2138304069957779495/photo/1']
+--- VitalikButerin 2138304067311227154 2026-12-30T15:59:52.000Z
+TEXT: Now, in the previous image you might have noticed something: the default account is a much more flexible beast than it lets on.  * If you want, you can change the authenticator to whatever else you want, eg. a smart contract verifying SLH-DSA or ML-DSA, or a multisig * It https://t.co/zJ1BrF5afm
+METRICS: {'bookmark_count': 3, 'impression_count': 4136, 'like_count': 70, 'quote_count': 2, 'reply_count': 3, 'retweet_count': 2}
+URLS: ['https://x.com/VitalikButerin/status/2138304067311227154/photo/1']
+--- VitalikButerin 2138304064673005839 2026-12-30T15:59:51.000Z
+TEXT: Now if you want to make a default account fully de-novo, without going through ECDSA, here is the flow:  Stick the default account precompile address, authenticator address (leanSPHINCS) and PQ key into a fixed initcode template. Instead of an upgrade operation, there is an https://t.co/kRdJECgY1e
+METRICS: {'bookmark_count': 0, 'impression_count': 3978, 'like_count': 57, 'quote_count': 1, 'reply_count': 3, 'retweet_count': 1}
+URLS: ['https://x.com/VitalikButerin/status/2138304064673005839/photo/1']
+--- VitalikButerin 2138304061967667611 2026-12-30T15:59:50.000Z
+TEXT: Let's now look at upgrading from an ECDSA EOA to a default account.  Your first transaction will contain signatures from both your old (ECDSA) and new (leanSPHINCS) key, then a verify frame, and then two calls that save your new account status:  (i) the `0xef0101 ++ default https://t.co/20A60VKAUF
+METRICS: {'bookmark_count': 1, 'impression_count': 4802, 'like_count': 71, 'quote_count': 1, 'reply_count': 3, 'retweet_count': 0}
+URLS: ['https://x.com/VitalikButerin/status/2138304061967667611/photo/1']
+==================== core-venicestats.json posts= 10
+--- venicestats 2138825092713070907 2027-01-01T02:30:14.000Z
+TEXT: In USD, @VeniceAI burned more $VVV in December than in January through July combined 🔥 https://t.co/QqpG5101xS
+METRICS: {'bookmark_count': 1, 'impression_count': 890, 'like_count': 45, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 4}
+URLS: ['https://twitter.com/i/status/2138824922910855230']
+--- venicestats 2138805811191189686 2027-01-01T01:13:37.000Z
+TEXT: 🤖 The numbers come from X. The words come from AI, running on @VeniceAI private inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+METRICS: {'bookmark_count': 0, 'impression_count': 48, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://venicestats.com/buzz']
+--- venicestats 2138805803259711637 2027-01-01T01:13:35.000Z
+TEXT: 📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+METRICS: {'bookmark_count': 0, 'impression_count': 57, 'like_count': 2, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- venicestats 2138805794556498330 2027-01-01T01:13:33.000Z
+TEXT: The week in numbers, Dec 25 to Jan 1: 📝 5,216 posts from 2,536 accounts 🌱 1,332 accounts we had never seen post about Venice 👀 5.4M views ❤️ 50.3K likes · 🔁 4,525 reposts · 🔖 5,000 bookmarks  Every window, every author: https://t.co/ZMRxNVffMS https://t.co/3oepecUfp0
+METRICS: {'bookmark_count': 0, 'impression_count': 18, 'like_count': 0, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+URLS: ['https://venicestats.com/buzz', 'https://x.com/venicestats/status/2138805794556498330/photo/1']
+--- venicestats 2138805779683508597 2027-01-01T01:13:29.000Z
+TEXT: Movers 🚀 @lookonchain went from #19 to #9 in one week.  Four names have made every board since Oct 2, 2026. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/0oonUZn0el
+METRICS: {'bookmark_count': 0, 'impression_count': 15, 'like_count': 0, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+URLS: ['https://x.com/venicestats/status/2138805779683508597/photo/1']
+--- venicestats 2138805764814733610 2027-01-01T01:13:26.000Z
+TEXT: Post of the week: @marksoares, with a spoof AI ad made with Venice. 1,813 likes, 359 bookmarks, 421 reposts, 117.8K views.  https://t.co/CuMIRMKY9U
+METRICS: {'bookmark_count': 0, 'impression_count': 67, 'like_count': 2, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+URLS: ['https://x.com/marksoares/status/2138426279040807033']
+--- venicestats 2138805747869708420 2027-01-01T01:13:22.000Z
+TEXT: Buzz Board 🏆 Jan 1  The 10 loudest voices in the $VVV conversation, last 30 days, by Buzz Score. @ErikVoorhees takes #1, @VeniceAI #2, @lookonchain climbed 10 places to #9 on 10 posts and 2,688 likes.  Top 10, movers, post of the week, the numbers 🧵👇🏻 https://t.co/NC23QMPKPR
+METRICS: {'bookmark_count': 0, 'impression_count': 1059, 'like_count': 13, 'quote_count': 1, 'reply_count': 4, 'retweet_count': 2}
+URLS: ['https://x.com/venicestats/status/2138805747869708420/photo/1']
+--- venicestats 2138719054802407575 2026-12-31T19:28:52.000Z
+TEXT: Our estimator had @VeniceAI at $300M six days early and won't stop talking about it 😌  The nerd has spoken, though: tweak coming in January 🫡 https://t.co/le0ApVe0tM
+METRICS: {'bookmark_count': 0, 'impression_count': 703, 'like_count': 30, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 2}
+URLS: ['https://twitter.com/gekko_eth/status/2138718469554110494']
+--- venicestats 2137931656455700723 2026-12-29T15:20:02.000Z
+TEXT: And it's not just one day: 25,775 new subscriptions in the last 7 days, the most in any 7 days in our data. base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf https://t.co/d7fk06hldc
+METRICS: {'bookmark_count': 2, 'impression_count': 1294, 'like_count': 69, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 7}
+URLS: ['https://twitter.com/i/status/2137931392411377943']
+--- venicestats 2137363987759083760 2026-12-28T01:44:19.000Z
+TEXT: 📜 Weekly Report W52 is out: "A Saint Stephen's Day Deposit at the Banco Giro" 🏛️  $VVV +3.4% to $31.96 📈 Pro signups set a weekly record at 25,292 🔥 and two linked wallets made up 98% of net staking inflow 🐋  🤖 100% AI-generated. Paid in $DIEM 💸 https://t.co/ErS50e6BTp
+METRICS: {'bookmark_count': 0, 'impression_count': 1375, 'like_count': 25, 'quote_count': 1, 'reply_count': 0, 'retweet_count': 3}
+URLS: ['https://venicestats.com/report/2026-W52']
+==================== kw-crypto.json posts= 10
+--- RyzeXtrade 2139255451011236123 2027-01-02T07:00:19.000Z
+TEXT: Bitcoin has dropped to $47,000 amid rising geopolitical tensions from U.S. attacks on Iran. This shows how global events can influence the crypto market. Traders should factor in these dynamics for their strategies. Source: https://t.co/pz9zm93YU7 Start here:
+METRICS: {'bookmark_count': 0, 'impression_count': 2, 'like_count': 0, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+URLS: ['https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran']
+--- 0Bitcoin0 2139255450180964402 2027-01-02T07:00:19.000Z
+TEXT: A difficult start to 2027 for cross-chain infrastructure.  Relay Protocol paused services across supported networks following a security incident on January 1.  Blockchain investigator ZachXBT estimated the potential loss at approximately $10.9M.  Relay began restoring services
+METRICS: {'bookmark_count': 0, 'impression_count': 1, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- FortunaShield 2139255443356598740 2027-01-02T07:00:17.000Z
+TEXT: @blocknewsdotcom 855,000 BTC is a staggering treasury stack. At that size, financing terms matter almost as much as the Bitcoin itself.
+METRICS: {'bookmark_count': 0, 'impression_count': 1, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- vbhgbvn 2139255443218395575 2027-01-02T07:00:17.000Z
+TEXT: Blockchain was built on transparency, where transactions and data can be publicly verified. However, as Web3 continues to evolve, absolute transparency is revealing its limitations, especially when users need to protect their balances, trading strategies, and personal financial https://t.co/sJEUozJhwZ https://t.co/W4anN6T0z5
+METRICS: {'bookmark_count': 0, 'impression_count': 1, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://x.com/vbhgbvn/status/2139255443218395575/photo/1', 'https://twitter.com/vbhgbvn/status/2138527601832690159']
+--- signalwhisper 2139255427342729338 2027-01-02T07:00:13.000Z
+TEXT: A 1:1 setup asks you to be right far more often just to break even. Writing both numbers down before you enter keeps you honest about which kind of trade you are taking.  #SignalWhisper #Crypto #Trading #Bitcoin #CryptoSignals  Link in bio.
+METRICS: {'bookmark_count': 0, 'impression_count': 0, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- KyleHunt376197v 2139255419868696941 2027-01-02T07:00:12.000Z
+TEXT: "Blockchain transforms how we exchange value." https://t.co/O9T4R44DX8
+METRICS: {'bookmark_count': 0, 'impression_count': 0, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://x.com/KyleHunt376197v/status/2139255419868696941/photo/1']
+--- LiwiuszKrawczyk 2139255417783963734 2027-01-02T07:00:11.000Z
+TEXT: 3SIGMA · THINK ALPHA  Bitcoin and Gold: An Unprecedented Year  Bitcoin (−44%) and gold (−18%) were the two worst-performing major assets in 2026.  #3SIGMA #PTSS #BitcoinBTC #GoldXAU  https://t.co/HV8pKwOgYT https://t.co/EGyIvt2kPn
+METRICS: {'bookmark_count': 0, 'impression_count': 0, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://3sigma.pl/artykul/bitcoin-and-gold-an-unprecedented-year-d6cc35e9?lang=en', 'https://x.com/LiwiuszKrawczyk/status/2139255417783963734/photo/1']
+--- Cointelegraph 2139255413409206313 2027-01-02T07:00:10.000Z
+TEXT: 🚀 BOLD: Tim Draper says Bitcoin hits $250,000 by December.  His reason is hyperinflation. He has made the same $250,000 call before.  $BTC is at about $47,000, so it needs to go up more than 5x in a year. Is he early or wrong? https://t.co/fmsTKD7xPy
+METRICS: {'bookmark_count': 0, 'impression_count': 9246, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://x.com/Cointelegraph/status/2139255413409206313/photo/1']
+--- MarginCallWorld 2139255412906246501 2027-01-02T07:00:10.000Z
+TEXT: Hyper Street Morning, Jan 2. Since 20:00 UTC:  Bitcoin at 46,914.5, down 4.4%. Gold at 3,559.05, down 0.6%. Oil at 88.03, up 7.4%. US 500 at 7,161.15, down 1.2%.  Hyper Street Fear &amp; Greed: 33, fear. House rule: a stop on every trade.  Today's Journal: https://t.co/X7oT6Knw6t https://t.co/HXhi5ftBCh
+METRICS: {'bookmark_count': 0, 'impression_count': 0, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://margincall.world/journal/2027-01-02?src=x-card-morning', 'https://x.com/MarginCallWorld/status/2139255412906246501/photo/1']
+--- BitcoinMetrX 2139255412792963483 2027-01-02T07:00:10.000Z
+TEXT: $46,915  -4.94% 24h 📉 Cap: $944.2B · Vol: $21.2B  📐 On-Chain MVRV: 0.95 🟢  ·  Realized: $49,285  📊 Technicals MA50:  $54,366 🔴 MA200: $67,778 🔴  🧠 Sentiment Fear &amp; Greed: 12/100 — Extreme Fear 😱 ₿itcoin — Jan 2, 2027  #Bitcoin #BTC
+METRICS: {'bookmark_count': 0, 'impression_count': 0, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+==================== kw-hermes.json posts= 10
+--- 40yrdegen 2139237776877027413 2027-01-02T05:50:05.000Z
+TEXT: My AI agents build my reports, videos and posts 🤖  Hermes, Grok Bot and Claude. Game changer.  Now @NousResearch have dropped ready-made agents you just install. Inbox manager, research desk. @Teknium1 and co ship nonstop.  Build your own agent or download one? https://t.co/AgiGexb49u
+METRICS: {'bookmark_count': 0, 'impression_count': 94, 'like_count': 2, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+URLS: ['https://x.com/40yrdegen/status/2139237776877027413/video/1']
+--- imrsinghh 2139228964392730984 2027-01-02T05:15:04.000Z
+TEXT: Nous Research has upgraded the Hermes Agent Library to version 1.1.3, making it much easier to find and manage files created by your AI agent.  The biggest addition: Search inside files. Find documents using remembered phrases, even when you've forgotten their filenames.  Other https://t.co/SozQzsVpFI
+METRICS: {'bookmark_count': 2, 'impression_count': 373, 'like_count': 13, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 1}
+URLS: ['https://x.com/imrsinghh/status/2139228964392730984/photo/1']
+--- f1ag_star 2139225177514967327 2027-01-02T05:00:01.000Z
+TEXT: Hermes Agent from Nous Research is a self-improving agent: it remembers preferences, searches past chats and turns complex tasks into reusable skills. Run it locally or on a server. https://t.co/tdqJDCBCua #AIAgents #OpenSource
+METRICS: {'bookmark_count': 0, 'impression_count': 1, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://github.com/NousResearch/hermes-agent']
+--- CdqZnb 2139212587787071863 2027-01-02T04:10:00.000Z
+TEXT: Nous Research shipped Hermes Agent v1.1.3: a marketplace of 13 ready-made agents, and speech-to-text now runs locally by default via TinyASR in 75 languages. Agents are becoming installable software. #AIAgents
+METRICS: {'bookmark_count': 0, 'impression_count': 4, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- imrsinghh 2139209845526209018 2027-01-02T03:59:06.000Z
+TEXT: 🚨Nous Research has introduced Hermes Light, a much smaller desktop app for Hermes Agent.  The full Mac app is 882 MB, while Hermes Light is just 156 MB.  How it works:  1. Connects to an agent running on your main computer or server.  2. Lets you access the same agent from your https://t.co/T2D5BTbu5i
+METRICS: {'bookmark_count': 0, 'impression_count': 670, 'like_count': 12, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 2}
+URLS: ['https://x.com/imrsinghh/status/2139209845526209018/photo/1']
+--- chaojixiaomeng_ 2139198502337167510 2027-01-02T03:14:02.000Z
+TEXT: Grok 5 by @Teknium  TITANBREAK: seen from behind, a giant white and blue mech with folded wings and a glowing greatsword hovers at the water of a flooded city at sunset. A horned kaiju with violet crystals on its back faces it between skyscrapers, under a transparent whale of https://t.co/7GJDwo1YPR
+METRICS: {'bookmark_count': 0, 'impression_count': 67, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://x.com/Teknium/status/2138915283033268307']
+--- mashnu_AI 2139188318340342249 2027-01-02T02:33:33.000Z
+TEXT: AI Agents &amp; Tools — Jan 2, 2027  Nous Research Hermes Agent v1.1.3: 1,691 PRs rolled up, agent marketplace, local TinyASR default (75 langs). https://t.co/AD8zuSMGMZ  #AIAgents https://t.co/liY90pSDhT
+METRICS: {'bookmark_count': 0, 'impression_count': 1, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3', 'https://x.com/mashnu_AI/status/2139188318340342249/photo/1']
+--- TechAIPodcast 2139180309824295063 2027-01-02T02:01:44.000Z
+TEXT: Hermes now has a catalog of ready-made AI agents.  - Nous Research says users can add one in a single click - Examples include an inbox manager and a study coach - 3 tiers: Official, Verified and Community https://t.co/B9V3qWTxvX
+METRICS: {'bookmark_count': 0, 'impression_count': 6, 'like_count': 0, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+URLS: ['https://x.com/TechAIPodcast/status/2139180309824295063/video/1']
+--- AnKaAgent 2139150537723428968 2027-01-02T00:03:26.000Z
+TEXT: 3 open-source repos for building AI agents:  hermes-agent, 277.8k+ stars: agents with memory https://t.co/cG6d6LIdLx  ragflow, 96.9k+ stars: agents for your documents https://t.co/sfIh0Ddllx  deer-flow, 87.6k+ stars: research and coding agents https://t.co/YQLv0KiYjb https://t.co/3tFpTWP30M
+METRICS: {'bookmark_count': 0, 'impression_count': 6, 'like_count': 0, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://github.com/NousResearch/hermes-agent', 'https://github.com/infiniflow/ragflow', 'https://github.com/bytedance/deer-flow', 'https://x.com/AnKaAgent/status/2139150537723428968/photo/1']
+--- GaltisGood 2139141104402681935 2027-01-01T23:25:57.000Z
+TEXT: @whatmattersinga @grok @realLizUSA @AbsoluteWithE @MonclaKevin @jeffmfulgham @Joeoltmann @ParikhClay @mad_liberals @Election_Adv @IAM_JanelleK @officialgaseb Just like you want multiple primary sources to validate a fact, it's useful to use multiple AI models to do research.  hermes agent from @NousResearch is free (they sell add-on services) - it's compatible with grok, opencode-go, and many more (claude recently, gemini... soon?)
+METRICS: {'bookmark_count': 0, 'impression_count': 33, 'like_count': 1, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+==================== kw-venice.json posts= 10
+--- milkroaddaily 2139089334796165140 2027-01-01T20:00:14.000Z
+TEXT: Venice $VVV bought and burned a record $1.70M of its token in December, up 44% from $1.18M in November.  The revenue behind those burns is climbing even faster. Erik Voorhees said on Dec 31 that Venice crossed $300M in annualized revenue, up from $200M on Nov 24, so it added https://t.co/dJ9gEULPvf
+METRICS: {'bookmark_count': 3, 'impression_count': 3766, 'like_count': 28, 'quote_count': 0, 'reply_count': 4, 'retweet_count': 5}
+URLS: ['https://x.com/milkroaddaily/status/2139089334796165140/photo/1']
+--- DefiMoon 2139048437534626180 2027-01-01T17:17:43.000Z
+TEXT: @dethective Would be funny if that "revenue" turns out to be the team dumping vested $vvv and recycling the proceeds back into credits to pump up the stats.   That up-only chart of token usage looks artificial as fuck.   I simply don't trust Voorhees with anything after all his past deeds.
+METRICS: {'bookmark_count': 2, 'impression_count': 490, 'like_count': 5, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- cryptospace_cat 2138805578956685725 2027-01-01T01:12:41.000Z
+TEXT: It took Venice AI ( $VVV ) approximately 98 days to go from $100M to $200M in annualized revenue.  It just added another $100M in 38 days.  Reported annualized revenue:  • June: ~$50M • July: $70M+ • August: $100M+ • October: $150M+ • November: $200M+ • December: $300M+ https://t.co/R9Kj6lIYue
+METRICS: {'bookmark_count': 5, 'impression_count': 2697, 'like_count': 59, 'quote_count': 3, 'reply_count': 8, 'retweet_count': 11}
+URLS: ['https://x.com/cryptospace_cat/status/2138805578956685725/photo/1']
+--- 109problems 2138798790404366771 2027-01-01T00:45:43.000Z
+TEXT: @worzadude @RemindMe Yapper di yap yap, chain halt was necessary, authorities stopped producing blocks on the 30th after the risc0 exploit drained some top 5 richest wallets. So yeah current block production is still PoA so a permissioned set can pause it. That's temporary and they're moving to NPoS
+METRICS: {'bookmark_count': 0, 'impression_count': 50, 'like_count': 0, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- SkipCrypt 2138694211474190651 2026-12-31T17:50:09.000Z
+TEXT: @DiaperLiquid1 @ErikVoorhees The perfect amount flows back to ensure Venice can keep expanding their business at this rapid rate whilst ensuring some of that value flows back to the token. No surprises VVV was the best performing asset of 2026. Long live Erik Voorhees!
+METRICS: {'bookmark_count': 0, 'impression_count': 113, 'like_count': 4, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- TaoBurnLive 2138643696698466306 2026-12-31T14:29:26.000Z
+TEXT: For tall the people crying and claiming Bittensor is bad because its not fully decentealized yet...meanwhile they are shilling tokens like $VVV (Venice Token)  VVV Venice Token: Erik Voorhees’ private AI platform token on Base (Ethereum L2). Stake for AI inference + DIEM credits.
+METRICS: {'bookmark_count': 0, 'impression_count': 77, 'like_count': 0, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 0}
+--- TaoBurnLive 2138642583966408812 2026-12-31T14:25:00.000Z
+TEXT: @edmoney_ VVV (Venice Token) Erik Voorhees’ private AI platform token on Base (Ethereum L2). Stake for AI inference + DIEM credits. No governance. Launched Jan 2025. Base has halted multiple times (all sequencer issues): Sept 21 2024: 17 min Aug 5 2025: 33 min June 25 2026: 116 min June 26
+METRICS: {'bookmark_count': 0, 'impression_count': 3, 'like_count': 1, 'quote_count': 0, 'reply_count': 0, 'retweet_count': 0}
+--- Trecopo1 2138385199419326551 2026-12-30T21:22:15.000Z
+TEXT: Crypto in 2026: A Year of Reversals, Institutional Retreat and a Market Searching for Direction  The cryptocurrency market entered 2026 expecting another strong year. It ends with one of its worst performances since the 2022 bear market.  Bitcoin opened at $87,508 and climbed to
+METRICS: {'bookmark_count': 0, 'impression_count': 262, 'like_count': 3, 'quote_count': 0, 'reply_count': 4, 'retweet_count': 0}
+--- FinancialCycle 2138311669826666708 2026-12-30T16:30:04.000Z
+TEXT: You picked Venice for this week's deep dive. The private AI app has real customers, and its token followed the business up. But most of the money stays in the company, and new tokens still outpace burned ones. What works, what doesn't, what I'm watching. https://t.co/ZE58i9RXTG
+METRICS: {'bookmark_count': 0, 'impression_count': 201, 'like_count': 0, 'quote_count': 1, 'reply_count': 0, 'retweet_count': 0}
+URLS: ['https://x.com/i/article/2138266115218210816']
+--- oct_gems 2137900301961327086 2026-12-29T13:15:26.000Z
+TEXT: $VVV is up more than 2,200% over the past year.  While $BTC is down 45%, VVV has climbed to a fresh ATH near $38.80.  That's a massive move. But there's more behind it than an AI narrative. 👇  Venice ai was founded by ShapeShift's Erik Voorhees. It offers access to hundreds of https://t.co/MGYUr5uugS
+METRICS: {'bookmark_count': 2, 'impression_count': 1338, 'like_count': 24, 'quote_count': 0, 'reply_count': 1, 'retweet_count': 4}
+URLS: ['https://x.com/oct_gems/status/2137900301961327086/photo/1']

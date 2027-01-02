@@ -1,0 +1,31 @@
+=== ct-binance-restricts-kucoin-transactions-following-eu-sanctions.htm :: Binance Blocks KuCoin Transfers Under EU Russia Sanctions
+DESC: Binance has imposed transaction restrictions on 16 entities, including KuCoin, following the EU’s 22nd package of sanctions against Russia.
+BODY: 
+
+=== ct-bitget-receives-full-vasp-license-dubais-vara.htm :: Bitget Secures Dubai License for Spot and Margin Trading
+DESC: Bitget secured a Dubai crypto exchange license and plans to offer spot and margin trading with up to 5x leverage pending operational approval.
+BODY: 
+
+=== ct-bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch.htm :: Bittensor Deploys Post-Quantum Blockchain Security
+DESC: Bittensor adopts ML-DSA signatures and introduces an emergency wallet recovery mechanism as the crypto industry prepares for AI and quantum threats.
+BODY: 
+
+=== ct-broadridge-pilots-stock-tokenization-employee-shareholders.htm :: Broadridge Tests Stock Tokenization for Employees
+DESC: The pilot allows eligible employees to convert their shares into blockchain-based tokens while retaining voting rights, with plans for a broader shareholder rollout.
+BODY: 
+
+=== ct-france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations.htm :: France Passes 2027 Budget Without Stablecoin Swap Tax
+DESC: France’s 2027 budget excluded proposals to tax stablecoin swaps, require self-custody wallet reporting and extend the exit tax to crypto.
+BODY: 
+
+=== ct-sec-staff-grants-relief-bullish-equiniti-stock-tokenization.htm :: SEC Relief Advances Bullish’s Stock Tokenization Plans
+DESC: SEC staff issued no-action relief for Equiniti’s tokenization program, paving the way for real-time transfers between brokerage accounts and digital wallets.
+BODY: 
+
+=== ct-texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers.htm :: Texas Rejects Trump-Backed American Bitcoin’s Grid Fee Proposal
+DESC: Texas approved new electricity transmission rules that could make it harder for Bitcoin miners to lower their power bills by temporarily shutting down operations.
+BODY: 
+
+=== ct-what-happened-in-crypto-today.htm :: Today in Crypto: SEC Stock Tokenization Relief, Bitcoin and Ethereum Quantum Upgrades
+DESC: Today in crypto, SEC staff issued no-action relief for Bullish and Equiniti’s stock tokenization program, while Bitcoin and Ethereum weighed quantum security changes.
+BODY: 

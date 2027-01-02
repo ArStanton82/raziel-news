@@ -1,0 +1,183 @@
+--- hermes-agent commits: 15
+68f6f3b 2026-12-19T04:26:51Z Teknium :: fix(vertex): route Google thought parts through one shared helper
+f1144a4 2026-12-19T04:09:22Z Teknium :: test: trim Vertex thought-stream tests to invariants
+d1b0914 2026-12-19T04:07:45Z Teknium :: fix(vertex): join flagged thought text with delta reasoning instead of dropping it
+7701526 2026-11-23T01:42:52Z Josh Holt :: fix(vertex): route extra_content.google.thought deltas to reasoning
+bd569a8 2026-12-19T06:13:53Z kshitijk4poor :: Check proposal branches and PRs before writes, including in preview; exercise real rerun state
+d8effab 2026-12-18T12:00:28Z kshitijk4poor :: Use a valid hexadecimal core SHA in the translation checkpoint fixture
+1541bb7 2026-12-18T07:40:58Z kshitijk4poor :: Stage candidate pins, retire superseded bot proposals and show translation lag
+5cd76c3 2026-12-17T12:00:36Z kshitijk4poor :: Require manual catalog review when pack languages or compatibility change
+a4a8961 2026-12-17T11:44:06Z kshitijk4poor :: Separate catalog admission from workflow changes per catalog policy
+318c847 2026-12-17T11:41:13Z kshitijk4poor :: Bound catalog API calls and use explicit portable encodings
+4a31ac1 2026-12-17T11:31:16Z kshitijk4poor :: Scope catalog proposals to the current pin and require the protected App
+3e69d7c 2026-12-17T11:02:53Z kshitijk4poor :: feat(catalog): add opt-in Hermes language packs and main-only pin proposals
+53007fb 2026-12-19T06:41:13Z kshitijk4poor :: test(state): a state_meta prefix seek returns what the escaped LIKE scan did, edge characters included
+9b2e5d0 2026-12-19T06:31:39Z Teknium :: fix(persistence): a cached profile-home answer follows a link switched inside its target
+d9a4469 2026-12-19T05:57:27Z Teknium :: fix(gateway): an idle full collection no longer walks the whole boot heap with the GIL held
+--- hermes-official-plugins commits: 8
+76b76ff 2026-12-19T04:35:33Z Teknium :: rea: correct build-computer availability and export consent disclosures
+9fa5872 2026-12-19T04:10:03Z Teknium :: rea: bump rea-agents 6.7.0 -> 7.1.0
+5c81145 2026-12-18T22:20:27Z Teknium :: test(directsdk): probe deadline tests check the read wait itself, not teardown time
+163981f 2026-12-18T21:18:54Z Teknium :: test(directsdk): the timed-out probe test's bound separates on-time from waited-for-CLI by a wide margin
+efc918e 2026-12-18T15:45:39Z Teknium :: feat(advanced-delegation): --show lists a route's tool cap and brief; README says a cap is per toolset
+665f5d7 2026-12-18T15:31:35Z Teknium :: fix(advanced-delegation): route instructions degrade on older cores; caps still never drop
+41cd060 2026-12-03T04:18:43Z Teknium :: test(advanced-delegation): route persona keys test runs against older cores too
+6f9669c 2026-12-03T04:12:58Z Teknium :: feat(advanced-delegation): model routes carry standing instructions and a toolset cap
+--- hermes-agent-self-evolution commits: 5
+d5e0fc6 2026-12-17T23:08:27Z Teknium :: fix(verification): compare only collection imports both runs loaded
+281e061 2026-12-17T22:54:01Z Teknium :: fix(scripts): let graded runs autoload installed pytest plugins
+6ec75e9 2026-12-17T22:42:25Z Teknium :: feat(verification): grade repairs alongside identical setup skips
+1e36e70 2026-12-17T22:36:33Z Teknium :: feat(verification): cover calls on threads the test started
+71796ad 2026-12-17T22:22:09Z Teknium :: feat(verification): count calls into co-sources as coverage
+--- releases: 3
+v1.0.7 name=Hermes Agent v1.0.7 published=2026-12-18T07:05:25Z prerelease=False assets=0
+# Hermes Agent v1.0.7
+
+**Release Date:** December 17, 2026
+
+> Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.
+
+<!-- HERMES_BUILDS_TABLE -->
+
+## Desktop downloads
+
+| Platform | Installer |
+|---|---|
+| macOS · Apple Silicon | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-mac-arm64.dmg) |
+| Windows · Universal | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-2026.8429.1051.0-win.msixbundle) |
+| Windows · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-win-x64.msixbundle) |
+| Windows · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-win-arm64.msixbundle) |
+| Linux · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-linux-x86_64.AppImage) |
+| Linux · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-linux-arm64.AppImage) |
+
+<!-- /HERMES_BUILDS_TABLE -->
+
+## About this release
+
+Measured at commit `364f6582025d`, the window since v1.0.6 contains **398 non-merge commits** across **925 changed files** (+34,855 / −5,160), **148 merged PRs** and **32 
+canary.20261218T064609Z-v1.0.6 name=Hermes Agent canary canary.20261218T064609Z-v1.0.6 published=2026-12-18T07:22:18Z prerelease=True assets=0
+# Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6)
+
+**Release Date:** December 18, 2026
+
+<!-- HERMES_BUILDS_TABLE -->
+## Downloads
+
+### Hermes Desktop
+
+| OS | Architecture | Download |
+|---|---|---|
+| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousresearch.com/releases/tag/canary.20261218T064609Z-v1.0.6/HermesBundled-1.0.6_canary.20261218T064609Z-mac-arm64.dmg) |
+| Windows | x86 (64-bit) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261218T064609Z-v1.0.6/HermesBundled-1.0.6_canary.20261218T064609Z-win-x64.msixbundle) |
+| Windows | ARM (arm64 / aarch64) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261218T064609Z-v1.0.6/HermesBundled-1.0.6_canary.20261218T064609Z-win-arm64.msixbundle) |
+
+### Native install/chat smoke
+
+Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified.
+
+| Packages | Smoke status |
+|---|---|
+| macOS DMG + ZIP (arm64) | Passed |
+| Windows MSIX (arm64) | Passed |
+| Windows MSIX (x64) | Passed |
+<!-- /HERMES_BUILDS_TABLE -->
+
+## ✨ Features
+
+- Prompt-suggestions): skip cache-write on trailing prediction prompt and tighten prompt ([`8
+canary.20261217T064500Z-v1.0.6 name=Hermes Agent canary canary.20261217T064500Z-v1.0.6 published=2026-12-17T07:22:00Z prerelease=True assets=0
+# Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6)
+
+**Release Date:** December 17, 2026
+
+<!-- HERMES_BUILDS_TABLE -->
+## Downloads
+
+### Hermes Desktop
+
+| OS | Architecture | Download |
+|---|---|---|
+| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousresearch.com/releases/tag/canary.20261217T064500Z-v1.0.6/HermesBundled-1.0.6_canary.20261217T064500Z-mac-arm64.dmg) |
+| Windows | x86 (64-bit) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261217T064500Z-v1.0.6/HermesBundled-1.0.6_canary.20261217T064500Z-win-x64.msixbundle) |
+| Windows | ARM (arm64 / aarch64) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261217T064500Z-v1.0.6/HermesBundled-1.0.6_canary.20261217T064500Z-win-arm64.msixbundle) |
+
+### Native install/chat smoke
+
+Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified.
+
+| Packages | Smoke status |
+|---|---|
+| macOS DMG + ZIP (arm64) | Passed |
+| Windows MSIX (arm64) | Passed |
+| Windows MSIX (x64) | Passed |
+<!-- /HERMES_BUILDS_TABLE -->
+
+## ✨ Features
+
+- Plugins): let plugins call Nous Portal through credentialed_provider_request ([`e56ab692`](
+--- expanded urls per file
+core-BitcoinMagazine.json id=2134077625748594923 https://jobs.b.tc/careers-database/sales-development-representative-1-1
+core-BitcoinMagazine.json id=2134077625748594923 https://x.com/BitcoinMagazine/status/2134077625748594923/photo/1
+core-BitcoinMagazine.json id=2134050910083174654 https://x.com/BitcoinMagazine/status/2134050910083174654/photo/1
+core-BitcoinMagazine.json id=2134035403116036373 https://x.com/BitcoinMagazine/status/2134035403116036373/video/1
+core-BitcoinMagazine.json id=2134019975811666418 https://x.com/BitcoinMagazine/status/2134019975811666418/photo/1
+core-BitcoinMagazine.json id=2134006861087064166 https://x.com/BitcoinMagazine/status/2134006861087064166/photo/1
+core-BitcoinMagazine.json id=2133998518717341905 https://saltlending.com/bmtv/?utm_source=splashcards&utm_campaign=52783658-BMTV
+core-BitcoinMagazine.json id=2133998518717341905 https://x.com/BitcoinMagazine/status/2133998518717341905/photo/1
+core-BitcoinMagazine.json id=2133990656075080089 https://x.com/BitcoinMagazine/status/2133990656075080089/video/1
+core-BitcoinMagazine.json id=2133974797281374620 https://x.com/BitcoinMagazine/status/2133974797281374620/photo/1
+core-BitcoinMagazine.json id=2133959192939528231 https://x.com/BitcoinMagazine/status/2133959192939528231/photo/1
+core-BitcoinMagazine.json id=2133945887411822703 https://x.com/watchbmtv/status/2133942994751357299?a=Vuz7Wfemdyczx22lmjU&s=20
+core-CFTC.json id=2133671770196484428 https://www.cftc.gov/PressRoom/PressReleases/9338-26
+core-CFTC.json id=2133215806951465031 https://x.com/CFTC/status/2133215806951465031/photo/1
+core-CFTC.json id=2133215806951465031 https://x.com/CFTC/status/2133215806951465031/photo/2
+core-CFTC.json id=2133215806951465031 https://x.com/CFTC/status/2133215806951465031/photo/3
+core-CFTC.json id=2133215806951465031 https://x.com/CFTC/status/2133215806951465031/photo/4
+core-CFTC.json id=2132912651680514177 https://www.cftc.gov/PressRoom/PressReleases/9337-26
+core-CFTC.json id=2132503399648072097 https://www.cftc.gov/PressRoom/PressReleases/9336-26
+core-CoinDesk.json id=2134030945900716217 https://www.youtube.com/watch?v=d5yxVbYSVGA
+core-CoinDesk.json id=2134030945187704886 https://x.com/CoinDesk/status/2134030945187704886/video/1
+core-CoinDesk.json id=2134015845672067235 https://x.com/CoinDesk/status/2134015845672067235/video/1
+core-CoinDesk.json id=2134001684695093378 https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization
+core-CoinDesk.json id=2133989421959750123 https://x.com/CoinDesk/status/2133989421959750123/video/1
+core-CoinDesk.json id=2133970559243526632 https://x.com/CoinDesk/status/2133970559243526632/video/1
+core-CoinDesk.json id=2133955459828638073 https://www.coindesk.com/research/usdrf-real-world-yield-enters-the-evm-arena
+core-CoinDesk.json id=2133955459400806833 https://x.com/CoinDesk/status/2133955459400806833/photo/1
+core-CoinDesk.json id=2133955458935222552 https://x.com/CoinDesk/status/2133955458935222552/photo/1
+core-HermesWatcher.json id=2134166871276699697 https://x.com/HermesWatcher/status/2134166871276699697/video/1
+core-HermesWatcher.json id=2134106479028473985 https://x.com/HermesWatcher/status/2134106479028473985/video/1
+core-JonShapeShift.json id=2133984754169213077 https://twitter.com/veniceai/status/2133981667287285952
+core-JonShapeShift.json id=2132884859253363143 https://twitter.com/erikvoorhees/status/2132869389833887956
+core-JonShapeShift.json id=2132535226253635750 https://twitter.com/veniceai/status/2132532596253086174
+core-NousResearch.json id=2133997777839604022 https://hermesagent.com/mobile
+core-NousResearch.json id=2133997777839604022 https://x.com/NousResearch/status/2133997777839604022/video/1
+core-venicestats.json id=2133740594350428223 https://venicestats.com/buzz
+core-venicestats.json id=2133740577615212839 https://venicestats.com/buzz
+core-venicestats.json id=2133740577615212839 https://x.com/venicestats/status/2133740577615212839/photo/1
+core-venicestats.json id=2133740562696020104 https://x.com/venicestats/status/2133740562696020104/photo/1
+core-venicestats.json id=2133740547743338878 https://x.com/LYSIOS/status/2132531730540310618
+core-venicestats.json id=2133740530655768833 https://x.com/venicestats/status/2133740530655768833/photo/1
+core-venicestats.json id=2132278982448152896 https://venicestats.com/report/2026-W50
+core-venicestats.json id=2132268252680384657 https://venicestats.com/diem
+core-venicestats.json id=2132268252680384657 https://twitter.com/i/status/2132268039588757837
+core-venicestats.json id=2131931046199308523 https://venicestats.com/diem
+core-venicestats.json id=2131931046199308523 https://x.com/venicestats/status/2131931046199308523/photo/1
+kw-crypto.json id=2134182241194344528 https://x.com/0x_Amara_web3/status/2134182241194344528/video/1
+kw-crypto.json id=2134182241194344528 https://twitter.com/Cere_Bree/status/2133925254607102233
+kw-crypto.json id=2134182238023819421 https://x.com/MichaelHuang232/status/2134182238023819421/photo/1
+kw-crypto.json id=2134182235620176157 https://t.me/PremiumTradingCommunity
+kw-crypto.json id=2134182235620176157 https://x.com/TSFX_forex/status/2134182235620176157/photo/1
+kw-crypto.json id=2134182233389023294 https://x.com/keinntwo/status/2134182233389023294/photo/1
+kw-crypto.json id=2134182233389023294 https://twitter.com/i/status/2133690966150451429
+kw-crypto.json id=2134182226871087472 https://x.com/zonefolk_/status/2134182226871087472/photo/1
+kw-crypto.json id=2134182206289375436 https://x.com/MayankxWeb3/status/2134182206289375436/video/1
+kw-hermes.json id=2134160241818550475 https://github.com/NousResearch/hermes-agent-self-evolution
+kw-hermes.json id=2134086842907873563 https://twitter.com/tonbistudio/status/2133979379432927330
+kw-hermes.json id=2134079471653151020 https://portal.nousresearch.com/r/realistsec
+kw-hermes.json id=2134076219909902607 https://discoverhermes.com
+kw-hermes.json id=2134076219909902607 https://x.com/TatianaBra22885/status/2134076219909902607/photo/1
+kw-venice.json id=2133549784371986801 https://x.com/i/article/2133548359629881344
+kw-venice.json id=2133044080540270635 https://x.com/0xzxcom/status/2133044080540270635/photo/1
+kw-venice.json id=2133044080540270635 https://x.com/0xzxcom/status/2133044080540270635/photo/2
+kw-venice.json id=2132666576033972648 https://x.com/i/article/2132160254104260608
+kw-venice.json id=2131692073715736704 https://x.com/CryptoTeca__/status/2131692073715736704/photo/1

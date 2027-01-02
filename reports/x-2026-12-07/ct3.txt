@@ -1,0 +1,94 @@
+====================================================================================================
+FILE: reports/x-2026-12-07/ct-nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters.htm
+NSA Weighs Restrictions on AI Cryptography Research
+NSA mulls restrictions on AI-powered cryptography research: Reuters
+Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.
+The US National Security Agency is reportedly weighing sweeping restrictions on AI-powered cryptography research by AI companies amid growing concerns that advances in artificial intelligence could undermine widely-used cryptographic systems.
+The potential rules include requiring researchers to obtain US government-issued security clearances for sensitive cryptography work and restricting commercial users’ access to certain AI capabilities,
+to Reuters, citing two people familiar with the matter.
+The NSA is also reportedly considering requiring AI companies to share significant cryptography-breaking discoveries with the agency before disclosing them more widely.
+The deliberations come amid reports that AI models developed by OpenAI, Anthropic and Google have made faster-than-expected progress in solving complex mathematical problems that underpin mdoern cryptographic systems, raising fears that some could become compromised sooner than anticipated.
+Google, OpenAI and Anthropic have already paused certain cryptography research at the NSA’s request, according to Reuters’ sources. Google paused its work in November, while Anthropic has reportedly been in a “holding pattern” since October.
+last week that OpenAI has directed researchers to avoid AI use for cryptography-breaking math.
+Crypto industry braces for potential breakthroughs
+The reported considerations come days after the NSA urged operators of US national security systems to accelerate migration to post-quantum-resistant cryptography.
+Last week, over 2,300 Bitcoin mined in 2009 and 2010 were moved to addresses that conceal their public keys after sitting dormant for more than 16 years. Bitcoin briefly fell to just over $41,000 on Friday after a rumor (quickly debunked) of an existential threat to the protocol.
+Then on Sunday, the Ethereum Foundation urged users of crypto mixer
+over the coming weeks, warning that the cryptography underpinning the protocol should now be considered insecure, even against conventional computers.
+that while modern cryptographic systems have weaknesses, they face no immediate threat.
+Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
+Start your day with crypto news and analysis for a professional audience.
+Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance with Cointelegraph’s
+and aims to provide accurate and timely information. Readers are encouraged to verify information independently.
+OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
+Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
+Trump signs law making data centers pay their own grid costs
+BN254 explained: What Ethereum’s warning means for crypto
+Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+France’s DeFi liability proposal could leave platforms paying
+Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
+Cointelegraph is committed to providing independent, high-quality journalism across the crypto, blockchain, AI, and fintech industries.
+All news, reviews, and analyses are produced with full journalistic independence and integrity. For more details on our standards and processes, please read our
+====================================================================================================
+FILE: reports/x-2026-12-07/ct-payward-wins-conditional-occ-approval-for-us-national-trust-bank.htm
+Payward wins conditional OCC approval for trust bank
+Payward wins conditional OCC approval for US national trust bank
+The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.
+Payward, an integrated financial services and market infrastructure platform and parent of crypto exchange Kraken, was granted conditional approval by the US Office of the Comptroller of the Currency to charter Payward National Trust Company, a national trust bank that would provide fiduciary custody and other services primarily for digital assets.
+The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight, the company said in a
+After it meets the rest of the OCC conditions and becomes operational, Payward National Trust would serve institutional clients and individual customers with bank-level custody and trust services for digital assets.
+that Kraken Financial, Payward’s Wyoming Special Purpose Depository Institution, was granted a limited-purpose master account by the US Federal Reserve Bank of Kansas City, giving it direct access to the Fed’s core payments system in a first for the crypto industry.
+“In the third quarter of 2026, we averaged $43 billion in assets on platform across 7.1 million funded accounts. That is not one kind of client, and no single charter fits all of them. An active trader and a fund with a fiduciary mandate answer to different rules. Kraken Financial is our Wyoming bank. PNTC would add a national trust bank under OCC supervision, so clients could choose the structure their mandate requires,” said Arjun Sethi, co-CEO of Payward, in the news release.
+Magazine: EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
+Get the day’s top crypto stories in a quick, daily read.
+Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance with Cointelegraph’s
+and aims to provide accurate and timely information. Readers are encouraged to verify information independently.
+Meta has cut 1.5M teen accounts following Australia social media ban: Reuters
+FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution
+CFTC sets out public-interest test for prediction markets
+BN254 explained: What Ethereum’s warning means for crypto
+Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
+France’s DeFi liability proposal could leave platforms paying
+Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
+Cointelegraph is committed to providing independent, high-quality journalism across the crypto, blockchain, AI, and fintech industries.
+All news, reviews, and analyses are produced with full journalistic independence and integrity. For more details on our standards and processes, please read our
+====================================================================================================
+FILE: reports/x-2026-12-07/ct-cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says.htm
+Ethereum Foundation Warns BN254 Should Be Treated As Insecure
+Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.
+The Ethereum Foundation has urged users of crypto mixer Tornado Cash to “calmly” withdraw their funds over the coming weeks, warning that BN254, an elliptic curve used to verify zero-knowledge proofs when a user withdraws funds, “should be treated as insecure.”
+on Sunday, Ethereum Foundation researchers Justin Drake and Antonio Sanso warned that BN254, which underpins several blockchain privacy protocols, should now be considered insecure even against attackers using conventional computers.
+“The BN254 curve can no longer be trusted,” Drake
+in a post on X. “BN254 has been the bedrock of curve-based SNARKs on Ethereum since the introduction of the pairing precompile in 2017. For nine years it has served us well. This is the end of an era.”
+The concern is that an attacker could forge cryptographic proofs that protocols such as Tornado Cash rely on to verify the legitimacy of withdrawals, potentially allowing them to withdraw funds they never deposited. Tornado Cash has $480 million in total value locked at the time of writing,
+Outside of Tornado Cash, protocols using BN254 include privacy protocols such as
+, as well as many in the ZK ecosystem, though they differ widely in how much they rely on the elliptic curve.
+BN254 warning based on “whisper networks,” Buterin says
+However, Ethereum co-founder Vitalik Buterin
+the warning is not based on any new attacks or direct knowledge of any rumored breakthroughs.
+In a post on X on Sunday, Buterin explained that BN254’s estimated security had already fallen to around 78 bits, even before accounting for any potential new breakthroughs in cryptography-breaking techniques.
+He speculated that rumored breakthroughs could further reduce its effective security to around 60 bits, potentially putting it within reach of well-funded attackers.
+Each additional bit of security roughly doubles the computational work needed to break a cryptographic system, meaning a reduction from 78 to 60 bits would theoretically make an attack about 262,000 times less computationally demanding.
+“Hence, it seems likely that bn254 is safe for pocket change but breakable at very high cost, and there’s a lot of uncertainty about exactly where the line is,” he said.
+There is debate over how feasible a BN254 attack is, even in its supposedly weakened state.
+Drake warned that there is now a “material chance” that “draining Tornado Cash, with a single forged proof, costs far less in compute than the hundreds of millions of dollars it currently secures.”
+OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
+However, cryptographers have questioned some of the assumptions behind the Ethereum Foundation’s warning.
+Charles Guillemet, a cryptographer and departing chief technology officer of hardware wallet maker Ledger,
+that Buterin’s estimate of 78 bits of security appeared to rely on research that had yet to be reviewed and failed to account for the enormous amount of computer memory required to carry out such an attack.
+Meanwhile, Ariel Gabizon, a cryptographer and co-creator of the PLONK zero-knowledge proof system,
+whether the purported breakthroughs in breaking elliptic curve cryptography would compound BN254’s existing weaknesses.
+Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
+Start your day with crypto news and analysis for a professional audience.
+Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance with Cointelegraph’s
+and aims to provide accurate and timely information. Readers are encouraged to verify information independently.
+Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
+Cosmos Hub eyes restart after 12-hour emergency shutdown
+XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds
+BN254 explained: What Ethereum’s warning means for crypto
+France’s DeFi liability proposal could leave platforms paying
+Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
+Cointelegraph is committed to providing independent, high-quality journalism across the crypto, blockchain, AI, and fintech industries.
+All news, reviews, and analyses are produced with full journalistic independence and integrity. For more details on our standards and processes, please read our

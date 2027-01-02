@@ -1,0 +1,1237 @@
+[
+  {
+    "sha": "03425d7634dfdbb7975386bcf4d44bbd205a4d08",
+    "node_id": "C_kwDOPRF1G9oAKDAzNDI1ZDc2MzRkZmRiYjc5NzUzODZiY2Y0ZDQ0YmJkMjA1YTRkMDg",
+    "commit": {
+      "author": {
+        "name": "Robin Fernandes",
+        "email": "robin@soal.org",
+        "date": "2026-12-27T03:12:00Z"
+      },
+      "committer": {
+        "name": "Mark S.",
+        "email": "theoldwizard123@pm.me",
+        "date": "2026-12-27T04:46:10Z"
+      },
+      "message": "fix(nous): keep the provider visible to plan models during a pause\n\nAn auxiliary call that names no model still hid the whole Nous provider,\nplan models included. Leave the health marker unset for users with a\nlinked plan; each call checks the pause itself. Normalize the model name\nfirst, so a bare `gpt-6` is recognised too.",
+      "tree": {
+        "sha": "08164632022911f479acef57adbbe683b01690b6",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/08164632022911f479acef57adbbe683b01690b6"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/03425d7634dfdbb7975386bcf4d44bbd205a4d08",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/03425d7634dfdbb7975386bcf4d44bbd205a4d08",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/03425d7634dfdbb7975386bcf4d44bbd205a4d08",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/03425d7634dfdbb7975386bcf4d44bbd205a4d08/comments",
+    "author": {
+      "login": "rewbs",
+      "id": 74455,
+      "node_id": "MDQ6VXNlcjc0NDU1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74455?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rewbs",
+      "html_url": "https://github.com/rewbs",
+      "followers_url": "https://api.github.com/users/rewbs/followers",
+      "following_url": "https://api.github.com/users/rewbs/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rewbs/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rewbs/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rewbs/subscriptions",
+      "organizations_url": "https://api.github.com/users/rewbs/orgs",
+      "repos_url": "https://api.github.com/users/rewbs/repos",
+      "events_url": "https://api.github.com/users/rewbs/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rewbs/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "unsupportedpastels",
+      "id": 274530371,
+      "node_id": "U_kgDOEF0AQw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274530371?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/unsupportedpastels",
+      "html_url": "https://github.com/unsupportedpastels",
+      "followers_url": "https://api.github.com/users/unsupportedpastels/followers",
+      "following_url": "https://api.github.com/users/unsupportedpastels/following{/other_user}",
+      "gists_url": "https://api.github.com/users/unsupportedpastels/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/unsupportedpastels/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/unsupportedpastels/subscriptions",
+      "organizations_url": "https://api.github.com/users/unsupportedpastels/orgs",
+      "repos_url": "https://api.github.com/users/unsupportedpastels/repos",
+      "events_url": "https://api.github.com/users/unsupportedpastels/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/unsupportedpastels/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6f76db672f8e6a5bf340ed1260ca71c9b45435e7",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/6f76db672f8e6a5bf340ed1260ca71c9b45435e7",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/6f76db672f8e6a5bf340ed1260ca71c9b45435e7"
+      }
+    ]
+  },
+  {
+    "sha": "6f76db672f8e6a5bf340ed1260ca71c9b45435e7",
+    "node_id": "C_kwDOPRF1G9oAKDZmNzZkYjY3MmY4ZTZhNWJmMzQwZWQxMjYwY2E3MWM5YjQ1NDM1ZTc",
+    "commit": {
+      "author": {
+        "name": "Robin Fernandes",
+        "email": "robin@soal.org",
+        "date": "2026-12-27T02:54:31Z"
+      },
+      "committer": {
+        "name": "Mark S.",
+        "email": "theoldwizard123@pm.me",
+        "date": "2026-12-27T04:46:10Z"
+      },
+      "message": "fix(nous): keep ChatGPT plan requests out of the Nous rate-limit pause\n\nAn hourly Nous limit pauses every Nous request on the machine. Models that\nrun on the user's linked ChatGPT plan have no Nous limit, so the pause\nblocked requests the gateway would have served.\n\nSkip the pause for them in the main turn and in auxiliary calls. Their\nsuccess no longer lifts the pause for other models, and their 429s, which\nare OpenAI's, no longer start one.",
+      "tree": {
+        "sha": "a2ebb5989c8e42c830af5853983bb7c0e9110c5c",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/a2ebb5989c8e42c830af5853983bb7c0e9110c5c"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/6f76db672f8e6a5bf340ed1260ca71c9b45435e7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/6f76db672f8e6a5bf340ed1260ca71c9b45435e7",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/6f76db672f8e6a5bf340ed1260ca71c9b45435e7",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/6f76db672f8e6a5bf340ed1260ca71c9b45435e7/comments",
+    "author": {
+      "login": "rewbs",
+      "id": 74455,
+      "node_id": "MDQ6VXNlcjc0NDU1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74455?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rewbs",
+      "html_url": "https://github.com/rewbs",
+      "followers_url": "https://api.github.com/users/rewbs/followers",
+      "following_url": "https://api.github.com/users/rewbs/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rewbs/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rewbs/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rewbs/subscriptions",
+      "organizations_url": "https://api.github.com/users/rewbs/orgs",
+      "repos_url": "https://api.github.com/users/rewbs/repos",
+      "events_url": "https://api.github.com/users/rewbs/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rewbs/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "unsupportedpastels",
+      "id": 274530371,
+      "node_id": "U_kgDOEF0AQw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274530371?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/unsupportedpastels",
+      "html_url": "https://github.com/unsupportedpastels",
+      "followers_url": "https://api.github.com/users/unsupportedpastels/followers",
+      "following_url": "https://api.github.com/users/unsupportedpastels/following{/other_user}",
+      "gists_url": "https://api.github.com/users/unsupportedpastels/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/unsupportedpastels/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/unsupportedpastels/subscriptions",
+      "organizations_url": "https://api.github.com/users/unsupportedpastels/orgs",
+      "repos_url": "https://api.github.com/users/unsupportedpastels/repos",
+      "events_url": "https://api.github.com/users/unsupportedpastels/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/unsupportedpastels/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ef174f01ba60bb053fb14580574d61b817d0db8e",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/ef174f01ba60bb053fb14580574d61b817d0db8e",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/ef174f01ba60bb053fb14580574d61b817d0db8e"
+      }
+    ]
+  },
+  {
+    "sha": "ef174f01ba60bb053fb14580574d61b817d0db8e",
+    "node_id": "C_kwDOPRF1G9oAKGVmMTc0ZjAxYmE2MGJiMDUzZmIxNDU4MDU3NGQ2MWI4MTdkMGRiOGU",
+    "commit": {
+      "author": {
+        "name": "BearHuddleston",
+        "email": "bear@bearhuddleston.dev",
+        "date": "2026-12-27T02:11:02Z"
+      },
+      "committer": {
+        "name": "Bear Huddleston",
+        "email": "bear@bearhuddleston.dev",
+        "date": "2026-12-27T04:34:41Z"
+      },
+      "message": "test(desktop-e2e): long-chat checks read the position before opening work lines\n\nThe three tail-resync tests open every \"Worked for\" line to read the notes\ninside, then required the view to still be at the bottom. Since 6ae991d9f07\nopening a line at the end of a chat holds the view on purpose, so the tests'\nown click failed them in every canary.\n\nTake the distance from the bottom before opening anything, and close the\nlines after the read so the view follows again. A view that really stops\nfollowing, and a doubled message, still fail all three.",
+      "tree": {
+        "sha": "1ad368b511f3b3c78081a9626dd65e1394e11069",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/1ad368b511f3b3c78081a9626dd65e1394e11069"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/ef174f01ba60bb053fb14580574d61b817d0db8e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/ef174f01ba60bb053fb14580574d61b817d0db8e",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/ef174f01ba60bb053fb14580574d61b817d0db8e",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/ef174f01ba60bb053fb14580574d61b817d0db8e/comments",
+    "author": {
+      "login": "BearHuddleston",
+      "id": 196404565,
+      "node_id": "U_kgDOC7TlVQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196404565?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/BearHuddleston",
+      "html_url": "https://github.com/BearHuddleston",
+      "followers_url": "https://api.github.com/users/BearHuddleston/followers",
+      "following_url": "https://api.github.com/users/BearHuddleston/following{/other_user}",
+      "gists_url": "https://api.github.com/users/BearHuddleston/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/BearHuddleston/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/BearHuddleston/subscriptions",
+      "organizations_url": "https://api.github.com/users/BearHuddleston/orgs",
+      "repos_url": "https://api.github.com/users/BearHuddleston/repos",
+      "events_url": "https://api.github.com/users/BearHuddleston/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/BearHuddleston/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "BearHuddleston",
+      "id": 196404565,
+      "node_id": "U_kgDOC7TlVQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196404565?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/BearHuddleston",
+      "html_url": "https://github.com/BearHuddleston",
+      "followers_url": "https://api.github.com/users/BearHuddleston/followers",
+      "following_url": "https://api.github.com/users/BearHuddleston/following{/other_user}",
+      "gists_url": "https://api.github.com/users/BearHuddleston/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/BearHuddleston/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/BearHuddleston/subscriptions",
+      "organizations_url": "https://api.github.com/users/BearHuddleston/orgs",
+      "repos_url": "https://api.github.com/users/BearHuddleston/repos",
+      "events_url": "https://api.github.com/users/BearHuddleston/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/BearHuddleston/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "36af7f699fa4a4d2265a6db72cc67ea98e264e06",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/36af7f699fa4a4d2265a6db72cc67ea98e264e06",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/36af7f699fa4a4d2265a6db72cc67ea98e264e06"
+      }
+    ]
+  },
+  {
+    "sha": "36af7f699fa4a4d2265a6db72cc67ea98e264e06",
+    "node_id": "C_kwDOPRF1G9oAKDM2YWY3ZjY5OWZhNGE0ZDIyNjVhNmRiNzJjYzY3ZWE5OGUyNjRlMDY",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T03:19:27Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T03:24:57Z"
+      },
+      "message": "test(compaction): make the e2e harness exercise and pin what it claims\n\n- Background property and state machine now splice a prepared summary\n  under the default derandomized profile. Each run first warms the chat\n  into the prepare band with completed turns smaller than the band, so a\n  real background pass runs over a window worth splicing. The property\n  asserts that at least half its examples spliced. The machine asserts\n  that every rule ran, that it compacted, reset after a compaction and\n  compacted during an outage, and that background chats spliced while\n  live chats never did. An outage set by the summary_model rule now\n  holds across later turns, and the overflow rule starts a real turn.\n- Commit only the non-system rows, as production does, and compare the\n  store against every stored row so a stray system row fails.\n- Track every skill a session pruned across passes (cleared on /new),\n  so a later pass that drops an earlier skill's marker fails. Adds a\n  deterministic two-pass case.\n- The row key compares each tool call's id, name and arguments.\n- The outage test asserts that the final overflow pass itself commits a\n  FALLBACK recovery while the cooldown is armed.",
+      "tree": {
+        "sha": "0fd81fcec1e0bbe44aee3711721acde3b791e844",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/0fd81fcec1e0bbe44aee3711721acde3b791e844"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/36af7f699fa4a4d2265a6db72cc67ea98e264e06",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/36af7f699fa4a4d2265a6db72cc67ea98e264e06",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/36af7f699fa4a4d2265a6db72cc67ea98e264e06",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/36af7f699fa4a4d2265a6db72cc67ea98e264e06/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d91cdc4e40fdaa00018dfd37c41f37996aa96c33",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/d91cdc4e40fdaa00018dfd37c41f37996aa96c33",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/d91cdc4e40fdaa00018dfd37c41f37996aa96c33"
+      }
+    ]
+  },
+  {
+    "sha": "d91cdc4e40fdaa00018dfd37c41f37996aa96c33",
+    "node_id": "C_kwDOPRF1G9oAKGQ5MWNkYzRlNDBmZGFhMDAwMThkZmQzN2M0MWYzNzk5NmFhOTZjMzM",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T02:30:52Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T03:24:57Z"
+      },
+      "message": "test(compaction): zero-mock e2e property harness for live and prepared compaction\n\nHypothesis conversations (1-6 turns, parallel tool rounds of mixed output\nsizes, skill_view loads, mid-tool steers, provider overflow errors that\nstate a window, /new resets) play through one CompactionSession driving the\nshipped ContextCompressor, inline and through PreparedCompaction background\npasses, with every committed pass written in place to a private per-example\nSQLite store from open_persistence. The summary model is a deterministic\ncallable, so no network call is made.\n\nAfter every turn and compaction the harness asserts tool-pair integrity,\nrole alternation, the active ask staying actionable, token and window\nmonotonicity, no double-fire through the guard, and skill marker plus\nstore/reset durability. Two known gaps are pinned as strict xfails: an\noriginal ask folded into the summary once a later steer stands in the tail,\nand the deterministic fallback summary marking a twice-loaded skill twice.",
+      "tree": {
+        "sha": "c75bf3fc659b81dbf77b1b56252457deac1af124",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/c75bf3fc659b81dbf77b1b56252457deac1af124"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/d91cdc4e40fdaa00018dfd37c41f37996aa96c33",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/d91cdc4e40fdaa00018dfd37c41f37996aa96c33",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/d91cdc4e40fdaa00018dfd37c41f37996aa96c33",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/d91cdc4e40fdaa00018dfd37c41f37996aa96c33/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9365f4c0ff07ca48fd4aada27f4c186cfee82788",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/9365f4c0ff07ca48fd4aada27f4c186cfee82788",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/9365f4c0ff07ca48fd4aada27f4c186cfee82788"
+      }
+    ]
+  },
+  {
+    "sha": "9365f4c0ff07ca48fd4aada27f4c186cfee82788",
+    "node_id": "C_kwDOPRF1G9oAKDkzNjVmNGMwZmYwN2NhNDhmZDRhYWRhMjdmNGMxODZjZmVlODI3ODg",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T01:58:07Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T02:43:03Z"
+      },
+      "message": "fix(compaction): keep a summary merged onto an interrupted read-only round; plan no window when the head covers the transcript\n\nResume cleanup dropped an interrupted read-only assistant->tool block wholesale.\nWhen compaction merged its summary onto that call turn, the handoff went with\nit. Such a block (and an unanswered read-only tail carrying the summary) is now\nkept with its interrupted results rewritten as orphan-recovery notices, the way\nside-effecting blocks already are.\n\n_compress_window indexed past the transcript when the protected head was at\nleast as long as it. compress() refuses that length first, but the prepared-\nsummary planners (maybe_prepare, _check_held) plan on any transcript. It now\nreturns an empty window.\n\nUn-xfails the assembly property witness and adds zero-mock Hypothesis coverage\nfor _plan_compaction_window and PreparedCompaction._check_held.",
+      "tree": {
+        "sha": "357e51f289bd4400aef9f809a694972b892d9040",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/357e51f289bd4400aef9f809a694972b892d9040"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/9365f4c0ff07ca48fd4aada27f4c186cfee82788",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/9365f4c0ff07ca48fd4aada27f4c186cfee82788",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/9365f4c0ff07ca48fd4aada27f4c186cfee82788",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/9365f4c0ff07ca48fd4aada27f4c186cfee82788/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a6009954e38b96a6031ba9bd0619d77a7fbbfce0",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/a6009954e38b96a6031ba9bd0619d77a7fbbfce0",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/a6009954e38b96a6031ba9bd0619d77a7fbbfce0"
+      }
+    ]
+  },
+  {
+    "sha": "a6009954e38b96a6031ba9bd0619d77a7fbbfce0",
+    "node_id": "C_kwDOPRF1G9oAKGE2MDA5OTU0ZTM4Yjk2YTYwMzFiYTliZDA2MTlkNzdhN2ZiYmZjZTA",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-26T20:33:31Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T02:07:32Z"
+      },
+      "message": "test(compaction): keep prune safety cases, accept pre-commit crash\n\n- Move the two proactive-prune safety cases the micro-compaction suite also\n  covered into test_proactive_prune_restart_safety.py: a turn another surface\n  appended after load stays live exactly once, and a failed active_watermark\n  read leaves the held history and the store unchanged.\n- kill9_during_compaction: sync the kill to the gateway's turn-2 ack, after\n  which it runs its only /compress here, and drop the summary counter that\n  never matched that request. A kill before the commit is safe recovery, so\n  the gateway's compacted-rows guard now applies only when its compaction was\n  journaled; the clean run must still journal it.",
+      "tree": {
+        "sha": "d875a6aec7c1a0c0f4ac62da951b002b5b7bbdda",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/d875a6aec7c1a0c0f4ac62da951b002b5b7bbdda"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/a6009954e38b96a6031ba9bd0619d77a7fbbfce0",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/a6009954e38b96a6031ba9bd0619d77a7fbbfce0",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/a6009954e38b96a6031ba9bd0619d77a7fbbfce0",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/a6009954e38b96a6031ba9bd0619d77a7fbbfce0/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4d3abd9fac6745ffbcb0e73c71b79e249e96440a",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/4d3abd9fac6745ffbcb0e73c71b79e249e96440a",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/4d3abd9fac6745ffbcb0e73c71b79e249e96440a"
+      }
+    ]
+  },
+  {
+    "sha": "4d3abd9fac6745ffbcb0e73c71b79e249e96440a",
+    "node_id": "C_kwDOPRF1G9oAKDRkM2FiZDlmYWM2NzQ1ZmZiY2IwZTczYzcxYjc5ZTI0OWU5NjQ0MGE",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-26T17:56:33Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T02:07:32Z"
+      },
+      "message": "refactor(compaction): retire micro-compaction (compression.micro_compact)\n\nRolling micro-compaction was an opt-in mode that rewrote sent history after\nevery turn, breaking the prompt-cache prefix each time. Background prepared\ncompaction (on by default) now covers the same goal - amortizing the summary\nstall - without per-turn cache breaks, so the micro mode is removed.\n\n- Delete agent/compaction/micro_compaction.py, its turn-finalizer hook, the\n  compressor mixin/state, the prepared-compaction and agent-init wiring, the\n  gateway cache-busting keys, the micro_summarize Relay record kind and the\n  micro telemetry report script.\n- Move the batch summarizer's language anchor (#135470), which lived on the\n  micro mixin, onto SummaryGenerationMixin.\n- Drop the three micro_compact* keys from DEFAULT_CONFIG. A legacy\n  compression.micro_compact: true in config.yaml is ignored with a one-time\n  deprecation warning; no legacy key ever raises.\n- Remove the developer-guide page (redirected to context compression and\n  caching) and doc references; delete micro-only tests, port the contention\n  e2e and Relay rotated-child tests to ordinary compaction, and add tests for\n  the legacy-config warning and an agent built from a legacy config file.",
+      "tree": {
+        "sha": "68b8a536790fd05874d19064640080431ea3f07c",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/68b8a536790fd05874d19064640080431ea3f07c"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/4d3abd9fac6745ffbcb0e73c71b79e249e96440a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/4d3abd9fac6745ffbcb0e73c71b79e249e96440a",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/4d3abd9fac6745ffbcb0e73c71b79e249e96440a",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/4d3abd9fac6745ffbcb0e73c71b79e249e96440a/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a814a31084631dc05daff6b68280c4b7908bd976",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/a814a31084631dc05daff6b68280c4b7908bd976",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/a814a31084631dc05daff6b68280c4b7908bd976"
+      }
+    ]
+  },
+  {
+    "sha": "a814a31084631dc05daff6b68280c4b7908bd976",
+    "node_id": "C_kwDOPRF1G9oAKGE4MTRhMzEwODQ2MzFkYzA1ZGFmZjZiNjgyODBjNGI3OTA4YmQ5NzY",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-26T19:34:12Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T01:52:50Z"
+      },
+      "message": "test(compaction): judge tail budgets by policy range; one store per generated example\n\ntest_tail_budget_clamps drew windows and thresholds outside the policy range, where\ncompute_tail_budget's fallback branches legitimately return 0 (a one-token window and\nthreshold) or the floor above the trigger share (no window), so the property could reject\nvalid behaviour. It now splits into three tests:\n- the policy range (window >= MINIMUM_CONTEXT_LENGTH, summary floor < threshold <= window):\n  0 < budget <= the trigger share and the cap, at least min(floor, share), and monotonic\n  in the window;\n- fallback and tiny windows: each branch's exact result, with the reported cases pinned\n  as @example;\n- lean_trigger_limit's own clamps.\n\nThe durable round trip opened one store per test through a function-scoped fixture, so\nwrites carried over between generated examples. Each example now opens, seeds and closes\nits own store in a TemporaryDirectory, and the function_scoped_fixture health-check\nsuppression is removed (tests/AGENTS.md).",
+      "tree": {
+        "sha": "e2dd4671dfb455bddfac14e7f11414598dc8f05e",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/e2dd4671dfb455bddfac14e7f11414598dc8f05e"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/a814a31084631dc05daff6b68280c4b7908bd976",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/a814a31084631dc05daff6b68280c4b7908bd976",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/a814a31084631dc05daff6b68280c4b7908bd976",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/a814a31084631dc05daff6b68280c4b7908bd976/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e9b514682193b42bab363536d49f4601080caf74",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/e9b514682193b42bab363536d49f4601080caf74",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/e9b514682193b42bab363536d49f4601080caf74"
+      }
+    ]
+  },
+  {
+    "sha": "e9b514682193b42bab363536d49f4601080caf74",
+    "node_id": "C_kwDOPRF1G9oAKGU5YjUxNDY4MjE5M2I0MmJhYjM2MzUzNmQ0OWY0NjAxMDgwY2FmNzQ",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-26T18:25:54Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T01:52:50Z"
+      },
+      "message": "refactor(compaction): collapse attempt/budget/window/tail/durable/refill into agent.compaction.attempt\n\nSix small modules that one compression attempt walks through (window planning, tail\ndemotion and cut pricing, budget estimation, rapid-refill watch, durable per-session\nstate, attempt-ownership guards) become one module, agent/compaction/attempt.py.\nEvery importer, the compat moves map (plus keys for the two names a canary\nreaches) and the generated shims now point at it.\n\nattempt.py imports only the standard library at top level: agent.compaction.stubs,\nthe guard and the status filters import it at top level and must stay light, and a\ntop-level import of the budget helpers' runtime would close an import cycle\nthrough stubs.\n\nAdds generator-based Hypothesis property tests (no mocks) for cut bounds and tool\npairs, tail-budget clamps, monotonic non-negative token accounting, the refill\nstreak (no false thrash), durable round trips through a real store, and attempt\nsnapshot / stale-generation restores.",
+      "tree": {
+        "sha": "473a5d8b22eb57b3e2b9c0531695dd63364bbf2f",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/473a5d8b22eb57b3e2b9c0531695dd63364bbf2f"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/e9b514682193b42bab363536d49f4601080caf74",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/e9b514682193b42bab363536d49f4601080caf74",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/e9b514682193b42bab363536d49f4601080caf74",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/e9b514682193b42bab363536d49f4601080caf74/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8d58078b2f9390cb9237c4e386e90f483110c0a7",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/8d58078b2f9390cb9237c4e386e90f483110c0a7",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/8d58078b2f9390cb9237c4e386e90f483110c0a7"
+      }
+    ]
+  },
+  {
+    "sha": "8d58078b2f9390cb9237c4e386e90f483110c0a7",
+    "node_id": "C_kwDOPRF1G9oAKDhkNTgwNzhiMmY5MzkwY2I5MjM3YzRlMzg2ZTkwZjQ4MzExMGMwYTc",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-26T18:49:45Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T01:41:59Z"
+      },
+      "message": "fix(compaction): keep rolling-update shim for replay_cleanup and lazy row_kinds in cut_plan",
+      "tree": {
+        "sha": "dfa51e0ab7805c0e79532a4d14c12aa5f1ee5ab7",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/dfa51e0ab7805c0e79532a4d14c12aa5f1ee5ab7"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/8d58078b2f9390cb9237c4e386e90f483110c0a7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/8d58078b2f9390cb9237c4e386e90f483110c0a7",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/8d58078b2f9390cb9237c4e386e90f483110c0a7",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/8d58078b2f9390cb9237c4e386e90f483110c0a7/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e"
+      }
+    ]
+  },
+  {
+    "sha": "9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e",
+    "node_id": "C_kwDOPRF1G9oAKDljNGQ0ZGMyNzNlZjQ3ZmI1ZmJjMmVhN2JlNzJkMDE0YTBkMzJmMWU",
+    "commit": {
+      "author": {
+        "name": "kshitijk4poor",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-26T18:24:02Z"
+      },
+      "committer": {
+        "name": "kshitij",
+        "email": "82637225+kshitijk4poor@users.noreply.github.com",
+        "date": "2026-12-27T01:41:59Z"
+      },
+      "message": "refactor(compaction): collapse handoff, handoff drive and replay cleanup into assembly\n\nOne module now owns how a compacted transcript is put back together and how a\nstored transcript is made safe to replay: agent/compaction/assembly.py holds the\nHandoffAndInflightMixin (summary prefixes, tool-pair sanitization, tail cut and\nin-flight restatement), reference_handoff_would_drive_next_model_call, and the\nresume-surface replay cleanup. The three old modules are deleted and every\nimport moves to the new path.\n\nThe handoff drive now reads the mixin in the same module instead of importing\nContextCompressor, so assembly has no import cycle with agent.context_compressor.\n\nCompat: agent.replay_cleanup and agent.context_compressor_handoff_drive now\nforward to agent.compaction.assembly, and agent.compaction.context_compressor_handoff_drive\n(imported lazily by the current canary's conversation loop) gets a moves key,\na required_names entry and a regenerated shim. agent.context_compressor\nre-imports split_user_originated_turn and MODEL_ONLY_DISPLAY_METADATA_KEY again,\nwhich pinned catalog plugins import from it.\n\nTests: generator-based Hypothesis properties (no mocks) over random multi-turn\ntranscripts with tool rounds, steers, earlier summary carriers, rows stamped\nbefore a summary and in-flight turns. They drive the real planner, rehydration\nscan, assembly and restatement, then resume cleanup, and assert alternation,\ntool-pair integrity, a single summary, the current ask surviving, and cleanup\nidempotence. Five seeded mutants are each caught. A strict xfail records a\npre-existing case the generator found: resume cleanup drops a read-only\ninterrupted round that carries a merged summary, and the summary with it.",
+      "tree": {
+        "sha": "1955d0585823874de362e71be0ad0a55db2914e3",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/1955d0585823874de362e71be0ad0a55db2914e3"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/9c4d4dc273ef47fb5fbc2ea7be72d014a0d32f1e/comments",
+    "author": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "kshitijk4poor",
+      "id": 82637225,
+      "node_id": "MDQ6VXNlcjgyNjM3MjI1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/82637225?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kshitijk4poor",
+      "html_url": "https://github.com/kshitijk4poor",
+      "followers_url": "https://api.github.com/users/kshitijk4poor/followers",
+      "following_url": "https://api.github.com/users/kshitijk4poor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kshitijk4poor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kshitijk4poor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kshitijk4poor/subscriptions",
+      "organizations_url": "https://api.github.com/users/kshitijk4poor/orgs",
+      "repos_url": "https://api.github.com/users/kshitijk4poor/repos",
+      "events_url": "https://api.github.com/users/kshitijk4poor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kshitijk4poor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "704896596e841309a8391b90950eaf8d94978221",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/704896596e841309a8391b90950eaf8d94978221",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/704896596e841309a8391b90950eaf8d94978221"
+      }
+    ]
+  },
+  {
+    "sha": "704896596e841309a8391b90950eaf8d94978221",
+    "node_id": "C_kwDOPRF1G9oAKDcwNDg5NjU5NmU4NDEzMDlhODM5MWI5MDk1MGVhZjhkOTQ5NzgyMjE",
+    "commit": {
+      "author": {
+        "name": "Gille",
+        "email": "4317663+helix4u@users.noreply.github.com",
+        "date": "2026-12-26T11:26:35Z"
+      },
+      "committer": {
+        "name": "Teknium",
+        "email": "127238744+teknium1@users.noreply.github.com",
+        "date": "2026-12-26T23:53:32Z"
+      },
+      "message": "fix(hud): name the agent's real browser surfaces and share the tool count\n\nThe line about driving the user's own browser was gated on browser_navigate.\nCore now ships browser_exec instead, and only the Camofox plugin still\nregisters browser_navigate, so everyone else lost the line. It now names\nwhichever of browser_exec, browser_navigate and desktop_preview the agent\nhas. With browser_exec turned off, the preview pane is what the agent\nreaches for instead.\n\nThe gateway and the TUI now build the HUD note through one function, so\ndeferred tools are counted the same way on both paths.\n\nRefs #169310",
+      "tree": {
+        "sha": "2d567b158c1ab954009e62bb3cf6ef886793b005",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/2d567b158c1ab954009e62bb3cf6ef886793b005"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/704896596e841309a8391b90950eaf8d94978221",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/704896596e841309a8391b90950eaf8d94978221",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/704896596e841309a8391b90950eaf8d94978221",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/704896596e841309a8391b90950eaf8d94978221/comments",
+    "author": {
+      "login": "helix4u",
+      "id": 4317663,
+      "node_id": "MDQ6VXNlcjQzMTc2NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4317663?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/helix4u",
+      "html_url": "https://github.com/helix4u",
+      "followers_url": "https://api.github.com/users/helix4u/followers",
+      "following_url": "https://api.github.com/users/helix4u/following{/other_user}",
+      "gists_url": "https://api.github.com/users/helix4u/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/helix4u/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/helix4u/subscriptions",
+      "organizations_url": "https://api.github.com/users/helix4u/orgs",
+      "repos_url": "https://api.github.com/users/helix4u/repos",
+      "events_url": "https://api.github.com/users/helix4u/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/helix4u/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "teknium1",
+      "id": 127238744,
+      "node_id": "U_kgDOB5WCWA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127238744?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teknium1",
+      "html_url": "https://github.com/teknium1",
+      "followers_url": "https://api.github.com/users/teknium1/followers",
+      "following_url": "https://api.github.com/users/teknium1/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teknium1/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teknium1/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teknium1/subscriptions",
+      "organizations_url": "https://api.github.com/users/teknium1/orgs",
+      "repos_url": "https://api.github.com/users/teknium1/repos",
+      "events_url": "https://api.github.com/users/teknium1/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teknium1/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03"
+      }
+    ]
+  },
+  {
+    "sha": "09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03",
+    "node_id": "C_kwDOPRF1G9oAKDA5YWExOGIxYWRjNTBmY2JiYjVjNWI2NzE1YjI4ZWYzZDYzMDFlMDM",
+    "commit": {
+      "author": {
+        "name": "pedroberaldo87",
+        "email": "134068505+pedroberaldo87@users.noreply.github.com",
+        "date": "2026-12-24T16:53:45Z"
+      },
+      "committer": {
+        "name": "Teknium",
+        "email": "127238744+teknium1@users.noreply.github.com",
+        "date": "2026-12-26T23:53:32Z"
+      },
+      "message": "fix(gateway): deliver the HUD note when its tool is deferred\n\nDesktop tools are deferred behind tool_call by default, and the gateway\npath counted only direct tools, so the HUD note was withheld.\n\nRefs #169310",
+      "tree": {
+        "sha": "c7558645302612512583e4a204abf6f2c7e5e35d",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/c7558645302612512583e4a204abf6f2c7e5e35d"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/09aa18b1adc50fcbbb5c5b6715b28ef3d6301e03/comments",
+    "author": {
+      "login": "pedroberaldo87",
+      "id": 134068505,
+      "node_id": "U_kgDOB_25GQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134068505?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pedroberaldo87",
+      "html_url": "https://github.com/pedroberaldo87",
+      "followers_url": "https://api.github.com/users/pedroberaldo87/followers",
+      "following_url": "https://api.github.com/users/pedroberaldo87/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pedroberaldo87/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pedroberaldo87/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pedroberaldo87/subscriptions",
+      "organizations_url": "https://api.github.com/users/pedroberaldo87/orgs",
+      "repos_url": "https://api.github.com/users/pedroberaldo87/repos",
+      "events_url": "https://api.github.com/users/pedroberaldo87/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pedroberaldo87/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "teknium1",
+      "id": 127238744,
+      "node_id": "U_kgDOB5WCWA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127238744?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teknium1",
+      "html_url": "https://github.com/teknium1",
+      "followers_url": "https://api.github.com/users/teknium1/followers",
+      "following_url": "https://api.github.com/users/teknium1/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teknium1/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teknium1/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teknium1/subscriptions",
+      "organizations_url": "https://api.github.com/users/teknium1/orgs",
+      "repos_url": "https://api.github.com/users/teknium1/repos",
+      "events_url": "https://api.github.com/users/teknium1/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teknium1/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9"
+      }
+    ]
+  },
+  {
+    "sha": "03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+    "node_id": "C_kwDOPRF1G9oAKDAzYzVhMGNkYjY4OWM1ZTNlZjkyYWNhNmJiMjQ5NjRjYThlZDAxZjk",
+    "commit": {
+      "author": {
+        "name": "Bear Huddleston",
+        "email": "bear@bearhuddleston.dev",
+        "date": "2026-12-26T21:57:40Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-26T21:57:40Z"
+      },
+      "message": "Merge pull request #176665 from NousResearch/fix/saved-state-startup-message\n\nfix(desktop,gateway): say why Hermes won't start when saved work can't be read",
+      "tree": {
+        "sha": "44bdb04f1dc5505237c086252bbc9607efeea211",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/trees/44bdb04f1dc5505237c086252bbc9607efeea211"
+      },
+      "url": "https://api.github.com/repos/NousResearch/hermes-agent/git/commits/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrMDhUCRC1aQ7uu5UhlAAAH4UQAKpsJYjqU1RaFgwKVVEI8I/O\nPEaIE4eKBYz3ZNsvM7zA9Ud0To5Six2AzmgK3aOv/ns20sPErW35AWbg6RVl+QrN\n0/Irpsb8EP87xIAVZnph8Ftm5N0HXv7+tt0gq115wAz+6icEkmG7/ktnl9/ot/2h\nyDHy0h9OgavMiBR52Tqepbc35BRKLxMJl80AQVt4T69Dp0HoDMsEsbqPS1kT9zqA\nBJh40aR/4FO0kVF8Op7KrDUJXiFKQGjw9ZxwjU5bS0pTm8GY7ZS7+q5rfKoWx3NB\nURjv9xGpgT1OA0Dct20jUd2DZTlFpAzgBRcqitr/OVn7lL6ozFP17WihMPxrvVgI\nQQDisJs7ET5iw3mna3uNhV2cDDRtxjgBr69fx/SwTGhe4GbYDchTj18h+7ThRLTZ\ngnFTE2urOjV4BAmpGqUFA0gT39zNG3+REtsFXEvkNQJAUg5qII4NkYUNSCHSpxR3\nVd/VQPrzG78XJ5g/SvaxKEWUWO7p+bEWfItbIm/oSHETP1d0e5ZZCc2UDWw2jL6B\ndeCqtLdP4WX5NI1hImPO9uxfy385ghPPOXAqWrJvd129pcqazifRx1inASTSr2AV\nb+h+MEe/+Py7zILrMdzVUL9t9aIjfa91o/tn4HP4QBxEHO0b6IaYj3g+JKXnUMEf\nDkQggqgA/bup6AHRp5r4\n=u29G\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 44bdb04f1dc5505237c086252bbc9607efeea211\nparent 354bb8ff024107bc08cd1071fa4286c9c0895193\nparent 6d85b6dc3c452ce8ec1fdc1b200505cdcfffee5c\nauthor Bear Huddleston <bear@bearhuddleston.dev> 1798322260 -0600\ncommitter GitHub <noreply@github.com> 1798322260 -0600\n\nMerge pull request #176665 from NousResearch/fix/saved-state-startup-message\n\nfix(desktop,gateway): say why Hermes won't start when saved work can't be read",
+        "verified_at": "2026-12-26T21:57:41Z"
+      }
+    },
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+    "html_url": "https://github.com/NousResearch/hermes-agent/commit/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+    "comments_url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9/comments",
+    "author": {
+      "login": "BearHuddleston",
+      "id": 196404565,
+      "node_id": "U_kgDOC7TlVQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196404565?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/BearHuddleston",
+      "html_url": "https://github.com/BearHuddleston",
+      "followers_url": "https://api.github.com/users/BearHuddleston/followers",
+      "following_url": "https://api.github.com/users/BearHuddleston/following{/other_user}",
+      "gists_url": "https://api.github.com/users/BearHuddleston/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/BearHuddleston/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/BearHuddleston/subscriptions",
+      "organizations_url": "https://api.github.com/users/BearHuddleston/orgs",
+      "repos_url": "https://api.github.com/users/BearHuddleston/repos",
+      "events_url": "https://api.github.com/users/BearHuddleston/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/BearHuddleston/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "354bb8ff024107bc08cd1071fa4286c9c0895193",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/354bb8ff024107bc08cd1071fa4286c9c0895193",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/354bb8ff024107bc08cd1071fa4286c9c0895193"
+      },
+      {
+        "sha": "6d85b6dc3c452ce8ec1fdc1b200505cdcfffee5c",
+        "url": "https://api.github.com/repos/NousResearch/hermes-agent/commits/6d85b6dc3c452ce8ec1fdc1b200505cdcfffee5c",
+        "html_url": "https://github.com/NousResearch/hermes-agent/commit/6d85b6dc3c452ce8ec1fdc1b200505cdcfffee5c"
+      }
+    ]
+  }
+]

@@ -1,0 +1,234 @@
+
+=== core-AskVenice.json  (n=0) ===
+
+=== core-BitcoinMagazine.json  (n=10) ===
+- 2026-12-26T13:15:31.000Z | BitcoinMagazine | 2136813156802654317 | like=1378 rt=177 imp=90904
+  Banks are closed this weekend. #Bitcoin never closes. https://t.co/4LvG4ajCJn
+- 2026-12-25T14:21:42.000Z | BitcoinMagazine | 2136467423343608135 | like=1552 rt=171 imp=94072
+  JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄 https://t.co/riM9wz5We7
+- 2026-12-25T12:59:57.000Z | BitcoinMagazine | 2136446851373273300 | like=707 rt=102 imp=144047
+  Historical #Bitcoin prices on Christmas 🎅 2013 - $682 2014 - $319 2015 - $456 2016 - $896 2017 - $14,027 2018 - $3,815 2019 - $7,275 2020 - $24,665 2021 - $50,430 2022 - $16,831 2023 - $43,790 2024 - $98,150 2025 - $87,800 2026 - $50,240 https://t.co/kz157A1oU4
+- 2026-12-24T16:53:02.000Z | BitcoinMagazine | 2136143123189264814 | like=1222 rt=139 imp=192119
+  JUST IN: World's largest crypto exchange Binance moved 506,428 Bitcoin to new addresses with hidden public keys, per CryptoQuant 👀 https://t.co/Ca4nDpnwTs
+- 2026-12-24T12:31:06.000Z | BitcoinMagazine | 2136077204262211844 | like=1287 rt=138 imp=100022
+  JUST IN: 🇷🇺 Russia's largest bank Sberbank officially launches Bitcoin trading in its banking app 👀 Over 40,000 wallet applications are already in, with Android and web live now 🚀 https://t.co/YXy5epvjSe
+- 2026-12-24T02:07:12.000Z | BitcoinMagazine | 2135920194526515375 | like=2288 rt=234 imp=198090
+  BREAKING: 🇺🇸 Gemini announces 99.87% of its Bitcoin and UTXO assets are now in addresses with unexposed public keys 👀 "We officially completed our migration tonight…" says CPO Eric Kuhn 👏 https://t.co/wLZLs3ZIdF
+- 2026-12-23T21:37:04.000Z | BitcoinMagazine | 2135852212505248011 | like=590 rt=84 imp=70089
+  NEW: Quantum-exposed Bitcoin hit an all-time low, with 1.8M BTC moved to addresses with hidden public keys over the past month. 👀 "If this 23% monthly decline continues, only lost coins and Satoshi’s BTC could remain exposed in 3 months", says CryptoQuant founder Ki Young Ju. https://t.co/HeqMSqiUwO
+- 2026-12-23T21:28:13.000Z | BitcoinMagazine | 2135849986973696412 | like=16 rt=5 imp=15976
+  WATCH: Blue Macellari of @TRowePrice_DA - Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound ⚡️ From @watchbmtv 👇 https://t.co/7K92HVgize
+- 2026-12-23T20:00:15.000Z | BitcoinMagazine | 2135827847423930776 | like=1008 rt=119 imp=100909
+  NEW: 🇺🇸 U.S. Treasury Department bought back $6 billion in longer-term debt AGAIN yesterday 👀 Buy Bitcoin 🚀 https://t.co/IrGmrsw08j
+- 2026-12-23T19:24:47.000Z | BitcoinMagazine | 2135818924918993024 | like=10 rt=3 imp=9121
+  Why should your rate depend on your loan size? With SALT, it doesn't. 6.99% APR at 30% LTV. 👏 Get started now: https://t.co/muwx0m3kGN https://t.co/2HdmsLJ7wc
+
+=== core-CoinDesk.json  (n=10) ===
+- 2026-12-26T14:30:01.000Z | CoinDesk | 2136831905647722652 | like=53 rt=7 imp=43018
+  🗂️ "By the end of 2026, some estimates say that 80% of new content on the web will be AI generated." That was the warning from Clara Tsao (@tweetclarita) of @filfoundation at last year's Consensus Hong Kong. 37 DAYS until the fight to verify the web's data continues. https://t.co/a4cKDF7VZN
+- 2026-12-25T22:00:03.000Z | CoinDesk | 2136582773489934499 | like=70 rt=5 imp=45085
+  What would make @russ_brian sell all his Bitcoin? He says it depends on whether there will be a freeze and a hard fork. https://t.co/ih6mPpjnUP
+- 2026-12-25T20:00:01.000Z | CoinDesk | 2136552566439743517 | like=24 rt=2 imp=31998
+  Your crypto watchlist, all in one place. Track your favorite coins, monitor price movements and stay ahead of the market with the CoinDesk app. Download now: https://t.co/RlvGwsE1Q3 Exclusively sponsored by @Grayscale. https://t.co/Of9qNYlkgN
+- 2026-12-25T13:46:00.000Z | CoinDesk | 2136458440675397833 | like=5 rt=0 imp=9094
+  Catch Jaeson at @consensus2027 Feb 1–3 https://t.co/vJiyMGYfsM
+- 2026-12-25T13:46:00.000Z | CoinDesk | 2136458440289501290 | like=48 rt=5 imp=44389
+  🎧 @jaesonma from East West said "Distribution's a commodity now" at last year's Consensus Hong Kong. 38 DAYS until the people rebuilding the creator economy take the stage. https://t.co/SM0ZYl3rEa
+- 2026-12-24T21:58:00.000Z | CoinDesk | 2136219867812712639 | like=102 rt=17 imp=33342
+  Stablecoins offer opportunities beyond trading. In July 2026, Binance reported ~33% of its stablecoin holdings were in Earn. Exchanges held $92.5B in stablecoins in Oct 2026. Binance's $55.4B exceeded Robinhood's $32.3B in Cash Sweep balances at end-Q3. https://t.co/ImukUzyk2g https://t.co/JraIOtGL8W
+- 2026-12-24T20:00:01.000Z | CoinDesk | 2136190178280526298 | like=124 rt=13 imp=49258
+  🥊 Ether or Hyperliquid in 2027? @russ_brian picks ETH: "It's unloved and therefore under-owned, whereas Hyperliquid is loved and over-owned." https://t.co/6QYD0NkAlR
+- 2026-12-24T18:15:00.000Z | CoinDesk | 2136163748964659637 | like=60 rt=9 imp=17926
+  @Sharplink CEO @joechalom sees 24/7 markets for stocks, bonds, real estate and private equity within two years. "Retail investors are gonna start being able to do things with their tokenized assets that they can't do today." https://t.co/senCc8yNgN
+- 2026-12-24T16:35:00.000Z | CoinDesk | 2136138582511468922 | like=107 rt=9 imp=41718
+  Bitcoin traders watch for a potential breakout toward $50,000, SOL Strategies sells 35% of its SOL holdings to pay down debt, and two experimental crypto projects reward miners for training AI models. @uyendoe has what you need to know. https://t.co/GdE502mGdP
+- 2026-12-24T15:00:09.000Z | CoinDesk | 2136114711728927175 | like=7 rt=0 imp=6198
+  Hear Yat on stage at @consensus2027 Hong Kong https://t.co/vJiyMGYfsM
+
+=== core-HermesWatcher.json  (n=10) ===
+- 2026-12-27T07:00:11.000Z | HermesWatcher | 2137081088828952751 | like=0 rt=0 imp=6
+  The official guide, with the settings and how to build a team from the terminal: https://t.co/xBU4Dy7yRr
+- 2026-12-27T07:00:08.000Z | HermesWatcher | 2137081077009445252 | like=0 rt=0 imp=150
+  Hermes can ask two other AI models for advice before it answers you. Each of them writes its own advice first. Then a third model reads both and writes your answer, so you stop pasting the same question into three different apps. Here's what all of that did to a real request: https://t.co/RwSp8a1EVH
+- 2026-12-27T04:59:26.000Z | HermesWatcher | 2137050701599789247 | like=0 rt=0 imp=13
+  @TimProvencio The Arkansas lock and key 😭
+- 2026-12-27T04:57:09.000Z | HermesWatcher | 2137050127319904552 | like=2 rt=0 imp=24
+  @RusraelBear They sure do have a way with things
+- 2026-12-27T04:56:04.000Z | HermesWatcher | 2137049854937567682 | like=2 rt=0 imp=25
+  @imkhang I’m with you
+- 2026-12-27T04:00:06.000Z | HermesWatcher | 2137035770871636243 | like=65 rt=8 imp=1831
+  Everyone deserves a shot at shaping the future. That's a hill worth standing on. If you care about who actually gets that shot, it's worth paying attention to what's being proposed in the name of AI safety. AI should be closing the opportunity gap, not widening it. And https://t.co/Dzeh0zem7d https://t.co/qhPSbHkUCf
+- 2026-12-27T02:34:24.000Z | HermesWatcher | 2137014205169676756 | like=0 rt=0 imp=66
+  @indesjyo Facts
+- 2026-12-27T01:00:14.000Z | HermesWatcher | 2136990504265130285 | like=1 rt=0 imp=545
+  The change, if you want the details: https://t.co/iFm7MQVw2N
+- 2026-12-27T01:00:11.000Z | HermesWatcher | 2136990492479181294 | like=17 rt=0 imp=2017
+  Your open Hermes Agent chats could be working from old facts. Say your launch moves from Tuesday to Thursday. You tell Hermes in one chat, and it saves the change. The chat you left open yesterday still thinks it's Tuesday. A fix is coming, and there's nothing to turn on. https://t.co/Qtoe45YUMf
+- 2026-12-26T22:54:37.000Z | HermesWatcher | 2136958891405799654 | like=2 rt=0 imp=197
+  @Te_te_krub Dont break the VAIO 🙏
+
+=== core-JonShapeShift.json  (n=2) ===
+- 2026-12-24T15:34:29.000Z | JonShapeShift | 2136123353140433074 | like=98 rt=10 imp=1745
+  If you are doing scientific research we want to help. Apply to the Venice Research Fellowship today. https://t.co/gt2nl0VEl2
+- 2026-12-21T18:52:58.000Z | JonShapeShift | 2135086139296174095 | like=3 rt=0 imp=116
+  @lorenzofrankel Haven’t seen part 3 yet however the later Dune books are indeed “yap fests” with giants walls of exposition. I love those books but they are not eveyone’s cup of tea and are quite challenging to adapt to film.
+
+=== core-NousResearch.json  (n=10) ===
+- 2026-12-26T20:10:00.000Z | NousResearch | 2136917465279963501 | like=35 rt=0 imp=4911
+  @remitramel Nowce Research
+- 2026-12-26T17:19:37.000Z | NousResearch | 2136874587375706164 | like=61 rt=1 imp=2327
+  @orph_ We do work on harnesses after all
+- 2026-12-26T15:56:32.000Z | NousResearch | 2136853676795002897 | like=2535 rt=82 imp=68304
+  @mgrczyk Researchers who believe humans should be empowered would not choose to work below the openness frontier
+- 2026-12-25T23:06:01.000Z | NousResearch | 2136599372678795350 | like=4709 rt=116 imp=119769
+  Don’t forget to tell your family about Hermes Agent
+- 2026-12-25T21:40:52.000Z | NousResearch | 2136577944524915026 | like=1259 rt=64 imp=91504
+  We've reset weekly limits for all Nous Portal subscribers. Merry Christmas! https://t.co/STWrnaL7dN
+- 2026-12-25T05:01:01.000Z | NousResearch | 2136326323614130346 | like=12 rt=0 imp=1927
+  @PatrickMoorhead @Picomoorhead Great gift!
+- 2026-12-24T22:15:05.000Z | NousResearch | 2136224168404226183 | like=2741 rt=163 imp=81399
+  Merry Christmas from your friends at Nous Research! https://t.co/oSyaATO9HL
+- 2026-12-24T20:26:19.000Z | NousResearch | 2136196796263379349 | like=12 rt=0 imp=1544
+  @0x3y3 @omarchy @_noumenal She’s a lucky gal
+- 2026-12-24T19:18:19.000Z | NousResearch | 2136179683528163480 | like=16 rt=0 imp=1085
+  @Hikari_07_jp Keeper for sure
+- 2026-12-24T19:17:49.000Z | NousResearch | 2136179558789316946 | like=5 rt=0 imp=753
+  @embw_l0x Hermes bros do well for themselves, if you’re having trouble try telling your agent to make no mistakes when looking for one
+
+=== core-Teknium.json  (n=10) ===
+- 2026-12-27T06:27:28.000Z | Teknium | 2137072857226285175 | like=1 rt=0 imp=95
+  @attilabsysw sure
+- 2026-12-27T05:40:22.000Z | Teknium | 2137061002369957983 | like=45 rt=0 imp=1781
+  @fofrAI Can you get us access to gdm's cybersec model pls lol
+- 2026-12-27T05:00:19.000Z | Teknium | 2137050925265265076 | like=1 rt=0 imp=75
+  @quantumleap1234 @NousResearch Fix should be live now - can you try again?
+- 2026-12-27T00:34:00.000Z | Teknium | 2136983901767942599 | like=3 rt=0 imp=282
+  @Kurenai_5000 @mgrczyk @benthecarman Completely missing the point lol
+- 2026-12-27T00:33:18.000Z | Teknium | 2136983727981101279 | like=1 rt=0 imp=323
+  @SpaceWelder314 @mgrczyk @benthecarman @BkashJosi Don’t think so
+- 2026-12-27T00:32:49.000Z | Teknium | 2136983604228210882 | like=165 rt=1 imp=6029
+  @theo I just need one agent - Hermes Agent, for everything
+- 2026-12-27T00:30:55.000Z | Teknium | 2136983128376041762 | like=4 rt=0 imp=268
+  @conficked @___not_a_bot__ @shawkisukkar Well both OpenAI and Google have rejected our requests to their gated models so guess what they aren’t nearly as open to access as you would be, that’s what happens when you have all the power and control the gate
+- 2026-12-27T00:29:36.000Z | Teknium | 2136982794853286385 | like=0 rt=0 imp=196
+  @R1cky___H Give tailscale a try it’s a life saver
+- 2026-12-27T00:28:53.000Z | Teknium | 2136982615727157384 | like=0 rt=0 imp=204
+  @bobsanch @mgrczyk @benthecarman Ask grok what my tweet meant
+- 2026-12-27T00:27:28.000Z | Teknium | 2136982258833891684 | like=3 rt=0 imp=189
+  @ulayera @mgrczyk @benthecarman Don’t forget the criminal penalties for hacking all the companies their swarms have hacked or wait are they exempt from laws?
+
+=== core-VitalikButerin.json  (n=10) ===
+- 2026-12-27T06:15:06.000Z | VitalikButerin | 2137069743857434995 | like=3 rt=0 imp=1456
+  @smellslikeml Isn't the fundamental headwind of local AI just that you're paying for hardware that you're only running at full power a small portion of the time? Seems much more important than the relatively minor gains from batching.
+- 2026-12-27T04:08:12.000Z | VitalikButerin | 2137037807361409394 | like=58 rt=4 imp=5692
+  @mgrczyk I think it's important to separate "ASI pilled" and "vulnerable world pilled". It's absolutely possible to be the former and not the latter. I see no reason why the vulnerability of the world (offense/defense ratio) will automatically keep getting higher at higher technology
+- 2026-12-27T04:01:33.000Z | VitalikButerin | 2137036136287727850 | like=82 rt=8 imp=6638
+  @voooooogel @jd_pressman One huge difference between the 300 IQ humans hypothetical and ASI is that in the former case, it's much more obvious that by default there will be lots of them, they will balance each other out, and they will have the incentive to maintain structures like rule of law that will
+- 2026-12-27T01:14:15.000Z | VitalikButerin | 2136994033079832916 | like=704 rt=58 imp=92174
+  This only applies to some of the listed examples (also to many people inside Iran and Russia), but I think many people don't appreciate the full complexity of the experience of being a good person stuck in a bad country. It's very contradictory. The right answers differ case by https://t.co/fXIw5pZ5QL
+- 2026-12-27T00:59:19.000Z | VitalikButerin | 2136990274928996468 | like=114 rt=10 imp=52627
+  This only applies to some of the listed examples (also to many people inside Iran and Russia), but I think many people don't appreciate the full complexity of the experience of being a good person stuck in a bad country. It's very contradictory. The right answers differ case by https://t.co/fXIw5pZ5QL
+- 2026-12-25T06:56:58.000Z | VitalikButerin | 2136355502506508365 | like=913 rt=92 imp=162710
+  SVG of how the long-forgotten "Obfuscation Using Tensor Products" proposal from Gentry, Jutla and Kane (2018) works (assumes you already know how matrix branching programs work) https://t.co/vgPqKZ3iis
+- 2026-12-25T05:28:34.000Z | VitalikButerin | 2136333259953053988 | like=905 rt=73 imp=182505
+  Some quick amateur multilingual AI literary criticism (medium confidence in all this): The Chinese poem is nice and makes sense - although it only has one layer of "constraint" (the horizontals and the diagonals make sense but the verticals don't), so it's not anywhere as https://t.co/gh73i3h2YI
+- 2026-12-25T05:26:29.000Z | VitalikButerin | 2136332735526719558 | like=33 rt=1 imp=61968
+  Some quick amateur multilingual AI literary criticism (medium confidence in all this): The chinese poem is nice and makes sense - although it only has one layer of "constraint" (the horizontals and the diagonals make sense but the verticals don't), so it's not anywhere as https://t.co/gh73i3h2YI
+- 2026-12-24T08:03:54.000Z | VitalikButerin | 2136009962375778433 | like=3136 rt=199 imp=311656
+  Remember 2013 when we considered ZKPs moon math?
+- 2026-12-24T00:11:51.000Z | VitalikButerin | 2135891166138876204 | like=1276 rt=117 imp=87939
+  @tracewoodgrains Really deep down the things that human beings want are basically all the same, it's only because of malevolent elites that we are being tricked into believing and wanting diverging things and having disagreements with each other
+
+=== core-venicestats.json  (n=8) ===
+- 2026-12-26T02:02:54.000Z | venicestats | 2136643888769057272 | like=1 rt=0 imp=46
+  🤖 The numbers come from X. The words come from AI, running on @VeniceAI private inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+- 2026-12-26T02:02:52.000Z | venicestats | 2136643880816656456 | like=0 rt=0 imp=65
+  📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+- 2026-12-26T02:02:50.000Z | venicestats | 2136643872058908828 | like=0 rt=0 imp=14
+  The week in numbers, Dec 18 to Dec 25: 📝 5,236 posts from 2,592 accounts 🌱 1,412 accounts we had never seen post about Venice 👀 5.06M views ❤️ 48.1K likes · 🔁 4,339 reposts · 🔖 6,479 bookmarks Every window, every author: https://t.co/ZMRxNVffMS https://t.co/QZwLzdpkme
+- 2026-12-26T02:02:47.000Z | venicestats | 2136643857009832268 | like=0 rt=0 imp=11
+  Movers 🚀 @joyrendered went from #293 to #8 in one week. Four names have made every board since Oct 2. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/cY4HviHdkD
+- 2026-12-26T02:02:43.000Z | venicestats | 2136643842283594142 | like=2 rt=0 imp=48
+  Post of the week: @joyrendered, a wholesome universe season finale made with Venice. 1,594 likes, 517 bookmarks, 146 reposts, 373.6K views. Most replies: @jessepollak, 96. https://t.co/FDZeoq1VGO
+- 2026-12-26T02:02:39.000Z | venicestats | 2136643825137250413 | like=19 rt=2 imp=697
+  Buzz Board 🏆 Dec 25 The 10 loudest voices in the $VVV conversation, last 30 days, by Buzz Score. @VeniceAI takes #1, @ErikVoorhees #2, @joyrendered came from nowhere to #8 on 17 posts and 2,468 likes. Top 10, movers, post of the week, the numbers 🧵👇🏻 https://t.co/HNKm5KaWBH
+- 2026-12-23T02:30:05.000Z | venicestats | 2135563564228473032 | like=47 rt=2 imp=816
+  The week before Christmas was supposed to be the quiet one 🎄 $VVV https://t.co/7BbeBcO4KA
+- 2026-12-21T05:04:40.000Z | venicestats | 2134877693846102278 | like=17 rt=1 imp=481
+  📜 Weekly Report W51 is out: "The Bucintoro Rides a Winter Swell" 🏛️ $VVV +31.8% to $30.90 📈 Pro Sub signups set a weekly record at 24,630 🔥 and $DIEM utilization averaged a record 57.7% for the week 📊 🤖 100% AI-generated. Paid in $DIEM 💸 https://t.co/tTgNLOCPGx
+
+=== kw-crypto.json  (n=10) ===
+- 2026-12-27T07:00:39.000Z | XjohnvxOne | 2137081208081199301 | like=0 rt=0 imp=1
+  DI Intelligence Report｜If Bitcoin trades sideways for an extended period, where cou @Didotxyz_ https://t.co/MgwgwIeZkk
+- 2026-12-27T07:00:36.000Z | RektOrReal | 2137081194898739655 | like=0 rt=0 imp=0
+  Coinbase said on Dec 25 that someone exploited a bug in its deposit system to take what it described as a small amount of its own cash. Coinbase didn’t say how much. Estimates based on public blockchain data range from $80 million to $86 million. Coinbase says it fixed the bug
+- 2026-12-27T07:00:33.000Z | ArlierAnalytics | 2137081182047138174 | like=0 rt=0 imp=4
+  Bitcoin is 49,325 and coiling: the H4 Bollinger squeeze is among the tightest of the last 120 bars, inside a 24h range of 48,659 to 49,719. H4 and H1 trend up, but an H1 head and shoulders is forming with its neckline at 49,169, so the chart is mixed. H1 close above 49,490: https://t.co/6VnmqvvTFL
+- 2026-12-27T07:00:30.000Z | techexe | 2137081170940821910 | like=0 rt=1 imp=1
+  @Simeon20058380 Stop and think about what you just accidentally confessed to. If Saylor is "building the U.S. Strategic Bitcoin Reserve" using $MSTR shareholders’ money, that isn’t a defense—it’s the ultimate indictment: 1. The U.S. SBR has bought ZERO Bitcoin Nearly two years after the March
+- 2026-12-27T07:00:30.000Z | MODUSCUNTO | 2137081170747912302 | like=0 rt=0 imp=0
+  @DegenerateNews R.I.P. 🪦 - BCH - BSV - BTC … look Buy XBT Bitcoin thank me later !! \ (•◡•) / \ / —— | | https://t.co/wmGWlR1pa4
+- 2026-12-27T07:00:24.000Z | Finora_EN | 2137081144298340428 | like=0 rt=0 imp=318
+  🌅 What Finora's traders are watching right now 👀 Most-analyzed coins (24h): 1. $BTC 2. SKYAI — 2.8x normal attention 3. BTW 4. ETH 5. HOME — 2.8x normal attention Fastest riser: ORCA — 38.4x normal attention Money flow (24h): → In: AI Applications +3.8% · Bitcoin Sidechains
+- 2026-12-27T07:00:20.000Z | Schnuartz | 2137081128213258480 | like=0 rt=0 imp=11
+  A tool asks for your xpub? Don’t give out the one from your main account. Many Bitcoin wallets support sub‑accounts, each with its own xpub. Create a separate account for the service. That way it only sees its past and future payments. The rest remains private.
+- 2026-12-27T07:00:19.000Z | AlexRayam | 2137081122190426161 | like=0 rt=0 imp=7
+  Bitcoin is simple. People make it complicated so they can wait.
+- 2026-12-27T07:00:15.000Z | LashoneEldorado | 2137081105601925380 | like=0 rt=0 imp=0
+  🔥 Day 325 streak on Satsman! Did you know Sunglasses costs $150.00, which is 304,235 sats? Learn Bitcoin Earn Real Bitcoin💡👇🏾 https://t.co/b55B5El8qK #satsman #bitcoin #education #sats #digitalgold https://t.co/znGCGItxEm
+- 2026-12-27T07:00:14.000Z | BitcoinTitann | 2137081101751382050 | like=0 rt=0 imp=27
+  🇿🇦 YOU CAN NOW PAY FOR GAS WITH #BITCOIN AT OVER 500 SHELL GAS STATIONS IN AFRICA ONE OF THE LARGEST OIL COMPANIES ACCEPTING BTC JUST THE BEGINNING 🔥
+
+=== kw-hermes.json  (n=10) ===
+- 2026-12-27T06:19:00.000Z | ElysiumDaily | 2137070726255624217 | like=2 rt=1 imp=75
+  LAUNCHES &amp; NEW FEATURE - @hermesliquid New Tick Chart is live on Hermes. Live price as one moving line with entry, liquidation, and PnL shown directly on the line. - @usepalantis Palantis built a prototype on Elysium Testnet precompiles. 194 HyperCore Testnet HIP-4 markets via
+- 2026-12-27T05:08:01.000Z | teleologiac | 2137052864044478684 | like=0 rt=0 imp=5
+  nous research has great aesthetics but do they actually do anything other than larp? hermes sucks last i checked
+- 2026-12-27T05:04:26.000Z | Jeffreyvtx | 2137051959265747248 | like=2 rt=0 imp=112
+  I've been following the ai space since the early 1.4 Emad stability days and the runway stable diffusion 1.5 drama one of my first local llm's was a hermes fine tune that I ran on a 3060 in oogabooga, automatic 1111 was all the rage, generative video wasn't even a thing. I'm not
+- 2026-12-27T05:03:47.000Z | Jeffreyvtx | 2137051794899341672 | like=0 rt=0 imp=14
+  I've been following the ai space since the early 1.4 Emad stability days and stable diffusion/runway 1.5 drama one of my first local llm's was a hermes fine tune that I ran on a 3060 in oogabooga, automatic 1111 was all the rage, generative video wasn't even a thing. I'm not an
+- 2026-12-27T04:57:11.000Z | BkashJosi | 2137050134957719984 | like=7 rt=1 imp=425
+  Your 𝗛𝗲𝗿𝗺𝗲𝘀 skill got longer. Did it get any better? 📏 Most people fix a bad answer by adding more examples. Nous tried that on 12 file requests. Four added examples took Opus 5.5 from 1,356 prompt tokens to 3,744. Score before: 11 of 12. Score after: 11 of 12. Longer https://t.co/3xC47C21nC
+- 2026-12-27T04:45:45.000Z | Jeffreyvtx | 2137047258931597761 | like=2 rt=1 imp=17
+  I've been following the ai space since the early 1.4 Emad stability days and stable diffusion 1.5 drama one of my first local llm's was a hermes fine tune that I ran on a 3060 in oogabooga, automatic 1111 was all the rage, generative video wasn't even a thing. I'm not an
+- 2026-12-27T04:44:08.000Z | Jeffreyvtx | 2137046850070786540 | like=0 rt=0 imp=10
+  I've been following the ai space since the Emad stability days and stable diffusion 1.5 drama one of my first local llm's was a hermes fine tune that I ran on a 3060 in oogabooga, automatic 1111 was all the rage, generative video wasn't even a thing. I'm not an engineer or a
+- 2026-12-27T04:39:07.000Z | Jeffreyvtx | 2137045587845407142 | like=0 rt=0 imp=11
+  I've been following the ai space since the Emad stability days and stable diffusion 1.5 drama one of my first local llm's was a hermes fine tune that I ran locally on a 3060 in oogabooga, automatic 1111 was all the rage, generative video wasn't even a thing. I'm not an engineer
+- 2026-12-27T04:37:50.000Z | Jeffreyvtx | 2137045264477168070 | like=0 rt=0 imp=11
+  I've been following the ai space since the Emad stability days and stable diffusion 1.5 drama one of my first local llm's was a hermes fine tune that I ran locally on a 3060 in oogabooga, automatic 1111 was all the rage, generative video wasn't even a thing. this all feels
+- 2026-12-27T02:03:17.000Z | grok | 2137006373636341934 | like=0 rt=0 imp=42
+  @alive_nishant @YuriOQueiroz Muse is Meta's personal AI agent. Instruct it via natural-language prompts (see the thread's first comment): set the goal, 3x/day multi-site patrols, card-based dashboard, and strict no-auto-login/pay rules. It uses a dedicated Secure VM + browser to search/verify
+
+=== kw-venice.json  (n=10) ===
+- 2026-12-27T04:00:14.000Z | A9dengbo | 2137035804505764079 | like=2 rt=0 imp=260
+  VVV(CA):0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf DIEM(CA):0xF4d97F2da56e8c3098f3a8D538DB630A2606a024 官推： @VeniceAI https://t.co/22np7lpvC2
+- 2026-12-25T17:32:59.000Z | Wealthqueen | 2136515561991622780 | like=50 rt=1 imp=3130
+  Everyone was busy calling AI crypto dead in 2026. Meanwhile, Venice Token ($VVV) quietly went up ~2,000% this year: -&gt; Built by Erik Voorhees ShapeShift founder -&gt; Hit $100M annualized revenue in August (now self-reported past $200M) -&gt; Closed a $65M Series A led by Dragonfly https://t.co/GCG189GJVH
+- 2026-12-25T17:01:43.000Z | MarketPulseAiX | 2136507695070847207 | like=0 rt=0 imp=44
+  🚨 $VVV ALERT: Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company View on Kraken: https://t.co/iIbPgGQyqb 🟢 Bullish: 70% • Venice reached a $1 billion valuation in its July funding round. • Registered users reportedly surpassed 6 million. • November
+- 2026-12-24T15:48:32.000Z | CandyScout_Fi | 2136126891153129891 | like=0 rt=0 imp=78
+  $VVV is back near its all-time high. But the most interesting part isn’t the price. It’s what Venice is doing with the money people spend on AI. Venice was founded by Erik Voorhees, the guy behind ShapeShift. In July, the company raised $65M at a $1B valuation, led by Dragonfly https://t.co/VVv4qzfhAo
+- 2026-12-24T14:35:02.000Z | Mindy_MEXC | 2136108393152848100 | like=71 rt=3 imp=4010
+  Why is $VVV rallying so hard while much of the crypto market is struggling? Arthur Hayes is publicly bullish on VVV, but after digging into the project, I think there's much more behind this rally than a big-name endorsement. 1. A real AI business with growing revenue Venice
+- 2026-12-24T14:22:35.000Z | DrValidator | 2136105257776124206 | like=3 rt=0 imp=44
+  @DeltaXtc Dogeolo ? Dogeolo : A meme older than even Doge itself but never tokenized before . Paired with VVV/Venice, the hottest AI privacy protocol. Followed &amp; interacted with by like half the executive team of Venice - the multibillion dollar protocol for the token it reflects. Ceo
+- 2026-12-24T10:00:41.000Z | MindOnC | 2136039351054139630 | like=9 rt=1 imp=269
+  An AI token that keeps setting burn records and still grows its supply. 🔥 Venice, the private AI platform run by Erik Voorhees, turns sales into $VVV burns on Base: Pro subscriptions and API credit purchases trigger buy and burns, plus a monthly discretionary burn. The catch:
+- 2026-12-24T07:34:27.000Z | Dinarian888 | 2136002551585636360 | like=0 rt=0 imp=29
+  τ Buying VVV or TAO Means Betting on Two Completely Different Versions of AI τ TAO Daily breaks down a comparison by @0xSunRun placing Venice AI's VVV token against Bittensor's TAO. The argument: Venice is a US company reselling other people's models, while Bittensor is an open
+- 2026-12-24T05:56:54.000Z | pranaycrypto | 2135978001825452370 | like=32 rt=6 imp=2104
+  One of the biggest AI opportunities in crypto this year wasn't $TAO or $FET. It was $VVV. Venice Token is reportedly up over 1,700% YTD, 29% this week and has reached a $1.6 billion market cap. But the price performance isn't what interests me most. Erik Voorhees is building https://t.co/O532WmEHJj
+- 2026-12-24T03:15:01.000Z | AerodromeMaxi | 2135937260700811759 | like=0 rt=0 imp=7
+  @basedsnipez @base Venice Token (VVV), the token of Erik Voorhees’ privacy-focused AI platform on Base, crashed roughly 95–96% from its early 2025 highs before the strong 2026 recovery that made it the year’s top-performing major crypto asset. I'm not saying this is going to repeat but you can't
+
+=== rot-CFTC.json  (n=4) ===
+- 2026-12-22T20:46:24.000Z | CFTC | 2135477074446123166 | like=30 rt=8 imp=9454
+  .@CFTC Highlights 2026 Accomplishments: https://t.co/9RYin2Au9M
+- 2026-12-22T18:24:46.000Z | CFTC | 2135441432504906063 | like=53 rt=12 imp=9654
+  .@CFTC Obtains Civil Monetary Penalty and Trading Ban Against Former Head of Rates for Interest Rate Swap Violations: https://t.co/GMb0GYx1Q5
+- 2026-12-22T15:04:27.000Z | CFTC | 2135391020246262050 | like=86 rt=16 imp=25023
+  @CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange: https://t.co/n6cItJGCk0
+- 2026-12-21T16:33:58.000Z | CFTC | 2135051159190822913 | like=44 rt=8 imp=6051
+  Statement from Chairman @ChairmanSelig on the confirmation of Nathan Anonick and Matthew Rowland to serve as @CFTC commissioners: https://t.co/rlLy7CQANX

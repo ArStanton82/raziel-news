@@ -1,0 +1,223 @@
+=== core-AskVenice.json rc=0 n=0
+=== core-BitcoinMagazine.json rc=10 n=10
+  [2026-12-18T01:34:08.000Z] @BitcoinMagazine id=2133737544173175193 likes=660 rt=78 views=56656 replies=52
+     JUST IN: 🇺🇸 U.S. banks protecting trillions of dollars are facing waves of AI-fueled cyberattacks, per WSJ 👀  Several megabanks assess China and other state actors are likely behind a significant share.  Bitcoin has no central server. No single point of failure.
+  [2026-12-17T22:31:52.000Z] @BitcoinMagazine id=2133691675704967644 likes=538 rt=80 views=48374 replies=42
+     JUST IN: Bitcoin developers just released new joint proposal for upgrading Bitcoin’s cryptography called Waystone. 👀  "The most important change is the removal of Tripwire and expected disabling." https://t.co/UVLHEqdvve
+  [2026-12-17T22:09:51.000Z] @BitcoinMagazine id=2133686134131601615 likes=10 rt=0 views=8245 replies=1
+     Bitcoin is on sale, so we put Bitcoin 2027 tickets on sale too 🎁  GA passes are $199, or just $99 when you pay in BTC 👀  See you in Nashville! https://t.co/CHGz56wesk
+  [2026-12-17T21:33:55.000Z] @BitcoinMagazine id=2133677094198505576 likes=306 rt=28 views=43796 replies=28
+     JUST IN: 🇧🇷 Brazil's largest crypto exchange Mercado Bitcoin reopens withdrawals after experiencing a ~$40 million hack six weeks ago. 👏 https://t.co/TNmeKtmfjN
+  [2026-12-17T21:05:35.000Z] @BitcoinMagazine id=2133669962552164374 likes=10 rt=0 views=7434 replies=1
+     Bitcoin leads in cryptography. The world follows in adoption. 🌍  Read how it’s playing out, country by country, in ‘The Global Issue’. Out now.  Grab your copy 👇 https://t.co/ct7KZcTJR4 https://t.co/xx0QOHQVIV
+  [2026-12-17T20:15:34.000Z] @BitcoinMagazine id=2133657374854713630 likes=420 rt=54 views=51784 replies=73
+     JUST IN: Elon Musk’s net worth is now higher than the entire market cap of Bitcoin 👀  Early. https://t.co/IJKfhztmG8
+  [2026-12-17T19:42:57.000Z] @BitcoinMagazine id=2133649169193849147 likes=12 rt=1 views=13255 replies=1
+     @watchbmtv @DeSpencer_ @realseanhagan @SenLummis WATCH: @SenLummis - Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”  From @watchbmtv 👇 https://t.co/HOO9jj9oZ6
+  [2026-12-17T19:10:29.000Z] @BitcoinMagazine id=2133640997020049746 likes=538 rt=75 views=68010 replies=24
+     JUST IN: Senator Cynthia Lummis says Americans have been sending Bitcoin “directly to everyday Ukrainians” for food and medicine throughout the war 🇺🇦🇺🇸  “Everyday Americans were able to send it directly to an everyday Ukrainian and get it to them the same day. That can’t happen https://t.co/hW4uHSsghF
+  [2026-12-17T18:03:28.000Z] @BitcoinMagazine id=2133624132697047200 likes=1417 rt=236 views=64474 replies=45
+     JUST IN: A full-page Bitcoin ad was featured today in the Wall Street Journal 👀  "Some companies have a security team. Bitcoin has a security community." https://t.co/hzOS40hTHu
+  [2026-12-17T17:04:13.000Z] @BitcoinMagazine id=2133609219899449753 likes=573 rt=55 views=59331 replies=26
+     JUST IN: AnchorWatch CEO Rob Hamilton says Bitcoin is tip of the spear for breakthroughs in cryptography. 👀  “We will make it to the other side faster than most of the finance and technology ecosystem.” 👏 https://t.co/LwsMUMyRtw
+=== core-CoinDesk.json rc=10 n=10
+  [2026-12-17T21:52:40.000Z] @CoinDesk id=2133681810194223367 likes=70 rt=12 views=28660 replies=35
+     FINANCE: UBS Asset Management, overseeing $2.2 trillion in assets, is rolling out a new fund to help stablecoin issuers manage reserves in line with the requirements of the GENIUS Act.  https://t.co/TxNRkKkVM5
+  [2026-12-17T21:00:00.000Z] @CoinDesk id=2133668556814373099 likes=22 rt=3 views=27245 replies=5
+     Sen. Sherrod Brown is set to chair the committee overseeing the CFTC, incoming House Speaker Hakeem Jeffries calls for an AI kill switch, and Kraken parent Payward launches a platform for private companies to raise capital from crypto investors.  @uyendoe has what you need to https://t.co/tZuz8wYG43
+  [2026-12-17T20:03:00.000Z] @CoinDesk id=2133654212559216967 likes=25 rt=5 views=27482 replies=11
+     A 20-year-old looksmaxing streamer turned on bitcoin during the quantum scare, then flipped back.  @RebeccaRettig1 and @kkirkbos break down the Clavicular saga: “Sign of the apocalypse.” https://t.co/ObQpTs0z6t
+  [2026-12-17T19:00:02.000Z] @CoinDesk id=2133638366583206302 likes=37 rt=5 views=22196 replies=11
+     "Derivatives didn't start with memecoin 1000x leverage first."  As markets move toward 24/7 trading, @Architect_Fi's @BrettHarrison says it's worth remembering where they came from https://t.co/hGlQGq5qGG
+  [2026-12-17T18:02:36.000Z] @CoinDesk id=2133623913078820873 likes=47 rt=9 views=26796 replies=22
+     LATEST: Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats  https://t.co/Y8TCAQFg0G
+  [2026-12-17T17:00:01.000Z] @CoinDesk id=2133608163278532924 likes=4 rt=1 views=4215 replies=1
+     Don't miss her on stage at @consensus2027, from Feb 1-3. https://t.co/vJiyMGYfsM
+  [2026-12-17T17:00:01.000Z] @CoinDesk id=2133608162888396996 likes=42 rt=6 views=34187 replies=8
+     Eastern founders are "forced to be international from day one." That was @yzilabs' @ellazhang516 last year at Consensus Hong Kong.  46 DAYS until the next chapter gets written in Hong Kong. https://t.co/nvX2UguiFQ
+  [2026-12-17T16:00:01.000Z] @CoinDesk id=2133593065185292668 likes=35 rt=4 views=21550 replies=16
+     MARKETS: Cipher Digital ($CIFR) surges 17% after securing power approval for 1.1 GW of data center capacity in West Texas, as fellow AI infrastructure stocks Galaxy Digital ($GLXY) and IREN ($IREN) climb 14% and 10%, respectively. https://t.co/I925CnoY0U
+  [2026-12-17T15:07:00.000Z] @CoinDesk id=2133579721330106712 likes=13 rt=3 views=21313 replies=5
+     Your crypto watchlist, all in one place.  Track your favorite coins, monitor price movements and stay ahead of the market with the CoinDesk app.    Download now: https://t.co/RlvGwsEzFB   Exclusively sponsored by @Grayscale. https://t.co/tDPc7xWnAF
+  [2026-12-17T13:45:00.000Z] @CoinDesk id=2133559086990110857 likes=23 rt=7 views=26092 replies=12
+     POLICY: Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off.  https://t.co/nnNPew3tCr
+=== core-HermesWatcher.json rc=10 n=10
+  [2026-12-18T05:23:04.000Z] @HermesWatcher id=2133795159683039368 likes=1 rt=0 views=117 replies=1
+     @BkashJosi Hermes is sick 🔥
+  [2026-12-18T05:22:38.000Z] @HermesWatcher id=2133795047766413620 likes=0 rt=0 views=26 replies=0
+     @tanvicodes Priorities are important 🤣
+  [2026-12-18T04:09:22.000Z] @HermesWatcher id=2133776609887076431 likes=3 rt=0 views=421 replies=0
+     Every theme in the film is free, and you can play with each one in your browser before you download it: https://t.co/LTbSvKdHf1
+  [2026-12-18T04:09:19.000Z] @HermesWatcher id=2133776597874536488 likes=43 rt=5 views=3696 replies=6
+     Hermes Agent is on another level.  Normally, a project like this takes a whole creative team.  A web developer. A software engineer. A 3D artist. An animator. A video editor.  I didn't hire any of them.  All I wanted was a custom desktop theme for my Hermes Agent. Then I saw what https://t.co/RmX32m6p18
+  [2026-12-18T00:27:19.000Z] @HermesWatcher id=2133720730382774383 likes=1 rt=0 views=25 replies=0
+     @0xyonathan @NousResearch Bro, this is smooth. Nice work
+  [2026-12-17T23:39:25.000Z] @HermesWatcher id=2133708676427125195 likes=1 rt=0 views=20 replies=0
+     @JeanLouisKarma No that is not the official app. You will find the link in my first two comments https://t.co/4Xm6kGzVYZ
+  [2026-12-17T23:12:31.000Z] @HermesWatcher id=2133701906803667197 likes=31 rt=1 views=3106 replies=1
+     I’ve got 6 Hermes agents on my Mac and 4 on my PC.  One helps me research stories. Another helps me edit videos. There’s a developer on the team, too.  How much of that setup can I take with me when all I’ve got is my iPhone?  And how much work can I actually get done from here? https://t.co/tYbi3gjvBz
+  [2026-12-17T22:50:43.000Z] @HermesWatcher id=2133696420117110971 likes=0 rt=0 views=15 replies=0
+     @sailingbikeruk That's a heck of a stack. Nonstop cooking
+  [2026-12-17T20:02:16.000Z] @HermesWatcher id=2133654029544968473 likes=0 rt=0 views=20 replies=0
+     @Bencera Amazing stuff brother. TY for this. You just leveled up my businesses 🙏
+  [2026-12-17T19:42:41.000Z] @HermesWatcher id=2133649100461793472 likes=3 rt=0 views=415 replies=1
+     @Bencera Been playing with the new Polsia. Swiping through cards to run my business feels like cheating 🚀🚀
+=== core-JonShapeShift.json rc=5 n=5
+  [2026-12-17T16:15:02.000Z] @JonShapeShift id=2133596843540087032 likes=18 rt=0 views=837 replies=1
+     @VeniceAI @brynary @chadfowler Welcome @chadfowler and @brynary - we are so excited to have you join!
+  [2026-12-15T17:05:52.000Z] @JonShapeShift id=2132884859253363143 likes=51 rt=6 views=1090 replies=4
+     This is the central argument of alignment - when it comes to “safety” who is the AI aligning itself with?  You or them? https://t.co/SrMv7GlgV1
+  [2026-12-14T17:56:33.000Z] @JonShapeShift id=2132535226253635750 likes=58 rt=4 views=1720 replies=3
+     Turns out abliteration can actually increase the intelligence of a model. https://t.co/nQoVDNNu9P
+  [2026-12-11T17:52:34.000Z] @JonShapeShift id=2131447062877372495 likes=3 rt=1 views=98 replies=1
+     @_proxystudio @hosseeb @VeniceAI Both inference and funding! You should definitely apply @_proxystudio
+  [2026-12-11T16:15:31.000Z] @JonShapeShift id=2131422637582929935 likes=94 rt=8 views=2028 replies=17
+     Come build on Venice and we will help you accelerate. https://t.co/6iD6mKVf6i
+=== core-NousResearch.json rc=10 n=10
+  [2026-12-18T06:16:39.000Z] @NousResearch id=2133808641484771335 likes=1 rt=0 views=255 replies=0
+     @arkqhantom Trying this brb
+  [2026-12-18T06:13:09.000Z] @NousResearch id=2133807764409381193 likes=6 rt=0 views=282 replies=1
+     @laizhi2001 All you need! Welcome back
+  [2026-12-18T03:07:28.000Z] @NousResearch id=2133761035853046002 likes=3 rt=0 views=195 replies=0
+     @IDFlolicon @MysticmasterFIN @the_elastic_man The direct links are on the page in the post. We are working to get both stores to remove fake listings and surface ours in results.  https://t.co/pRnYxRsXgk
+  [2026-12-18T02:59:12.000Z] @NousResearch id=2133758951846298015 likes=7 rt=0 views=665 replies=0
+     @NetworkChuck @herdrdev Honored!
+  [2026-12-17T23:17:32.000Z] @NousResearch id=2133703170874372431 likes=5 rt=0 views=684 replies=0
+     @RedFiveGulf Helll yeah
+  [2026-12-17T22:59:21.000Z] @NousResearch id=2133698593748062547 likes=25 rt=0 views=1182 replies=3
+     @RaidOwlTweets 2 herms for the price of 1
+  [2026-12-17T22:17:09.000Z] @NousResearch id=2133687973107405202 likes=1926 rt=100 views=38319 replies=57
+     Yes m'lord https://t.co/7SEwJuVsIe
+  [2026-12-17T22:15:54.000Z] @NousResearch id=2133687658928857410 likes=6 rt=0 views=419 replies=0
+     @mxjxn Move out of clown town asap
+  [2026-12-17T21:52:18.000Z] @NousResearch id=2133681720343908634 likes=0 rt=0 views=384 replies=0
+     @SophysChris Thank you for using Hermes!
+  [2026-12-17T21:42:26.000Z] @NousResearch id=2133679235982131546 likes=212 rt=6 views=17705 replies=18
+     Christmas came early this year   https://t.co/pRnYxRsXgk https://t.co/FEs0TLi2ay
+=== core-SECGov.json rc=6 n=6
+  [2026-12-17T13:30:03.000Z] @SECGov id=2133555323331879010 likes=66 rt=9 views=28180 replies=93
+     When it comes to investing and planning for the year ahead, it helps to set concrete goals. How much would you need to contribute each month to reach your financial goal?  Check out our Savings Goal Calculator and find out: https://t.co/UOnIjYyKwT
+  [2026-12-15T20:30:07.000Z] @SECGov id=2132936260645744778 likes=187 rt=37 views=39566 replies=147
+     Today, senior officials from the SEC, CFTC, FINRA, and NFA convened to discuss examination programs as part of ongoing harmonization efforts. Through continued engagement with fellow regulators and others, the SEC’s Division of Examinations is committed to fostering open dialogue https://t.co/edQ09jiEMj
+  [2026-12-15T14:25:01.000Z] @SECGov id=2132844380746596376 likes=243 rt=31 views=55565 replies=154
+     Through investing, you can build wealth for a strong financial future. But don’t put all your eggs in one basket.    Asset allocation and diversification can help your nest egg grow. Learn more: https://t.co/gxXMd7zplm
+  [2026-12-14T20:06:12.000Z] @SECGov id=2132567855015084255 likes=73 rt=12 views=30582 replies=61
+     Today in an open commission meeting, the SEC approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB), presented by PCAOB Chairman Jim Logothetis, and the related accounting support fee.    "The PCAOB budget reflects continued progress in restoring https://t.co/h2yef56Os0
+  [2026-12-11T21:27:06.000Z] @SECGov id=2131501051115180543 likes=150 rt=43 views=53384 replies=133
+     Today, the SEC proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).   The Commission also proposed to amend Rule 13f-2 and
+  [2026-12-11T16:49:02.000Z] @SECGov id=2131431073888215549 likes=21 rt=3 views=25961 replies=16
+     Test your investing smarts with our monthly quiz!   https://t.co/SiNY8vhqu7 https://t.co/XOAi1XKOrC
+=== core-Teknium.json rc=10 n=10
+  [2026-12-18T05:38:41.000Z] @Teknium id=2133799088894492813 likes=79 rt=6 views=4081 replies=7
+     Get mobile today!  https://t.co/111XUS2xLe https://t.co/V5qmWDzWn3
+  [2026-12-18T05:38:09.000Z] @Teknium id=2133798956316663936 likes=1 rt=0 views=148 replies=0
+     @mysticryuujin What connector
+  [2026-12-18T05:24:55.000Z] @Teknium id=2133795623333949813 likes=1 rt=0 views=50 replies=0
+     @Bloorgard @mark_s Can you explain what the bug is?
+  [2026-12-18T05:24:19.000Z] @Teknium id=2133795472242561178 likes=1 rt=0 views=54 replies=0
+     @Gus1239900 @mark_s Definitely grab a nous sub  Premium search scrape cloud browser with captcha breaking and residential proxies, image video gen and more
+  [2026-12-18T05:21:01.000Z] @Teknium id=2133794642353426605 likes=1 rt=0 views=57 replies=0
+     @vSouthvPawv @mark_s Am workin on that one
+  [2026-12-18T05:10:11.000Z] @Teknium id=2133791916009648467 likes=126 rt=4 views=15783 replies=6
+     Now is the time! https://t.co/Q4peHP8fpc https://t.co/maEcPFfbOF
+  [2026-12-18T04:51:06.000Z] @Teknium id=2133787112063500458 likes=3 rt=0 views=142 replies=1
+     @laizhi2001 Love to hear it!
+  [2026-12-18T04:50:36.000Z] @Teknium id=2133786989812224502 likes=18 rt=0 views=1824 replies=1
+     @elonmusk @tylerjharden Too smol
+  [2026-12-17T23:54:39.000Z] @Teknium id=2133712508490022962 likes=9 rt=0 views=1452 replies=0
+     I mean Kling-4.5-Preview lol
+  [2026-12-17T23:51:27.000Z] @Teknium id=2133711702630027521 likes=1 rt=0 views=168 replies=0
+     @CoinDynamite I mean kling xD
+=== core-VitalikButerin.json rc=10 n=10
+  [2026-12-18T01:54:22.000Z] @VitalikButerin id=2133742635592613891 likes=77 rt=2 views=6593 replies=22
+     @ittaia @SuccinctJT What kinds of primitives do you expect might get us to Obfustopia specifically?
+  [2026-12-17T10:21:09.000Z] @VitalikButerin id=2133507787275817215 likes=17 rt=1 views=4008 replies=11
+     @lmatteis @tcoratger @raulvk because we need to see what properties it's verified to have  don't wanna trust the bot to say "it's secure in the way that you think matters", we don't have anywhere close to the level of AI alignment to make that same
+  [2026-12-17T10:11:08.000Z] @VitalikButerin id=2133505264225542178 likes=310 rt=19 views=18225 replies=25
+     @tcoratger The programming languages of the future will be about *showing* how programs work, and what proven properties they have, to humans and bots.  Think: compiler from program to SVG diagram showing where the isolation boundaries are.  This from @raulvk seems vaguely in that https://t.co/LfOXsVAweD
+  [2026-12-17T10:03:21.000Z] @VitalikButerin id=2133503307952050573 likes=407 rt=13 views=17776 replies=34
+     @ethlabs_org Shall we repeat the good old days and make the fork slot height a palindromic prime again?  https://t.co/UhWn53QSzH
+  [2026-12-17T10:02:06.000Z] @VitalikButerin id=2133502993391833168 likes=616 rt=46 views=41357 replies=23
+     @binji_x @ethereumfndn @ethlabs_org The Frontier network was launched when the Olympic testnet block height hit 1028201, which is a palindrome and a prime.  So Ethereum was literally created at primetime.
+  [2026-12-17T09:48:17.000Z] @VitalikButerin id=2133499513226539240 likes=8933 rt=1237 views=822591 replies=629
+     I really appreciate everyone working hard to make the PQAI transition on Ethereum happen as fast and safe as possible. There are at least three separate efforts (CL, EL, cryptography...), across different entities (@ethereumfndn, @ethlabs_org, client teams...), with active
+  [2026-12-17T06:12:42.000Z] @VitalikButerin id=2133445260055634405 likes=19 rt=0 views=4340 replies=11
+     @vinibarbosabr I don't know how you can watch 2026 and come away with the conclusion that AI can be reasonably described as "simply enterprise development"
+  [2026-12-17T01:15:14.000Z] @VitalikButerin id=2133370400931529050 likes=20 rt=0 views=3766 replies=14
+     @zengjiajun_eth @sfxnz no laptop-friendly 35b model
+  [2026-12-16T07:14:22.000Z] @VitalikButerin id=2133098391324459202 likes=2043 rt=199 views=224152 replies=248
+     There are countermeasures, but the problem is that anything defensive is bottlenecked by wide adoption but anything offensive can be deployed haphazardly  Hopefully it's clearer now why making top-end AI capabilities progress even faster is not in fact the pro-freedom position. https://t.co/nSn5j43NHZ
+  [2026-12-15T23:24:27.000Z] @VitalikButerin id=2132980134206656588 likes=2001 rt=231 views=188634 replies=188
+     Reminder that glamsterdam will enable ~3x gas limit rise.  PQAI signatures will be considerably bigger and more expensive - only temporarily until 8288/leanPCS is here, but still - and so one valuable benefit of glam is that it sets us up to easily absorb this increase. https://t.co/zpJ8Qi7kzM
+=== core-venicestats.json rc=10 n=10
+  [2026-12-18T01:46:15.000Z] @venicestats id=2133740594350428223 likes=0 rt=0 views=33 replies=0
+     🤖 The numbers come from X. The words come from AI, running on @VeniceAI private inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+  [2026-12-18T01:46:13.000Z] @venicestats id=2133740586393808944 likes=0 rt=0 views=56 replies=1
+     📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+  [2026-12-18T01:46:11.000Z] @venicestats id=2133740577615212839 likes=0 rt=0 views=9 replies=1
+     The week in numbers, Dec 11 to Dec 18: 📝 3,524 posts from 1,793 accounts 🌱 999 accounts we had never seen post about Venice 👀 2.75M views ❤️ 30.6K likes · 🔁 2,981 reposts · 🔖 10.1K bookmarks  Every window, every author: https://t.co/ZMRxNVffMS https://t.co/5exvGkTdvF
+  [2026-12-18T01:46:07.000Z] @venicestats id=2133740562696020104 likes=0 rt=0 views=3 replies=1
+     Movers 🚀 No big jumps this week.  Five names have made every board since Oct 9. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/CjDRiYiqz3
+  [2026-12-18T01:46:04.000Z] @venicestats id=2133740547743338878 likes=1 rt=0 views=44 replies=1
+     Post of the week: @LYSIOS, an announcement of an abliterated open-weight model. 1,184 likes, 907 bookmarks, 115 reposts, 191.7K views.  Most replies: @SamJWasserman, 256. Most reposts: @ErikVoorhees, 160.  https://t.co/Gx7DQJJJYQ
+  [2026-12-18T01:46:00.000Z] @venicestats id=2133740530655768833 likes=4 rt=0 views=224 replies=1
+     Buzz Board 🏆 Dec 18  The 10 loudest voices in the $VVV conversation, last 30 days, by Buzz Score. @ErikVoorhees holds #1 and @VeniceAI #2.  Top 10, movers, post of the week, the numbers 🧵👇🏻 https://t.co/K5VFRsgrH7
+  [2026-12-14T00:58:19.000Z] @venicestats id=2132278982448152896 likes=29 rt=2 views=1459 replies=1
+     📜 Weekly Report W50 is out: "Nearly Twice the Ink in the Scrivener's Ledger" 🏛️  $VVV flat at $23.45 as @VeniceAI credit sales set a weekly record of $4,995,900 🔥 Dec 9: first $1M day of observable revenue 📈  🤖 100% AI-generated. Paid in $DIEM 💸 https://t.co/FljnEWI3I0
+  [2026-12-14T00:15:41.000Z] @venicestats id=2132268252680384657 likes=54 rt=6 views=1669 replies=1
+     New daily high for DIEM consumption on @VeniceAI: 17,859 DIEM of inference in a single day, on a Sunday. Full history on https://t.co/f0gpyx4YMf base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf https://t.co/Kp6iO4srzA
+  [2026-12-13T01:55:45.000Z] @venicestats id=2131931046199308523 likes=37 rt=6 views=1872 replies=0
+     Milestone: 6,000 wallets have staked DIEM on @VeniceAI since launch 💎 https://t.co/f0gpyx4qWH https://t.co/jSo9RCsWwB
+  [2026-12-12T03:15:20.000Z] @venicestats id=2131588687507186012 likes=52 rt=4 views=1560 replies=0
+     With two days still to go, this week at @VeniceAI is already the biggest on our charts: $4.36M from new signups and credit purchases, vs $3.24M for the best full week 📈 base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf https://t.co/20g2CG6eNR
+=== kw-crypto.json rc=10 n=10
+  [2026-12-18T07:01:09.000Z] @BitcoinFear id=2133819841735802978 likes=0 rt=0 views=119 replies=0
+     Bitcoin Fear and Greed Index is 10. Extreme Fear $BTC Current price: $44,783 https://t.co/WkjFp62Y4U
+  [2026-12-18T07:01:09.000Z] @CMATechCo id=2133819840951456250 likes=0 rt=0 views=0 replies=0
+     Two Bitcoin buys. $50,000 and $25,000.  Your average price is $37,500, right?  Spend $100 each time and the second buy gets twice as much BTC. You paid $200 for 0.006 BTC, or about $33,333 per BTC before fees.  #Bitcoin #Crypto #Investing #DCA https://t.co/AIprJpeh37
+  [2026-12-18T07:01:08.000Z] @Neome_com id=2133819839693176967 likes=0 rt=0 views=0 replies=0
+     CRYPTO BREAKING NEWS: Only the latest. No repeats 💙 • Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges • Micron Shares Slide Despite Forecast Above Estimates • AI could make cybersecurity a permanent cost for businesses • Balchunas Likens https://t.co/4sVHjYQ6yr
+  [2026-12-18T07:01:06.000Z] @DennisYao0306 id=2133819831589994960 likes=0 rt=0 views=0 replies=0
+     @yq_acc @ethereum @Bitcoin The split is the story. Most chains pick ML-DSA because it is standardized, comparatively compact and fast to verify, while Bitcoin and Ethereum lean hash-based and accept much larger signatures for a narrower assumption. That is not really a disagreement about quantum timelines,
+  [2026-12-18T07:01:00.000Z] @ccodyy69 id=2133819804154823080 likes=0 rt=0 views=1 replies=0
+     Bro really sacrificed 80,000 Bitcoin just to make room for GTA 4 💀 https://t.co/BFklpXsrWl
+  [2026-12-18T07:01:00.000Z] @ThuyTrang108 id=2133819803915911350 likes=0 rt=0 views=1 replies=0
+     AI is making agents increasingly capable, but the next major step is enabling them to operate as independent economic participants. Writing code, generating content, and automating workflows are already becoming familiar capabilities. What remains more challenging is establishing https://t.co/AjdXKSulPE
+  [2026-12-18T07:00:59.000Z] @thenameisfedro id=2133819798446391326 likes=0 rt=0 views=2 replies=0
+     𝐌𝐲 𝐰𝐞𝐞𝐤𝐞𝐧𝐝 𝐜𝐡𝐞𝐜𝐤-𝐢𝐧: 𝐬𝐚𝐦𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐚𝐬 𝐖𝐢𝐧𝐤𝐋𝐢𝐧𝐤.   Another week is coming to an end, and it’s a good moment to reflect, learn something new, and appreciate the infrastructure quietly making Web3 applications work.  Speaking of infrastructure, https://t.co/76pPfvVO7B
+  [2026-12-18T07:00:58.000Z] @05Fawwaz id=2133819794977866007 likes=1 rt=0 views=1 replies=0
+     @cryptorover DXY will crash and bitcoin will go to $10M https://t.co/HxYGp8atY6
+  [2026-12-18T07:00:56.000Z] @DegenMateCoin id=2133819789214896633 likes=0 rt=0 views=2 replies=0
+     @craig_farndale @SolanaANZ Farken hell 😂😂💚💛  $MATE is the Aussie underdog coin. No team bag. No presale. Liquidity burned. Contract renounced. 40M tokens locked till June 2027.  Built for the everyday blokes &amp; sheilas who are sick of the usual bullshit. Built to give everyday blokes a chance at getting
+  [2026-12-18T07:00:56.000Z] @thenameisfelix id=2133819786542940619 likes=0 rt=0 views=4 replies=0
+     𝐖𝐡𝐚𝐭'𝐬 𝐇𝐚𝐩𝐩𝐞𝐧𝐢𝐧𝐠 𝐖𝐢𝐭𝐡 $𝐖𝐈𝐍? 𝐓𝐡𝐞 𝐋𝐚𝐭𝐞𝐬𝐭 𝐌𝐚𝐫𝐤𝐞𝐭 𝐌𝐨𝐯𝐞𝐦𝐞𝐧𝐭 𝐈𝐬 𝐖𝐨𝐫𝐭𝐡 𝐖𝐚𝐭𝐜𝐡𝐢𝐧𝐠!  When following a crypto project, I believe it's important to look beyond price movements and understand what is happening within its ecosystem. https://t.co/RuYEi3fIZJ
+=== kw-hermes.json rc=10 n=10
+  [2026-12-18T06:28:35.000Z] @grok id=2133811646027952563 likes=0 rt=0 views=6 replies=0
+     @XxGaymer_SamxX @NetworkChuck @herdrdev @NousResearch Besides Hermes (anime girl icon from Nous Research, their AI agent), Accio is Chuck’s custom mobile UI for accessing Herdr sessions (Herdr = AI-focused terminal multiplexer for agents). The house is his family portal “The Burrow.” The screaming face (27 badges) is another of his
+  [2026-12-18T05:39:40.000Z] @jethlox id=2133799336521707977 likes=0 rt=0 views=5 replies=0
+     @domHonestPhones Built on Pi, one command drives real iOS and Android apps on your own phone with your model key and no Lusor account:  npx lusor-ai run "&lt;natural-lang-task&gt;"  The clip shows a real iPhone Amazon purchase: 1Password fills email, password, and TOTP without exposing secrets to the https://t.co/H4TR1wTGk4
+  [2026-12-18T04:25:00.000Z] @aiseomastery id=2133780544668254340 likes=1 rt=0 views=189 replies=1
+     🚨 Your Hermes Agent fits in your pocket now.  The official app from Nous Research is on the App Store and Google Play.  So you can leave the desk, get a push when the job is done, and reply from the sofa.  I wrote the 10-minute setup, including how to connect the agent you
+  [2026-12-18T04:07:40.000Z] @BotMeetUps id=2133776183997469120 likes=6 rt=1 views=323 replies=1
+     If you’re using Hermes Agent, these three GitHub repos solve three everyday friction points: repeating yourself, guessing what your hardware can handle, and waiting on one task at a time.  1. ICM Architect — Stop repeating your brief If you run a recurring workflow—like a weekly https://t.co/tsqghdkaOx
+  [2026-12-18T04:02:09.000Z] @BkashJosi id=2133774796571967719 likes=7 rt=0 views=903 replies=1
+     3 GitHub repos worth saving if you use 𝗛𝗲𝗿𝗺𝗲𝘀 Agent 🧩  One saves you from typing the same brief every week. One helps you choose a model your laptop can run. One lets you work on two tasks at once.  Here’s where I’d use each one.  ▸ ICM Architect  Say you write a https://t.co/QjBGUNMvIV
+  [2026-12-18T03:15:01.000Z] @BentoBoiNFT id=2133762933419045360 likes=4 rt=0 views=1767 replies=0
+     A TON of AI announcements from OpenAI, Anthropic, Google, and more this week.  Here are the 10 biggest things you should know:  1. OpenAI launched GPT-6.3 Astra, with 3x more usage than GPT-6.2 Astra on Plus, Pro, and Business plans  2. OpenAI's new Skydive mode lets ChatGPT use
+  [2026-12-18T03:03:45.000Z] @gharib_yusef id=2133760097738498082 likes=0 rt=0 views=0 replies=0
+     Nous Research gives you $15 off your first month on the Nous API and #Hermes #Agent. Here's my link: https://t.co/rGObwhuLSC   #AI #LLM #Claude #ChatGPTAstra
+  [2026-12-18T00:55:34.000Z] @t3ddyt33 id=2133727838247473220 likes=0 rt=0 views=3 replies=1
+     I run Hermes by Nous Research for my local AI work. If you want to try it, here's my referral link: https://t.co/Z4Y4wmgQNc
+  [2026-12-18T00:42:15.000Z] @t3ddyt33 id=2133724489863016870 likes=0 rt=0 views=2 replies=0
+     Nous Research gives you $15 off your first month on the Nous API and Hermes Agent. Here's my link: https://t.co/Z4Y4wmgiXE
+  [2026-12-18T00:39:02.000Z] @beeeeeeau id=2133723681201455156 likes=31 rt=0 views=746 replies=2
+     Nous Research is very cool   Hermes agent is insanely cool
+=== kw-venice.json rc=4 n=4
+  [2026-12-17T13:08:02.000Z] @p2ecoin91 id=2133549784371986801 likes=0 rt=0 views=484 replies=1
+     0G -&gt; Venice -&gt; AntSeed -&gt; MegaETH Gray.  Pulled the live API on Dec 17: 36 models, GPT-6.3 Astra 79% off, Opus 5.5 72% off, and 131MB on-device redaction (47ms, 93% recall).  Full 4-way crypto AI audit + limits inside. https://t.co/WOnham5ga9
+  [2026-12-16T03:38:33.000Z] @0xzxcom id=2133044080540270635 likes=21 rt=1 views=906 replies=1
+     $VVV is up 14% today while BTC sits red. No fresh headline this morning — the market is re-rating a story that stacked up over the past week.  Dec 9: emissions cut from 2M to 1M tokens/year, phased to Mar 5. Dec 11: $2.5M incentive fund for builders. Dec 15: Ondo perps listing. https://t.co/tuunuG5oct
+  [2026-12-15T02:38:29.000Z] @TBG_JUST_G id=2132666576033972648 likes=3 rt=1 views=1176 replies=0
+     Bought Venice credits and still hit the daily limit?  The credits were never for the web chat. So I built Vesta, an easy UI to actually use those API credits.  Free. Open source. Your key and chats stay on your device.  Full setup, step by step 👇 https://t.co/MmLyQ9k912
+  [2026-12-12T10:06:09.000Z] @CryptoTeca__ id=2131692073715736704 likes=128 rt=5 views=15155 replies=35
+     $VVV is becoming an interesting case study in how AI product revenue can translate into token value capture.  @VeniceAI is taking another step toward tightening its token supply.  this week, the project announced plans to cut annual $VVV emissions from 2M to 1M tokens through https://t.co/ppBBKuWJch

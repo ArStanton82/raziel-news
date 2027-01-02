@@ -1,0 +1,31 @@
+====================================================================================================
+FILE: reports/x-2026-12-07/payward.htm
+Press release | Payward receives conditional approval to charter Payward National Trust Company
+Payward receives conditional approval to charter Payward National Trust Company
+Conditional approval by the OCC advances Payward’s plans to provide clients with more options for banking and digital asset custody than any other provider in the industry
+Payward, Inc., an integrated financial services and market infrastructure platform, has been granted conditional approval from the Office of the Comptroller of the Currency (“OCC”) to charter Payward National Trust Company (“PNTC”), a national trust bank that would provide fiduciary custody and other services primarily for digital assets.
+This milestone follows Payward’s filing of its application earlier this year and marks significant progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.
+Once operational, PNTC expects to serve institutional clients and individual customers seeking regulated, bank-level custody and trust services for digital assets, leveraging Payward’s existing infrastructure, risk management, and compliance programs, alongside its regulated affiliates, to deliver services in a secure and compliant manner.
+“In the third quarter of 2026, we averaged $43 billion in assets on platform across 7.1 million funded accounts. That is not one kind of client, and no single charter fits all of them. An active trader and a fund with a fiduciary mandate answer to different rules. Kraken Financial is our Wyoming bank. PNTC would add a national trust bank under OCC supervision, so clients could choose the structure their mandate requires,” said Arjun Sethi, Co-CEO of Payward.
+Conditional approval for PNTC builds on the regulatory foundation Payward has already established through Kraken Financial, its Wyoming Special Purpose Depository Institution (SPDI) and the first digital asset bank to hold a Federal Reserve master account. Together, these institutions form a comprehensive regulated banking strategy that strengthens Payward’s Banking pillar and enables clients to select the structure best aligned with their fiduciary mandates and compliance frameworks – reducing the need to fragment custody across multiple providers and giving them seamless access to bank-level regulation and oversight within a single ecosystem. This positions Payward to offer the most diverse set of regulated banking and custody options available in the industry.
+Payward, Inc. is an integrated financial services and market infrastructure platform advancing an open, global financial system. Built on a single shared architecture, Payward enables customers to hold, trade, earn, pay, and invest across asset classes without friction or fragmentation.
+At its core, Payward provides the infrastructure layer behind Kraken and a growing set of purpose-built products, including NinjaTrader, Breakout, xStocks, and CF Benchmarks.
+Payward separates infrastructure from product expression. Each product surface is designed for a specific customer segment, regulatory regime, and use case, while operating on the same global foundation:
+This shared architecture allows Payward to scale efficiently, launch new products at low marginal cost, and serve diverse global markets while maintaining consistent risk management, regulatory integrity, and operational resilience.
+Kraken Launches Single-Stock Perpetual Futures
+Payward to Acquire Tribe Capital, Adding Private Market Capabilities to Its Platform
+A collection of companies powering the open financial system.
+This website is provided for general informational purposes only and does not constitute legal, financial, or investment advice. Access to products and services described herein may be subject to eligibility requirements and jurisdictional restrictions. © Payward 2026. All rights reserved.
+====================================================================================================
+FILE: reports/x-2026-12-07/ef-bn254.htm
+A security warning about the BN254 curve | Ethereum Foundation Blog
+Posted by Justin Drake, Antonio Sanso on December 6, 2026
+This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now be treated as insecure, including against classical, non-quantum attackers.
+Ethereum L1 is not at risk. ETH and tokens held in ordinary wallets are not affected and need no action.
+Tornado Cash users are recommended to calmly withdraw their funds in the coming weeks. Do not panic and do not rush: withdrawal is one transaction per deposit. To move safely:
+For better privacy, use a fresh address for each withdrawal.
+Never share your note. It is the key to your deposit and no one legitimate should ask for it.
+Expect fake sites and fake recovery services. Only enter your note into a Tornado Cash interface you trust.
+Other privacy solutions, such as RAILGUN and Privacy Pools, also depend on BN254. Users should look to those applications for guidance.
+Rollups, bridges and applications using BN254 proofs, on any chain, should re-examine their defence in depth. Most Ethereum applications remain unaffected.
+Subscribe to get email notifications about the topics you care about. Choose from research, events, security updates, and more.

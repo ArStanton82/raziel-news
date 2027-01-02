@@ -1,0 +1,74 @@
+# Radar fonti (gratuito) — 2026-12-06 08:30 UTC
+Finestra: ultime 168 ore · fonti lette: 18/20 · non raggiungibili: Reddit · r/LocalLLaMA, CoinDesk
+
+## Hermes AI
+### Storie (19 cluster da 31 item)
+- `06/12 08:29` **repo hermes-agent (★268630) push 2026-12-06T08:29** · **2 testate** — GitHub · hermes-agent releases, GitHub · org NousResearch (repo attivi)
+    - 06/12 02:42 · GitHub · org NousResearch (repo attivi): repo hermes-official-plugins (★874) push 2026-12-06T02:42
+    - 04/12 19:13 · GitHub · org NousResearch (repo attivi): repo hermes-collective-wisdom (★21) push 2026-12-04T19:13
+    - 04/12 08:03 · GitHub · hermes-agent releases: canary.20261204T064749Z-v0.23.6 — Hermes Agent canary canary.20261204T064749Z-v0.23.6
+- `06/12 08:09` **commit: fix(webapp): a machine pass for another portal or machine says so in the log** — GitHub · hermes-agent commit
+    - 06/12 08:09 · GitHub · hermes-agent commit: commit: fix(webapp): a browser login's acg_ token is never a machine pass, act claim or no
+    - 06/12 08:09 · GitHub · hermes-agent commit: commit: fix(webapp): one provider scan admits and verifies a machine pass; the session-tok
+    - 06/12 01:20 · GitHub · hermes-agent commit: commit: fix(webapp): a machine pass is admitted only by the provider that verifies it
+- `06/12 08:13` **commit: Merge pull request #164792 from NousResearch/feat/hadesk-425-backend-update-wait** — GitHub · hermes-agent commit
+- `06/12 08:09` **commit: docs(webapp): say which tokens work alone on the gated Webapp, and how a pass is admitted** — GitHub · hermes-agent commit
+- `06/12 07:33` **commit: fix(gateway): restamp unstamped vision sidecars and guard /retry** — GitHub · hermes-agent commit
+- `06/12 07:32` **commit: docs(utils): count the third HX018 exception in the config writer** — GitHub · hermes-agent commit
+- `06/12 07:23` **commit: fix(tests): stop four state leaks that fail tests inside the shared pooled worker** — GitHub · hermes-agent commit
+- `06/12 06:35` **commit: test(update): pooled teardown ends an update attempt left past its commit point** — GitHub · hermes-agent commit
+### Dati / fonti vive
+- HF trending: Qwen/Qwen4-35B-A3B (↓63617 · ♥5400) — HuggingFace · modelli trending · https://huggingface.co/Qwen/Qwen4-35B-A3B
+- HF trending: Amazon-FMR/Ergo (↓20274 · ♥2413) — HuggingFace · modelli trending · https://huggingface.co/Amazon-FMR/Ergo
+- HF trending: unsloth/Qwen4-35B-A3B-GGUF (↓7423061 · ♥1904) — HuggingFace · modelli trending · https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+- HF trending: baidu/Unlimited-SVG (↓24016 · ♥2372) — HuggingFace · modelli trending · https://huggingface.co/baidu/Unlimited-SVG
+- HF trending: prism-ml/Ternary-Bonsai-2.5-27B-GGUF (↓1100607 · ♥1309) — HuggingFace · modelli trending · https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+
+## Venice.ai / VVV / DIEM
+### Storie (1 cluster da 1 item)
+- `01/12 04:11` **Venice AI Sets Daily Revenue Record as VVV Burns Hit New High - TradingView** — TradingView
+### Dati / fonti vive
+- pagina viva (248 KB), ultima data rilevata 2026-11-20 — Venice · blog ufficiale · https://venice.ai/blog
+- pagina viva (51 KB) — Venice · pagina burn · https://venice.ai/token/burns
+- DefiLlama Venice: TVL 1,574,904,862 USD — DefiLlama · protocollo Venice · https://defillama.com/protocol/venice
+- VVV 23.45$ (+4.1% 24h) · vol 62,776,756$ · mcap 1,158,104,294$ — CoinGecko · VVV · https://www.coingecko.com/en/coins/venice-token
+
+## Bitcoin & Crypto
+### Storie (70 cluster da 74 item)
+- `05/12 07:46` **Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report** · **3 testate** — Bitcoin Magazine, Cointelegraph, The Block
+    - 05/12 01:50 · Bitcoin Magazine: Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call
+    - 05/12 01:48 · The Block: Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuter
+- `06/12 07:40` **OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat** · **2 testate** — Bitcoin Magazine, Cointelegraph
+    - 05/12 19:48 · Bitcoin Magazine: Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat
+- `05/12 02:30` **Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder** · **2 testate** — Bitcoin Magazine, The Block
+    - 04/12 22:50 · The Block: Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to
+- `06/12 07:47` **GENIUS Act Stablecoin Rules for Credit Unions Reach White House - CryptoRank** — CryptoRank
+- `05/12 21:31` **OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins** — The Block
+- `05/12 19:26` **$414 million of the earliest bitcoin ever mined started moving for the first time this week** — The Block
+- `05/12 16:46` **Kraken parent Payward wins conditional OCC approval for national trust bank** — The Block
+- `05/12 14:31` **Here’s what happened in crypto today** — Cointelegraph
+
+## Copertura per fonte nella finestra (chi copre davvero il pilastro)
+-  30 item · Cointelegraph  (Bitcoin & Crypto)
+-  20 item · The Block  (Bitcoin & Crypto)
+-  15 item · GitHub · hermes-agent commit  (Hermes AI)
+-  10 item · Bitcoin Magazine  (Bitcoin & Crypto)
+-   6 item · GitHub · hermes-agent releases  (Hermes AI)
+-   5 item · HuggingFace · modelli trending  (Hermes AI)
+-   5 item · Google News · Nous/Hermes  (Hermes AI)
+-   5 item · Google News · ETF+stablecoin+regole  (Bitcoin & Crypto)
+-   4 item · GitHub · org NousResearch (repo attivi)  (Hermes AI)
+-   4 item · SEC · comunicati stampa  (Bitcoin & Crypto)
+-   3 item · CFTC · comunicati  (Bitcoin & Crypto)
+-   2 item · Federal Reserve · press  (Bitcoin & Crypto)
+-   1 item · Hacker News · "hermes agent"  (Hermes AI)
+-   1 item · Venice · blog ufficiale  (Venice.ai / VVV / DIEM)
+-   1 item · Venice · pagina burn  (Venice.ai / VVV / DIEM)
+-   1 item · DefiLlama · protocollo Venice  (Venice.ai / VVV / DIEM)
+-   1 item · CoinGecko · VVV  (Venice.ai / VVV / DIEM)
+-   1 item · Google News · Venice/VVV/DIEM  (Venice.ai / VVV / DIEM)
+
+## Fonti non raggiungibili in questa esecuzione
+- Reddit · r/LocalLLaMA: HTTPError: HTTP Error 404: Not Found
+- CoinDesk: HTTPError: HTTP Error 403: Forbidden
+

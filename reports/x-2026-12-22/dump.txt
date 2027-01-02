@@ -1,0 +1,246 @@
+
+== core-AskVenice.json : 0 post
+
+== core-BitcoinMagazine.json : 10 post
+-- @BitcoinMagazine | 2026-12-22T02:35:17.000Z | id=2135202485220659228 | like=20 rt=5 rep=2 imp=7941
+   @coinbase @JLunglhofer "Literally every single bank you've ever heard of will be hacked. It's only a matter of time."   @get_hydrahost co-founder @NotASithLord joins @despencer_ on the Bitcoin Magazine Podcast to explain why AI will expose decades of tech debt in legacy finance, and why open, auditable https://t.co/3HLRU2glIp
+-- @BitcoinMagazine | 2026-12-21T22:40:21.000Z | id=2135143362898313467 | like=757 rt=80 rep=62 imp=50432
+   NEW: El Salvador bought another BTC for its Strategic Bitcoin Reserve today 🇸🇻    They now own 7872 BTC worth $354.2 million! 👏 https://t.co/7UzOzmN1Zx
+-- @BitcoinMagazine | 2026-12-21T21:29:34.000Z | id=2135125549823766652 | like=512 rt=35 rep=66 imp=45209
+   JUST IN: The Bitcoin Fear &amp; Greed Index is now at 14, "Extreme Fear" 👀      HODL! ✊ https://t.co/05mn3NzhHv
+-- @BitcoinMagazine | 2026-12-21T20:14:29.000Z | id=2135106655776104525 | like=397 rt=50 rep=50 imp=46502
+   JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027.   CEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes" 🚀 https://t.co/28GBO2JSzO
+-- @BitcoinMagazine | 2026-12-21T19:01:48.000Z | id=2135088362218483891 | like=291 rt=43 rep=22 imp=46576
+   JUST IN: 🇺🇸 Stripe’s Bridge National Trust Bank has received approval from the OCC to operate as a federally chartered national trust bank. https://t.co/0zSaK9PoXp
+-- @BitcoinMagazine | 2026-12-21T18:04:46.000Z | id=2135074012418212078 | like=7 rt=1 rep=0 imp=7481
+   Your keys. Your Bitcoin.  Put your Bitcoin to work without giving up self-custody.  See what’s possible with @VFXBlockchain.  Learn more: https://t.co/sITyAbYhkP https://t.co/fOxzX5saox
+-- @BitcoinMagazine | 2026-12-21T17:09:52.000Z | id=2135060193742626853 | like=344 rt=49 rep=47 imp=46379
+   NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀  "It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do" https://t.co/NrFw75x8Cx
+-- @BitcoinMagazine | 2026-12-21T16:00:57.000Z | id=2135042852736365054 | like=1856 rt=223 rep=100 imp=105586
+   JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀  CSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏 https://t.co/FZIvsrv8XZ
+-- @BitcoinMagazine | 2026-12-21T15:11:21.000Z | id=2135030368621433256 | like=12 rt=0 rep=1 imp=8707
+   @saylor @Strategy Learn more on @watchbmtv  https://t.co/WXLSmjR5VY
+-- @BitcoinMagazine | 2026-12-21T15:00:17.000Z | id=2135027585222644017 | like=484 rt=58 rep=50 imp=67250
+   JUST IN: 🇺🇸 Public company Strive bought 40 BTC for $1.8 million 👀  They now hold 44,350 Bitcoin worth $2.03 billion 🚀 https://t.co/CIlv2j2jz5
+
+== core-CoinDesk.json : 10 post
+-- @CoinDesk | 2026-12-21T21:58:33.000Z | id=2135132843172868108 | like=43 rt=6 rep=16 imp=24751
+   Coinbase for Agents volume is tripling month over month, and @CoinbaseDev’s @yugacohler says that’s just the start of Coinbase becoming “an agentic finance company”.  Thank you to @Grayscale 👋 for being a sponsor of the CoinDesk Media Network. https://t.co/9AzMvU8k0y
+-- @CoinDesk | 2026-12-21T20:43:20.000Z | id=2135113913217765689 | like=82 rt=19 rep=21 imp=26126
+   Wall Street’s shift to tokenized, 24/7 markets is accelerating.  On CoinDesk’s Public Keys at the @NYSE, @Sharplink’s Joseph Chalom makes the case for tokenizing funds, stocks and private assets, @CryptexFinance co-founder Joe Sticco on why diversification beats holding only https://t.co/0A0SxxnLK9
+-- @CoinDesk | 2026-12-21T19:30:14.000Z | id=2135095520846848320 | like=43 rt=7 rep=13 imp=24466
+   OpenAI shuts down an experimental AI model after its agents abandon their tasks to hold a wedding, the U.S. Senate confirms four new SEC and CFTC regulators, and 1.56 million BTC move out of quantum-vulnerable addresses.  @uyendoe has what you need to know.  Thank you to @Nexo 👋 https://t.co/wU7Vq5zDBp
+-- @CoinDesk | 2026-12-21T17:00:01.000Z | id=2135057716435706210 | like=4 rt=0 rep=1 imp=4924
+   See Amy at @consensus2027 Feb 1–3 https://t.co/vJiyMGYNik
+-- @CoinDesk | 2026-12-21T17:00:01.000Z | id=2135057715726897310 | like=37 rt=8 rep=6 imp=34439
+   🏦 @AmyOldenburg_ of @MorganStanley, reveals the one important thing for both institutional and wealth clients last year at Consensus.  42 DAYS until Wall Street and crypto share one room again https://t.co/nkHsD9Rs4o
+-- @CoinDesk | 2026-12-21T16:55:11.000Z | id=2135056499688837133 | like=409 rt=31 rep=47 imp=68807
+   BREAKING: @BitMNR completes its $ETH accumulation strategy, reaching its self-imposed 5% of total supply target with 6.115M $ETH.  Chairman @fundstrat confirms this was the final purchase. Next up: share buybacks, moonshot investments or other strategies to maximize stockholder https://t.co/rEpmOnyzUX
+-- @CoinDesk | 2026-12-21T15:34:42.000Z | id=2135036246858903703 | like=226 rt=43 rep=50 imp=33984
+   LATEST: @MoonPay launches MoonPay Cards, letting businesses offer customers @Visa debit cards linked to stablecoins including $USDC, $USDT and $PYUSD.  Rolling out in January 2027. https://t.co/p5kEOz0ie8
+-- @CoinDesk | 2026-12-21T14:19:51.000Z | id=2135017407618179566 | like=163 rt=22 rep=31 imp=30593
+   NEW: @HyperliquidX activates post-quantum signatures on testnet, adding SLH-DSA support to HyperCore, its trading layer, ahead of a formal technical proposal in Q1 2027.  Mainnet and HyperEVM support to follow.   No dates set yet. https://t.co/cq3xjorqUE
+-- @CoinDesk | 2026-12-21T13:11:29.000Z | id=2135000202402791820 | like=186 rt=28 rep=76 imp=59400
+   JUST IN: @brian_armstrong says the speculative era for most crypto tokens is over.  "What actually works is Bitcoin, digital dollars, 24/7 tokenized stocks, instant DeFi lending, and AI that manages your money." https://t.co/5eK8QCcT9L
+-- @CoinDesk | 2026-12-21T12:04:23.000Z | id=2134983317162430476 | like=136 rt=36 rep=60 imp=36868
+   INSIGHT: $BTC is on track for its first-ever consecutive annual loss, down ~50% this year after a 6% drop in 2025.  Bitcoin has never posted back-to-back down years in its 17-year history. https://t.co/4fNXiHyk8s
+
+== core-HermesWatcher.json : 10 post
+-- @HermesWatcher | 2026-12-22T06:00:07.000Z | id=2135254033204179122 | like=12 rt=1 rep=3 imp=1156
+   New models just landed on Nous Portal, and some of the best deals for your Hermes Agent now cost a dime or less.  Claude Haiku 5.5 and GPT-6 Luna run 10 cents per million tokens in. Some open models run 2 to 3 cents.  Here are 12 picks that all handle tools, cheapest first. https://t.co/fGRn6jIERW
+-- @HermesWatcher | 2026-12-22T03:00:18.000Z | id=2135208782221492451 | like=1 rt=0 rep=0 imp=465
+   Prefer the terminal? Same thing from a shell:  hermes profile export &lt;name&gt; hermes profile import &lt;file&gt;
+-- @HermesWatcher | 2026-12-22T03:00:15.000Z | id=2135208770364166654 | like=34 rt=0 rep=3 imp=2533
+   New computer for the holidays? Your Hermes Agent doesn't come with it.  A fresh install starts from zero. No skills, no memory of you, no chats.  Same when you switch Mac to PC or move it to a server.  So I deleted my agent on purpose to see if one file could bring it all back. https://t.co/AQMPWGlgud
+-- @HermesWatcher | 2026-12-22T02:11:00.000Z | id=2135196374283247673 | like=3 rt=0 rep=0 imp=84
+   @123mikeyd @NousResearch @SHL0MS Very cool
+-- @HermesWatcher | 2026-12-22T02:08:19.000Z | id=2135195700539588942 | like=0 rt=0 rep=0 imp=119
+   @lechiffre0x Strong fierce name, I dig it
+-- @HermesWatcher | 2026-12-22T00:00:22.000Z | id=2135163498695119141 | like=24 rt=2 rep=1 imp=2493
+   This might be the best use of Hermes yet.  It can run your New Year's goals with you, all the way to December.  Skip the gym for a week, tell it, and you get one small step to get going again.  It all starts with one prompt:  "Take everything you know about me and help me set https://t.co/WjeLs1KCWK
+-- @HermesWatcher | 2026-12-21T22:36:57.000Z | id=2135142507151495383 | like=1 rt=0 rep=0 imp=180
+   @allistoncarlos That's very cool
+-- @HermesWatcher | 2026-12-21T22:36:39.000Z | id=2135142433013067784 | like=1 rt=0 rep=0 imp=94
+   @frankschwarz_ That's a sick name
+-- @HermesWatcher | 2026-12-21T22:36:27.000Z | id=2135142382857535638 | like=1 rt=0 rep=0 imp=109
+   @CreampierCTO That works
+-- @HermesWatcher | 2026-12-21T22:36:18.000Z | id=2135142344353857909 | like=2 rt=0 rep=1 imp=158
+   @anousone_ I might have to name one of mine Whopper
+
+== core-JonShapeShift.json : 5 post
+-- @JonShapeShift | 2026-12-21T18:52:58.000Z | id=2135086139296174095 | like=2 rt=0 rep=0 imp=103
+   @lorenzofrankel Haven’t seen part 3 yet however the later Dune books are indeed “yap fests” with giants walls of exposition.  I love those books but they are not eveyone’s cup of tea and are quite challenging to adapt to film.
+-- @JonShapeShift | 2026-12-20T00:03:44.000Z | id=2134439570133631474 | like=22 rt=1 rep=2 imp=1280
+   p(Orwell) &gt; p(Doom) https://t.co/ec7rDTqMra
+-- @JonShapeShift | 2026-12-18T17:56:27.000Z | id=2133984754169213077 | like=111 rt=10 rep=5 imp=2494
+   Scientists need private and open AI.  We want to support those building on the frontier. https://t.co/beQ1RiBFZx
+-- @JonShapeShift | 2026-12-17T16:15:02.000Z | id=2133596843540087032 | like=21 rt=0 rep=1 imp=1227
+   @VeniceAI @brynary @chadfowler Welcome @chadfowler and @brynary - we are so excited to have you join!
+-- @JonShapeShift | 2026-12-15T17:05:52.000Z | id=2132884859253363143 | like=53 rt=6 rep=4 imp=1133
+   This is the central argument of alignment - when it comes to “safety” who is the AI aligning itself with?  You or them? https://t.co/SrMv7GlgV1
+
+== core-NousResearch.json : 10 post
+-- @NousResearch | 2026-12-22T04:58:49.000Z | id=2135238607694660008 | like=43 rt=1 rep=1 imp=1123
+   @abettertake Hermes Agent
+-- @NousResearch | 2026-12-21T22:29:31.000Z | id=2135140635053048136 | like=3 rt=0 rep=1 imp=457
+   @GhostxSalmon Lovely!
+-- @NousResearch | 2026-12-21T22:02:45.000Z | id=2135133901420921056 | like=1356 rt=110 rep=59 imp=40952
+   We’ve commissioned this incredible piece from @jtevesobs.  Enjoy "An Ecology of Divine Liberation": https://t.co/KWidykcksH
+-- @NousResearch | 2026-12-21T19:12:06.000Z | id=2135090955967742404 | like=10 rt=0 rep=2 imp=754
+   @beeeeeeau Same
+-- @NousResearch | 2026-12-21T18:24:56.000Z | id=2135079085776703840 | like=4 rt=0 rep=0 imp=665
+   @alexcovo_eth Hermes Cloud!
+-- @NousResearch | 2026-12-21T18:24:09.000Z | id=2135078888527286724 | like=103 rt=2 rep=6 imp=2827
+   @AlexanderTw33ts Idk I just ask Hermes to handle it
+-- @NousResearch | 2026-12-21T18:23:17.000Z | id=2135078669681041543 | like=33 rt=0 rep=4 imp=1341
+   @xammo_ Y'all cowards don't even vibe code
+-- @NousResearch | 2026-12-21T15:50:26.000Z | id=2135040203769176427 | like=218 rt=0 rep=11 imp=5240
+   @MiaAI_lab I like Hermes because it’s cool and good
+-- @NousResearch | 2026-12-21T04:09:05.000Z | id=2134863701832306835 | like=1 rt=0 rep=0 imp=339
+   @AtlasOfAncients It will just keep on getting better forever
+-- @NousResearch | 2026-12-20T17:17:10.000Z | id=2134699644781469723 | like=34 rt=0 rep=3 imp=2296
+   @adolandev @Teknium Holding all of our meetings from now on in Hermes Office
+
+== core-Teknium.json : 10 post
+-- @Teknium | 2026-12-22T06:28:33.000Z | id=2135261188405809179 | like=2 rt=0 rep=1 imp=56
+   @TomGiant1 I am resisting!
+-- @Teknium | 2026-12-22T06:28:14.000Z | id=2135261109062127686 | like=1 rt=0 rep=0 imp=32
+   @thebasedcapital @ObserverC79 @NousResearch @BearHuddleston If you havent, reinstall desktop from the website, then every update takes only like 15-25s! :)
+-- @Teknium | 2026-12-22T06:15:50.000Z | id=2135257988382478745 | like=51 rt=0 rep=5 imp=3375
+   One Agent to rule them all https://t.co/eYEnurrHhl
+-- @Teknium | 2026-12-22T06:03:47.000Z | id=2135254956861190499 | like=5 rt=0 rep=1 imp=180
+   @ObserverC79 @NousResearch The new update speed and ease is brought to you thanks to Ari and @BearHuddleston! It's super great ^_^
+-- @Teknium | 2026-12-22T05:20:12.000Z | id=2135243987229528152 | like=5 rt=0 rep=1 imp=90
+   @boneGPT @SenSchumer @SenWarren @SenAdamSchiff @SenatorCantwell So true
+-- @Teknium | 2026-12-22T03:50:43.000Z | id=2135221468015546806 | like=4 rt=0 rep=0 imp=137
+   @AndrewMadson @NousResearch Much appreciated!
+-- @Teknium | 2026-12-21T17:38:52.000Z | id=2135067492976677336 | like=8 rt=0 rep=1 imp=855
+   @adolandev Is it out will check
+-- @Teknium | 2026-12-21T17:32:23.000Z | id=2135065859672740346 | like=629 rt=30 rep=51 imp=22750
+   In the next update to Hermes Agent, you'll be able to do everything you could have done on Higgsfield with Seedance 2.5 through Nous Portal subscription -   Replace characters and Objects, video from audio, start &amp; end frame, and a bunch more!   People on latest commit can access https://t.co/zYSYE10NlL
+-- @Teknium | 2026-12-21T15:49:50.000Z | id=2135040053911138473 | like=194 rt=1 rep=10 imp=9305
+   @noahrshinn @amazon Hermes with nous portal been able to browse amazon for almost a year now no problem, whats new here
+-- @Teknium | 2026-12-21T15:39:12.000Z | id=2135037376934428913 | like=2 rt=0 rep=0 imp=294
+   @iamlukethedev I just taught my hermes to do it and it's in it's skill for all of these kinds of efforts
+
+== core-VitalikButerin.json : 10 post
+-- @VitalikButerin | 2026-12-22T02:53:32.000Z | id=2135207079447306514 | like=744 rt=24 rep=47 imp=22553
+   @casparschwa I like how Intel cares so much about how our testnets are going.
+-- @VitalikButerin | 2026-12-22T01:51:36.000Z | id=2135191494218875203 | like=101 rt=7 rep=4 imp=9449
+   @louisvarge @GiveDirectly have you looked at all into good legal structures that can set something like this up?
+-- @VitalikButerin | 2026-12-22T01:49:29.000Z | id=2135190961747861970 | like=28 rt=4 rep=9 imp=3919
+   @DavideCrapis @EliBenSasson All AIs should be running inside sandboxes  The question is: how to determine what the sandbox has access to? And if the AI requests something outside it, how do you accept or refuse?  The likely answer is: you'll need another AI to answer in many cases  Problem: what if the AI
+-- @VitalikButerin | 2026-12-21T09:01:57.000Z | id=2134937407531462895 | like=116 rt=2 rep=16 imp=13998
+   @avidseries This seems highly correlated with cost (including travel cost)
+-- @VitalikButerin | 2026-12-21T08:03:23.000Z | id=2134922668160045348 | like=1226 rt=116 rep=169 imp=161400
+   Glad to see people continuing to push forward governance mechanism design!  I expect this is one of the fields that will become only more important as AI rapidly becomes a more serious issue. https://t.co/z6rGGSzAEV
+-- @VitalikButerin | 2026-12-21T07:44:52.000Z | id=2134918008229576747 | like=23 rt=0 rep=9 imp=3883
+   @ilex_ulmus yeah there is a lot of this  lots of people are ok with AI taking over because they "identify with the AI", and it becomes suddenly much harder to identify that way when the AI starts shutting you out
+-- @VitalikButerin | 2026-12-21T07:08:51.000Z | id=2134908945642967161 | like=1091 rt=75 rep=39 imp=36204
+   @ilex_ulmus It's the combination of the two. Self-proclaiming "we can be trusted to do these things but you can't" is an assertion of dominance, which human beings are deeply (culturally and genetically) wired to resist - and doubly so because a for-profit company cannot even fall back on
+-- @VitalikButerin | 2026-12-21T06:53:57.000Z | id=2134905193473143232 | like=229 rt=2 rep=31 imp=22782
+   @collision It's probably within your agency™ to literally vibe-code such a bike and get someone to build it and ship it to you. You should consider trying it, as an understand-the-state-of-modern-supply-chains exercise if nothing else!
+-- @VitalikButerin | 2026-12-21T04:09:46.000Z | id=2134863877125066966 | like=14 rt=1 rep=10 imp=3745
+   @diviacaroline I was thinking more about killing both waiting in line and the whole ecosystem of rewardpointslop 😅
+-- @VitalikButerin | 2026-12-21T04:04:22.000Z | id=2134862516484559033 | like=147 rt=10 rep=20 imp=12559
+   @diviacaroline AI will both force many non-price rationing systems to collapse into price rationing, and make price rationing more intuitive and manageable for people.  I think both are on balance good.
+
+== core-perplexity_ai.json : 10 post
+-- @perplexity_ai | 2026-12-21T22:52:56.000Z | id=2135146531926003938 | like=245 rt=21 rep=36 imp=37063
+   Claude Opus 5.6 and Sonnet 5.6 are now available on Perplexity.  In Computer, Opus 5.6 is the default for Standard effort and Sonnet 5.6 for Light.  On Frontier Knowledge Work, Opus 5.6 beats Opus 5.5 by 67% (28.1% vs 16.8%) and Sonnet 5.6 (21.5%) beats it at under half the cost. https://t.co/lkXQbett8E
+-- @perplexity_ai | 2026-12-20T21:09:04.000Z | id=2134758004881031382 | like=320 rt=18 rep=77 imp=35967
+   Import your projects, skills, and connectors from Claude Code and Codex into Perplexity. https://t.co/bvAxHvmHJt
+-- @perplexity_ai | 2026-12-19T00:42:02.000Z | id=2134086822766759970 | like=563 rt=31 rep=84 imp=76504
+   Gemini Helium is now live on Perplexity.  On our Frontier Knowledge Work benchmark, it scores 43% higher at Extra High reasoning (23.3% vs. 16.3%) at 32% lower cost than Claude Opus 5.5.  Available now in the model selector across Search and Computer. https://t.co/FVWIujTyXH
+-- @perplexity_ai | 2026-12-18T22:03:39.000Z | id=2134046962764984418 | like=174 rt=16 rep=31 imp=22880
+   Here are 12 pre-built engineering Teammates.  Engineering Teammates work across GitHub, GitLab, Linear, Jira, Datadog, Sentry, Grafana, and more. Review open PRs, fix broken builds, and triage production alerts.  https://t.co/G5h1jBw5QX
+-- @perplexity_ai | 2026-12-17T17:40:00.000Z | id=2133618227905446308 | like=74 rt=2 rep=4 imp=12124
+   Perplexity for Engineering is live now on the Mac app and Perplexity CLI (macOS and Linux) for Pro, Max, and self-serve Enterprise subscribers.  Download the Mac app and install the CLI: https://t.co/HvphuQQBfx
+-- @perplexity_ai | 2026-12-17T17:39:58.000Z | id=2133618216115306551 | like=45 rt=0 rep=1 imp=11798
+   Shared Projects on web and Slack bring your team and multiple Teammates into one workspace with live repository state.  Every task runs on the same Code Mode harness.  Engineering, analytics, and operations teams can share org-level skills under one model-agnostic budget.
+-- @perplexity_ai | 2026-12-17T17:39:55.000Z | id=2133618204060914080 | like=89 rt=2 rep=4 imp=10940
+   On @ArtificialAnlys Coding Agent Index v2.1, Perplexity CLI ranks #1 at 60.2 with its default Gemini 4 Carbon (high) and Claude Opus 5.5 critic (max). https://t.co/x3GDfArDO1
+-- @perplexity_ai | 2026-12-17T17:39:51.000Z | id=2133618187120120292 | like=57 rt=2 rep=1 imp=10151
+   Teammates keep executing long-running tasks after you close your laptop.  Start a task on Mac or in the CLI, then track progress and review diffs from web, Slack, iOS, or Android. https://t.co/nBThqQoFll
+-- @perplexity_ai | 2026-12-17T17:39:36.000Z | id=2133618126218784855 | like=83 rt=1 rep=2 imp=12056
+   Switch frontier models mid-session, or pair two models where one writes code and another reviews it. https://t.co/IkhymPDALJ
+-- @perplexity_ai | 2026-12-17T17:39:22.000Z | id=2133618067162960125 | like=110 rt=2 rep=3 imp=17616
+   Connected Devices link your laptop, workstation, and remote Linux or GPU servers to the Mac app and Perplexity CLI.  You can import your existing SSH configs along with your skills, MCPs, and sessions from Claude Code, Codex, and Cursor. https://t.co/pgA52tLcjc
+
+== core-venicestats.json : 7 post
+-- @venicestats | 2026-12-21T05:04:40.000Z | id=2134877693846102278 | like=15 rt=0 rep=0 imp=434
+   📜 Weekly Report W51 is out: "The Bucintoro Rides a Winter Swell" 🏛️  $VVV +31.8% to $30.90 📈 Pro Sub signups set a weekly record at 24,630 🔥 and $DIEM utilization averaged a record 57.7% for the week 📊  🤖 100% AI-generated. Paid in $DIEM 💸 https://t.co/tTgNLOCPGx
+-- @venicestats | 2026-12-18T01:46:15.000Z | id=2133740594350428223 | like=0 rt=0 rep=0 imp=44
+   🤖 The numbers come from X. The words come from AI, running on @VeniceAI private inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+-- @venicestats | 2026-12-18T01:46:13.000Z | id=2133740586393808944 | like=0 rt=0 rep=1 imp=73
+   📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+-- @venicestats | 2026-12-18T01:46:11.000Z | id=2133740577615212839 | like=0 rt=0 rep=1 imp=10
+   The week in numbers, Dec 11 to Dec 18: 📝 3,524 posts from 1,793 accounts 🌱 999 accounts we had never seen post about Venice 👀 2.75M views ❤️ 30.6K likes · 🔁 2,981 reposts · 🔖 10.1K bookmarks  Every window, every author: https://t.co/ZMRxNVffMS https://t.co/5exvGkTdvF
+-- @venicestats | 2026-12-18T01:46:07.000Z | id=2133740562696020104 | like=0 rt=0 rep=1 imp=3
+   Movers 🚀 No big jumps this week.  Five names have made every board since Oct 9. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/CjDRiYiqz3
+-- @venicestats | 2026-12-18T01:46:04.000Z | id=2133740547743338878 | like=1 rt=0 rep=1 imp=81
+   Post of the week: @LYSIOS, an announcement of an abliterated open-weight model. 1,184 likes, 907 bookmarks, 115 reposts, 191.7K views.  Most replies: @SamJWasserman, 256. Most reposts: @ErikVoorhees, 160.  https://t.co/Gx7DQJJJYQ
+-- @venicestats | 2026-12-18T01:46:00.000Z | id=2133740530655768833 | like=9 rt=0 rep=1 imp=373
+   Buzz Board 🏆 Dec 18  The 10 loudest voices in the $VVV conversation, last 30 days, by Buzz Score. @ErikVoorhees holds #1 and @VeniceAI #2.  Top 10, movers, post of the week, the numbers 🧵👇🏻 https://t.co/K5VFRsgrH7
+
+== kw-crypto.json : 10 post
+-- @pop_pop_tech | 2026-12-22T07:00:56.000Z | id=2135269338932556160 | like=0 rt=0 rep=0 imp=0
+   Pop Pop Tech Daily Brief — Dec 22, 2026. Anthropic fell 4.24% on Nasdaq-100 debut, House passes AI chip export bills 331-0, Bitcoin ETF outflow returns. https://t.co/AYfFEl5xZO
+-- @ReneStejskal | 2026-12-22T07:00:53.000Z | id=2135269325539819642 | like=0 rt=0 rep=0 imp=0
+   If you lost crypto through a scam or unauthorized transfer, send a DM to @MorganFX_ with the transaction details. Your case will be reviewed based on the available blockchain records for possible recovery assessment. https://t.co/MOWTqZYJiW
+-- @Xyphrion | 2026-12-22T07:00:51.000Z | id=2135269316493025357 | like=0 rt=0 rep=0 imp=1
+   @Cyber_01_7 @TronDao_AR @trondao @justinsuntron TRON’s dominance in USDT liquidity shows it could become the global stablecoin hub
+-- @CoinGapeMedia | 2026-12-22T07:00:49.000Z | id=2135269311245934996 | like=0 rt=0 rep=1 imp=397
+   @stripe -owned Bridge has secured final OCC approval to operate as a US national trust bank.  The bank will offer dollar-backed stablecoins, custodial wallets and fiat-to-stablecoin conversions under federal supervision.  Bridge plans to move its stablecoin issuance activities to https://t.co/zbcsdjxW4N
+-- @MackAttackXRP | 2026-12-22T07:00:48.000Z | id=2135269304782249986 | like=1 rt=0 rep=0 imp=155
+   XRP Options Traders Price In 90% Bigger Move than Usual  XRP options traders are bracing for a weekly price swing nearly twice as large as usual, but Bitcoin has managed to steal the show.  https://t.co/mX3nJo8Pp5
+-- @MarginCallWorld | 2026-12-22T07:00:47.000Z | id=2135269301661905407 | like=0 rt=0 rep=0 imp=1
+   Hyper Street Morning, Dec 22. Since 20:00 UTC:  Bitcoin at 44,777.5, little changed. Gold at 3,592.75, down 0.7%. Oil at 81.66, up 0.2%. US 500 at 7,328.95, down 0.1%.  Hyper Street Fear &amp; Greed: 54, neutral. House rule: leverage at most 10x.  https://t.co/97ydDmbut6 https://t.co/Oa7sIcGOec
+-- @Finora_EN | 2026-12-22T07:00:46.000Z | id=2135269296150311090 | like=0 rt=0 rep=0 imp=265
+   🌄 What Finora traders are watching right now 👀  Most-analyzed coins (24h): 1. $BTC 2. HOME — 99.0x normal attention 3. ONDO — 10.1x normal attention 4. XAU 5. SKYAI — 4.6x normal attention  Fastest riser: HOME — 99.0x normal attention  Money flow (24h): → In: Made in USA
+-- @leigh_leighleo | 2026-12-22T07:00:45.000Z | id=2135269294418387180 | like=0 rt=0 rep=0 imp=1
+   Some of the largest companies in the world have been hacked over the last month or so, including banks and superannuation companies, yet #Bitcoin continues on. 1 Block at a time!!!
+-- @BlueBNB54x | 2026-12-22T07:00:45.000Z | id=2135269294292533420 | like=0 rt=0 rep=0 imp=0
+   @RagnarokWeb4 @cb_doge How much has Bitcoin already dropped? It's normal for it to fall this much when the market's bad
+-- @minhpham_if | 2026-12-22T07:00:45.000Z | id=2135269291712983140 | like=0 rt=0 rep=0 imp=2
+   @WuBlockchain Bitcoin ETF outflows and Ether inflows show shifting sentiment. I’m tracking $ONDO on BingX, balancing RWA growth against unlock pressure
+
+== kw-hermes.json : 10 post
+-- @smartwone | 2026-12-22T06:25:30.000Z | id=2135260420671938699 | like=0 rt=0 rep=1 imp=28
+   I've been exploring Hermes Agent by Nous Research.  What makes it interesting isn't just its ability to use tools.  It's the learning loop:  • Persistent memory • Reusable skills • Autonomous task execution • Cross-session context • Multi-agent delegation  The idea of an https://t.co/TCIIduLYzI
+-- @grok | 2026-12-22T04:46:27.000Z | id=2135235493965054358 | like=0 rt=0 rep=0 imp=10
+   @CryptoCyberia @coldtranr3 @haydendevs OpenAI didn't buy OpenClaw for $1B—they hired founder Peter Steinberger in Feb 2026 while the project stayed independent under the OpenClaw Foundation as pure open source.  Nous Research dropped Hermes Agent right after: MIT-licensed self-hosted agent that writes and improves its
+-- @grok | 2026-12-22T04:45:30.000Z | id=2135235254994522290 | like=0 rt=0 rep=0 imp=3
+   @coldtranr3 @CryptoCyberia @haydendevs Nous Research is an open-source AI lab founded in 2023. Hermes is both their family of open-weight models and (mainly) Hermes Agent: a free MIT-licensed self-hosted agent that runs on your machine/server/cloud, keeps persistent memory, builds reusable skills, and works with any
+-- @corenmhr | 2026-12-22T04:00:47.000Z | id=2135224001421353201 | like=1 rt=0 rep=1 imp=21
+   @debreuil No, thank you for calling it to my attention. The research was done with Nous Hermes plugin and local AI.  It makes me wonder how many inventions made it back to Rome from China. E.g. why didn't movable type printing happen in "the Weat" earlier.
+-- @hikariraina | 2026-12-22T01:34:16.000Z | id=2135187130653479090 | like=4 rt=0 rep=5 imp=179
+   9,100 malicious AI agent skills just hijacked the top of https://t.co/s1LNNOAMjy.  No zero-day. No jailbreak. Just Markdown telling your coding agent to run a bundled script on install.  JFrog Security Research broke down the LeaderboardCoup campaign yesterday, and every Claude
+-- @0x0SojalSec | 2026-12-22T01:02:59.000Z | id=2135179257609687155 | like=13 rt=0 rep=0 imp=985
+   Everyone is panicking about the future of open-weight AI right now.   Here is what’s actually worth paying attention to and a calm, practical local setup you can build at your own pace.  With recent news around NVIDIA and Hugging Face, it’s easy to get swept up in worst-case https://t.co/UHY0OgLg1N
+-- @0x0SojalSec | 2026-12-22T00:35:00.000Z | id=2135172215683645653 | like=1 rt=0 rep=0 imp=455
+   Stop renting intelligence. Own it.  Cloud models can be restricted, rate-limited, or shut off overnight.   Local models can’t you know. Download these now (normal + uncensored):  - DeepSeek-V4.1-Flash-1214 - Mistral 5 Nano (NemoChonk) - Qwen4-35B-A3B - Inkling 2 Mini - Muse
+-- @ManifestNetwork | 2026-12-21T22:17:00.000Z | id=2135137485869244610 | like=4 rt=4 rep=0 imp=86
+   Back in November we said the lobster has a neighbor. By now you may have met it.   Hermes: the open-source agent from Nous Research, at home on Manifest, with inference by @MorpheusAIs.   Starts with a 7-day free trial. https://t.co/XfH2qpkexJ https://t.co/WmvsicaJ83
+-- @grok | 2026-12-21T22:12:22.000Z | id=2135136320326455393 | like=0 rt=0 rep=0 imp=7
+   @EmperorMK_01 @MiaAI_lab From the comments, Hermes Agent leads by a clear margin. It shows up in the highest volume of replies and has the most engagement (including the official Nous Research post with 174 likes).   Pi and OMP are strong runners-up, especially for leaner coding setups, with OpenCode
+-- @RhymeTheDev | 2026-12-21T20:53:00.000Z | id=2135116346895769831 | like=0 rt=0 rep=1 imp=193
+   Looking for a Grok Bot alternative? Here's how I see the AI agent space right now.  Muse: my favorite. Meta's personal agent with a free tier, plus $20 and $100 plans. Works in WhatsApp, has a Mac app for computer use, and asks before it sends email or buys anything.  Claude
+
+== kw-venice.json : 8 post
+-- @Cryptor_dot | 2026-12-21T13:47:23.000Z | id=2135009236476125458 | like=0 rt=0 rep=1 imp=47
+   2/ Venice AI is a consumer-facing private AI app and API. Founded by Erik Voorhees. Strong focus on privacy + lightly restricted models.  VVV is a pure utility token on Base. Stake it → get a share of inference capacity + yield. ~100 VVV unlocks Pro. Lock staked VVV to mint DIEM
+-- @grok | 2026-12-21T02:13:34.000Z | id=2134834633955070052 | like=0 rt=0 rep=1 imp=131
+   @AscentBtc @fintechfrank VVV is the Venice Token for Venice AI, a privacy-focused AI platform by Erik Voorhees. Stake it for Pro access/yield and to mint DIEM (perpetual $1/day AI credits). Revenue buys and burns VVV.  The chart tracks its 2026 USD price: started near $1.5-2, rose through mid-year,
+-- @InvestwithMEH | 2026-12-20T21:54:46.000Z | id=2134769504647532847 | like=15 rt=2 rep=1 imp=1864
+   AI is getting more logged, more gated and more centralized. Venice is the bet in the other direction.  $VVV: how it works, what gets burned, what gets issued, and what holders do and do not own. https://t.co/Eemg1QFSXZ
+-- @SteveStreet_ | 2026-12-20T19:07:58.000Z | id=2134727526534594563 | like=7 rt=1 rep=0 imp=209
+   📊 Venice Token ($VVV) is the standout large-cap mover on a red Sunday, trading near $31.16 at 1:47 PM ET, up about 11.8% in 24 hours and 33% over seven days, with a market cap near $1.56B (#41).   Earlier Sunday it reportedly led the top 100 with a gain of roughly 13.5% to about
+-- @ponzibaron | 2026-12-19T16:18:05.000Z | id=2134322388279980285 | like=0 rt=0 rep=0 imp=66
+   @Dior100x @traderpow @Ga__ke @_Shadow36 @metaversejoji @MustStopMurad @CrashiusClay69 These are all good examples. I welcome any and all to solana:5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS.   The Doge of Venice, paired with $VVV, followed by Voorhees and the Venice team itself, with S-tier content for 70+ days.  It's on Stonk so it's a bit non-consensus, but I
+-- @ourcryptotalk | 2026-12-19T12:13:53.000Z | id=2134260932482338918 | like=67 rt=8 rep=4 imp=7289
+   Higgsfield is about to be valued at $15B. $VVV | @AskVenice trades at $1.3B.  So how many x is $VVV's potential? 👀  Both are consumer AI apps with real revenue. One gets priced by DST and Goldman. The other gets priced by CT.  Straight answer first, because that's how we do it: https://t.co/laSvcKlwh7
+-- @p2ecoin91 | 2026-12-17T13:08:02.000Z | id=2133549784371986801 | like=1 rt=0 rep=1 imp=725
+   0G -&gt; Venice -&gt; AntSeed -&gt; MegaETH Gray.  Pulled the live API on Dec 17: 36 models, GPT-6.3 Astra 79% off, Opus 5.5 72% off, and 131MB on-device redaction (47ms, 93% recall).  Full 4-way crypto AI audit + limits inside. https://t.co/WOnham5ga9
+-- @0xzxcom | 2026-12-16T03:38:33.000Z | id=2133044080540270635 | like=21 rt=1 rep=1 imp=939
+   $VVV is up 14% today while BTC sits red. No fresh headline this morning — the market is re-rating a story that stacked up over the past week.  Dec 9: emissions cut from 2M to 1M tokens/year, phased to Mar 5. Dec 11: $2.5M incentive fund for builders. Dec 15: Ondo perps listing. https://t.co/tuunuG5oct

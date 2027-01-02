@@ -1,0 +1,217 @@
+=== core-AskVenice.json rc=0 n=0
+=== core-BitcoinMagazine.json rc=10 n=10
+  [2026-12-19T00:05:29.000Z] @BitcoinMagazine id=2134077625748594923 likes=12 rt=1 views=7464 replies=2 bm=0
+     @watchbmtv @realseanhagan @GraceRemiTV ‼️WE'RE HIRING ‼️    We're looking for a News Producer to join our team at @BitcoinMagazine 🎥  APPLY 👉 https://t.co/mPHy2sCvbn https://t.co/jj4S9tAYSK
+  [2026-12-18T22:19:20.000Z] @BitcoinMagazine id=2134050910083174654 likes=919 rt=150 views=73422 replies=61 bm=88
+     FACT: Your $250,000 FDIC insurance does NOT cover cyberattacks, theft, or fraud.  It only kicks in if the bank goes under.  Wild how Bitcoin is still the one dealing with security FUD 📣 https://t.co/rWzLoEVEez
+  [2026-12-18T21:17:43.000Z] @BitcoinMagazine id=2134035403116036373 likes=289 rt=35 views=49814 replies=47 bm=8
+     NEW: The Bitcoin Fear &amp; Greed Index just hit 10, ending a record 14 straight days in single digits 👀 https://t.co/XKKMalUqkE
+  [2026-12-18T20:16:25.000Z] @BitcoinMagazine id=2134019975811666418 likes=1007 rt=109 views=61841 replies=76 bm=21
+     JUST IN: 🇺🇸 Jack Dorsey's Cash App has begun rolling out a feature that lets users pay bills directly with Bitcoin 👀 https://t.co/oR02khZuJO
+  [2026-12-18T19:24:18.000Z] @BitcoinMagazine id=2134006861087064166 likes=1051 rt=106 views=54450 replies=63 bm=18
+     JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀  Never bet against Bitcoin devs. 👏 https://t.co/HLLBqtrPWY
+  [2026-12-18T18:51:09.000Z] @BitcoinMagazine id=2133998518717341905 likes=8 rt=0 views=7558 replies=0 bm=0
+     Why should your rate depend on your loan size? With SALT, it doesn't.   6.99% APR at 30% LTV. 👏   Get started now: https://t.co/muwx0m3kGN https://t.co/S1PsM1zSd9
+  [2026-12-18T18:19:54.000Z] @BitcoinMagazine id=2133990656075080089 likes=264 rt=42 views=39225 replies=24 bm=11
+     JUST IN: Arizona State Senator Wendy Rogers has pre-filed legislation for the 2027 session that would let the state treasurer and public retirement systems invest in Bitcoin. 👀  Each could invest up to 10% of the money they manage in Bitcoin and digital currencies. https://t.co/Ue4mrwl5oX
+  [2026-12-18T17:16:53.000Z] @BitcoinMagazine id=2133974797281374620 likes=534 rt=99 views=46520 replies=26 bm=48
+     Cyberattacks and breaches reported in the past 24 hours:  - Nearly 40 U.S. state unemployment systems - Largest U.S. banks - Booking․com (third-party vendor) - Spain’s Tax Agency - Nova Scotia government &amp; hospitals - Poland’s Orlen &amp; Tauron energy firms - Quebec’s Énergir gas https://t.co/pqF5W2kEmB
+  [2026-12-18T16:14:53.000Z] @BitcoinMagazine id=2133959192939528231 likes=564 rt=79 views=46898 replies=29 bm=15
+     JUST IN: 🇺🇸 U.S. Treasury Department bought back $4 billion in longer-term debt yesterday 👀          Buy Bitcoin 🚀 https://t.co/gidirbF2f3
+  [2026-12-18T15:22:01.000Z] @BitcoinMagazine id=2133945887411822703 likes=11 rt=0 views=7531 replies=0 bm=0
+     @TheBlueMatt Learn more about the proposal on @watchbmtv: https://t.co/iSmEJjv77I
+=== core-CFTC.json rc=5 n=5
+  [2026-12-17T21:12:46.000Z] @CFTC id=2133671770196484428 likes=94 rt=19 views=6957 replies=3 bm=6
+     .@CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators: https://t.co/0hR4CIDuyI
+  [2026-12-16T15:00:56.000Z] @CFTC id=2133215806951465031 likes=258 rt=41 views=11593 replies=40 bm=18
+     Yesterday, the @CFTC hosted a roundtable to hear directly from relevant industry stakeholders on their views regarding the future of 24/7 trading.     Thank you again to all participants who joined us to discuss where 24/7 trading makes sense and how to maintain market integrity https://t.co/yqvyjGhhIZ
+  [2026-12-15T18:56:18.000Z] @CFTC id=2132912651680514177 likes=80 rt=15 views=8389 replies=6 bm=11
+     Joint Readout of @CFTC-@SECGov Examinations Summit with @FINRA and @NFA_News:  https://t.co/Vl4VT3ZrDl
+  [2026-12-14T19:00:07.000Z] @CFTC id=2132551226197770727 likes=1361 rt=292 views=97924 replies=61 bm=210
+     The CFTC will convene industry experts tomorrow, December 15, to discuss the viability of derivatives markets moving to 24/7 trading.   Participants will discuss issues such as weekend trading, tokenization, margin, infrastructure and staffing needs, and operational readiness.
+  [2026-12-14T15:50:05.000Z] @CFTC id=2132503399648072097 likes=144 rt=26 views=19451 replies=4 bm=17
+     .@CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report:  https://t.co/Q4ZFMXLH1j
+=== core-CoinDesk.json rc=10 n=10
+  [2026-12-18T21:00:00.000Z] @CoinDesk id=2134030945900716217 likes=2 rt=0 views=6420 replies=0 bm=0
+     Presented by @ProvableHQ and @ShieldFi: https://t.co/VXRLb4I8Jg
+  [2026-12-18T21:00:00.000Z] @CoinDesk id=2134030945187704886 likes=29 rt=3 views=27448 replies=18 bm=2
+     What does onchain privacy look like for regulated institutions?  "It will be a bit of a toggle that you can say, I want my transaction to be private. This one I don't want to be private."   Check out the full episode of Privacy in Motion with @JohannKerbrat of @RobinhoodCrypto. https://t.co/6eKyxHaDW1
+  [2026-12-18T20:00:00.000Z] @CoinDesk id=2134015845672067235 likes=63 rt=12 views=23690 replies=15 bm=2
+     Bitcoin developers push to protect the network against quantum threats, UBS enters the stablecoin reserve management market, and the Bank of Japan raises interest rates to a 31-year high of 1.5%.  @uyendoe has what you need to know. https://t.co/cChNgeRuP9
+  [2026-12-18T19:29:07.000Z] @CoinDesk id=2134008075543576870 likes=80 rt=17 views=25065 replies=30 bm=10
+     JUST IN: Bullish (BLSH) and Equiniti secured SEC staff no-action relief to build a bridge between traditional and tokenized stock markets  The Digital Share Bridge is set to go live in early 2027 and would let investors move shares between brokerage accounts and blockchain
+  [2026-12-18T19:03:44.000Z] @CoinDesk id=2134001684695093378 likes=80 rt=11 views=48353 replies=14 bm=15
+     SCOOP: Coinbase has tapped former Deribit CEO Luuk Strijers to lead its newly standalone exchange business, reporting directly to CEO Brian Armstrong, according to sources. @willcanny99 reports  https://t.co/IucNGgeeEt
+  [2026-12-18T18:15:00.000Z] @CoinDesk id=2133989421959750123 likes=24 rt=7 views=22634 replies=14 bm=1
+     "Derivatives didn't start with memecoin 1000x leverage first."  As markets move toward 24/7 trading, @Architect_Fi's @BrettHarrison says it's worth remembering where they came from. https://t.co/L5oseokwU2
+  [2026-12-18T17:00:03.000Z] @CoinDesk id=2133970559243526632 likes=105 rt=27 views=26929 replies=10 bm=2
+     🔒 President of @MidnightFDN Fahmi Syed (@F_ZK_Now) told Consensus Hong Kong last year that "privacy is a fundamental right, and it's gone from being a feature to being embedded in core infrastructure."  45 DAYS out, and that conversation is only getting bigger. https://t.co/iYWEYzT1te
+  [2026-12-18T16:00:03.000Z] @CoinDesk id=2133955459828638073 likes=1 rt=0 views=3491 replies=0 bm=0
+     Full report from @CoinDesk Research, commissioned by @realfi_co: https://t.co/iodnbaV3IS
+  [2026-12-18T16:00:03.000Z] @CoinDesk id=2133955459400806833 likes=1 rt=1 views=3553 replies=1 bm=0
+     The diversified-RWA bucket USDrf competes in grows to $0.9B, $3.6B or $9.7B across bear, base and bull over three years, expanding even in a bear that assumes a still-shrinking stablecoin market. That implies USDrf TVL of $18M, $216M or $1.26B against roughly $5M today. https://t.co/HKzyGo5vc0
+  [2026-12-18T16:00:03.000Z] @CoinDesk id=2133955458935222552 likes=1 rt=0 views=168 replies=1 bm=0
+     USDrf monetises that gap. The senior token holds the peg, the junior staked token carries the yield and absorbs losses first, and the reserve beneath both ladders from Treasuries to directly originated loans at 8.5-9.5% gross. https://t.co/Kx9NsMdBn5
+=== core-HermesWatcher.json rc=10 n=10
+  [2026-12-19T06:00:07.000Z] @HermesWatcher id=2134166871276699697 likes=13 rt=0 views=1072 replies=0 bm=6
+     Hermes Agent Desktop keeps getting bigger.  Where do you connect Telegram? Where's the theme? Which menu was that again?  So you dig through Settings, or ask in the replies.  There's a faster way built right into the app. But it switches itself off after 30 days, and nobody tells https://t.co/LtI5KLvvXD
+  [2026-12-19T04:38:42.000Z] @HermesWatcher id=2134146380654674385 likes=2 rt=0 views=68 replies=0 bm=0
+     @BkashJosi @Teknium @OpenAI Yessir 🚀
+  [2026-12-19T04:30:28.000Z] @HermesWatcher id=2134144307615629693 likes=4 rt=0 views=464 replies=1 bm=0
+     @Teknium @BkashJosi @OpenAI Been waiting to see this analysis of Astra 6.3. Shit is INSANE…. Hoping to see Claude come back and Mogg Codex so we have even better capabilities 🚀
+  [2026-12-19T04:05:58.000Z] @HermesWatcher id=2134138142731210855 likes=1 rt=0 views=12 replies=0 bm=0
+     @neurometax Okay glad to hear it. Just in time for the weekend.
+  [2026-12-19T04:05:20.000Z] @HermesWatcher id=2134137984580727264 likes=0 rt=0 views=45 replies=0 bm=0
+     @ChrisSherrod Right. Nice add on
+  [2026-12-19T04:04:22.000Z] @HermesWatcher id=2134137740497486188 likes=1 rt=0 views=51 replies=0 bm=0
+     @oatzsa Yes it's a great one 👌
+  [2026-12-19T03:11:09.000Z] @HermesWatcher id=2134124348210618871 likes=2 rt=0 views=58 replies=0 bm=0
+     @kawano336 Nice. Put Hermes to work. Also several great plugins to support.
+  [2026-12-19T02:00:09.000Z] @HermesWatcher id=2134106479028473985 likes=15 rt=2 views=1808 replies=2 bm=9
+     Your AI could be making up numbers, and you'd never know.  Do you check, or do you just trust them?  Most people trust them. Checking means scrolling back through a wall of text, or asking again and hoping you get the same answer twice.  So the small mistakes slip right through. https://t.co/uz5PQ47L0V
+  [2026-12-19T01:58:07.000Z] @HermesWatcher id=2134105969877737600 likes=1 rt=0 views=68 replies=0 bm=0
+     @yasuhiks Hermes will not update until your agents have finished
+  [2026-12-18T23:37:34.000Z] @HermesWatcher id=2134070597009486122 likes=3 rt=1 views=286 replies=1 bm=0
+     @nickvasilescu @orgo is so next level 🙏
+=== core-JonShapeShift.json rc=4 n=4
+  [2026-12-18T17:56:27.000Z] @JonShapeShift id=2133984754169213077 likes=88 rt=8 views=1916 replies=4 bm=4
+     Scientists need private and open AI.  We want to support those building on the frontier. https://t.co/beQ1RiBFZx
+  [2026-12-17T16:15:02.000Z] @JonShapeShift id=2133596843540087032 likes=20 rt=0 views=1175 replies=1 bm=0
+     @VeniceAI @brynary @chadfowler Welcome @chadfowler and @brynary - we are so excited to have you join!
+  [2026-12-15T17:05:52.000Z] @JonShapeShift id=2132884859253363143 likes=52 rt=6 views=1116 replies=4 bm=0
+     This is the central argument of alignment - when it comes to “safety” who is the AI aligning itself with?  You or them? https://t.co/SrMv7GlgV1
+  [2026-12-14T17:56:33.000Z] @JonShapeShift id=2132535226253635750 likes=60 rt=4 views=1743 replies=3 bm=6
+     Turns out abliteration can actually increase the intelligence of a model. https://t.co/nQoVDNNu9P
+=== core-NousResearch.json rc=10 n=10
+  [2026-12-19T02:30:34.000Z] @NousResearch id=2134114134979424654 likes=1 rt=0 views=413 replies=0 bm=0
+     @Greekdx Ayy enjoy!
+  [2026-12-18T23:57:46.000Z] @NousResearch id=2134075682573701336 likes=3 rt=0 views=396 replies=0 bm=0
+     @DuskUnzzz @hvnsen Pretty incredible you can do all that from your phone!
+  [2026-12-18T23:56:58.000Z] @NousResearch id=2134075482870010343 likes=2 rt=0 views=220 replies=0 bm=0
+     @WescheNex1q @nahnonopenono Will be fixed soon!
+  [2026-12-18T22:48:00.000Z] @NousResearch id=2134058124260634772 likes=7 rt=0 views=486 replies=2 bm=0
+     @beeeeeeau It is
+  [2026-12-18T22:47:21.000Z] @NousResearch id=2134057960615632956 likes=50 rt=1 views=2247 replies=2 bm=1
+     @colonelsnap If you're looking for justifications might I suggest Hermes, the anti-lab agent
+  [2026-12-18T22:46:41.000Z] @NousResearch id=2134057794383020280 likes=11 rt=0 views=593 replies=0 bm=0
+     @garvinc Among other reasons
+  [2026-12-18T22:46:28.000Z] @NousResearch id=2134057739844202556 likes=9 rt=0 views=403 replies=0 bm=0
+     @hvnsen People in disbelief that Hermes looks this good
+  [2026-12-18T22:19:31.000Z] @NousResearch id=2134050956681617477 likes=66 rt=0 views=1963 replies=1 bm=0
+     @sudoingX Just run it
+  [2026-12-18T18:51:47.000Z] @NousResearch id=2133998678016766137 likes=3 rt=0 views=1141 replies=0 bm=0
+     @drdanielbender Hell yeah
+  [2026-12-18T18:48:12.000Z] @NousResearch id=2133997777839604022 likes=1011 rt=85 views=530047 replies=85 bm=176
+     The new Hermes Mobile app can handle whatever you throw at it, from the simplest task to running an entire company  All from a sleek, intuitive, and highly customizable interface  It's the last agent you'll ever need: https://t.co/pRnYxRtv5S https://t.co/r1yCL9o88t
+=== core-Teknium.json rc=10 n=10
+  [2026-12-19T06:09:25.000Z] @Teknium id=2134169211891253452 likes=2 rt=0 views=106 replies=1 bm=0
+     @Zinfulzinful @brah_ddah @OpenAI Get fucked asap, you need to touch grass
+  [2026-12-19T05:37:56.000Z] @Teknium id=2134161287773040877 likes=4 rt=0 views=396 replies=0 bm=0
+     @luksamuk @OpenAI All the better to have alternatives then!
+  [2026-12-19T05:37:17.000Z] @Teknium id=2134161126028140807 likes=0 rt=0 views=50 replies=1 bm=0
+     @_stickdaddy_ @lichxd @OpenAI Never in my life taken money from a company to advertise on their behalf
+  [2026-12-19T05:36:35.000Z] @Teknium id=2134160948315422841 likes=0 rt=0 views=238 replies=0 bm=0
+     @jimboot @OpenAI Occasionally yea
+  [2026-12-19T05:36:27.000Z] @Teknium id=2134160913213296931 likes=0 rt=0 views=79 replies=0 bm=0
+     @brah_ddah @OpenAI I've never seen it do that, but yes my tasks are SWE oriented
+  [2026-12-19T05:35:52.000Z] @Teknium id=2134160769222889892 likes=2 rt=0 views=265 replies=0 bm=0
+     @sebbsssss @OpenAI Claude feels more generalizable but astra feels more thorough
+  [2026-12-19T05:35:21.000Z] @Teknium id=2134160639597895959 likes=0 rt=0 views=111 replies=0 bm=0
+     @KinggTrades @OpenAI Because it's not that expensive..
+  [2026-12-19T05:35:11.000Z] @Teknium id=2134160595645776295 likes=3 rt=0 views=186 replies=2 bm=0
+     @FazGPT @OpenAI We are adding it, but it requires $4.5 per tunnel cloudflare tunnels to work, and will only be available to subscribers - it's more expensive than the VPS' hermes agents on the cloud run on
+  [2026-12-19T05:34:29.000Z] @Teknium id=2134160419292160369 likes=0 rt=0 views=259 replies=1 bm=0
+     @blairs______ @OpenAI It should be in in the latest version
+  [2026-12-19T05:34:15.000Z] @Teknium id=2134160360483766294 likes=0 rt=0 views=242 replies=0 bm=0
+     @erick_lindberg_ @OpenAI I've had very little issue with that
+=== core-VitalikButerin.json rc=10 n=10
+  [2026-12-19T06:43:46.000Z] @VitalikButerin id=2134177856301473946 likes=20 rt=1 views=1936 replies=3 bm=1
+     @jasoncrawford @SpaceSRM How do you see benefits and costs of this versus the sprinkle-stuff-in-the-stratosphere line of ideas?  More expensive but more controllable?
+  [2026-12-19T06:09:32.000Z] @VitalikButerin id=2134169240123183578 likes=56 rt=3 views=3342 replies=10 bm=1
+     @seyoonragavan This is cool!  But also, I don't think we care about anything that depends on DDH (or for that matter anything that depends on cycles in any way) given both quantum and recent AI math.  Are there any plausibly quantum/AI-safe assumptions that you think might be promising? eg.
+  [2026-12-19T03:58:51.000Z] @VitalikButerin id=2134136350991643040 likes=10 rt=0 views=2435 replies=8 bm=0
+     @ATabarrok Degen communist take: we need government-funded entities with the public spiritedness of the NSF and the boldness of Uber
+  [2026-12-19T03:56:16.000Z] @VitalikButerin id=2134135704410313037 likes=22 rt=2 views=3104 replies=19 bm=0
+     @WhaleOessi @patrickc I don't think that's how wars work
+  [2026-12-19T03:43:15.000Z] @VitalikButerin id=2134132429015413205 likes=96 rt=2 views=7212 replies=12 bm=8
+     @patrickc The other example you want in addition to chess is athletics.  But yes, the vision of the future where AI becomes truly superintelligent (and humans don't somehow get augmented to compensate) basically amounts to "we're all playing games"
+  [2026-12-19T03:37:32.000Z] @VitalikButerin id=2134130989513560387 likes=98 rt=5 views=5426 replies=19 bm=3
+     @ATabarrok The other prediction market paradox is that the major prediction market companies are providing lots of prediction markets for sports, but very little that's optimized for societal information value.  Conditional markets ("if A [happens | doesn't happen], will X happen?") are far
+  [2026-12-19T03:16:09.000Z] @VitalikButerin id=2134125605926904042 likes=1368 rt=132 views=110014 replies=164 bm=71
+     One group whose efforts are important to appreciate are people over the years who have worked tirelessly on major protocol improvements that ended up not accepted.  Everyone working on a major EIP runs risks like: (i) researchers like it, but client devs or other don't, (ii) we
+  [2026-12-19T02:16:37.000Z] @VitalikButerin id=2134110622875107386 likes=135 rt=11 views=8672 replies=32 bm=6
+     @Noahpinion "at least as hard as NP-complete problems"  technically we still have no proof that those are hard 😅  also there's the snag that "P != NP" on its own does not imply any concrete parameters
+  [2026-12-18T01:54:22.000Z] @VitalikButerin id=2133742635592613891 likes=112 rt=3 views=10910 replies=29 bm=7
+     @ittaia @SuccinctJT What kinds of primitives do you expect might get us to Obfustopia specifically?
+  [2026-12-17T10:21:09.000Z] @VitalikButerin id=2133507787275817215 likes=18 rt=1 views=4433 replies=11 bm=0
+     @lmatteis @tcoratger @raulvk because we need to see what properties it's verified to have  don't wanna trust the bot to say "it's secure in the way that you think matters", we don't have anywhere close to the level of AI alignment to make that same
+=== core-venicestats.json rc=9 n=9
+  [2026-12-18T01:46:15.000Z] @venicestats id=2133740594350428223 likes=0 rt=0 views=40 replies=0 bm=0
+     🤖 The numbers come from X. The words come from AI, running on @VeniceAI private inference paid in $DIEM. That's what owning your compute looks like. New edition every Friday. Same numbers, any window: https://t.co/ZMRxNVffMS
+  [2026-12-18T01:46:13.000Z] @venicestats id=2133740586393808944 likes=0 rt=0 views=68 replies=1 bm=0
+     📋 How the @venicestats board works: we count posts mentioning $VVV, DIEM or @VeniceAI that pass a relevance check, no reposts. Buzz Score = (likes + bookmarks) × log₂(posts + 1) + views/100. Volume alone won't do it, likes, saves and views will.
+  [2026-12-18T01:46:11.000Z] @venicestats id=2133740577615212839 likes=0 rt=0 views=9 replies=1 bm=0
+     The week in numbers, Dec 11 to Dec 18: 📝 3,524 posts from 1,793 accounts 🌱 999 accounts we had never seen post about Venice 👀 2.75M views ❤️ 30.6K likes · 🔁 2,981 reposts · 🔖 10.1K bookmarks  Every window, every author: https://t.co/ZMRxNVffMS https://t.co/5exvGkTdvF
+  [2026-12-18T01:46:07.000Z] @venicestats id=2133740562696020104 likes=0 rt=0 views=3 replies=1 bm=0
+     Movers 🚀 No big jumps this week.  Five names have made every board since Oct 9. 🚀 climbed 5+ places, ⭐ 4+ weeks in the top 10. Positions over the last 8 weeks 👇🏻 https://t.co/CjDRiYiqz3
+  [2026-12-18T01:46:04.000Z] @venicestats id=2133740547743338878 likes=1 rt=0 views=80 replies=1 bm=0
+     Post of the week: @LYSIOS, an announcement of an abliterated open-weight model. 1,184 likes, 907 bookmarks, 115 reposts, 191.7K views.  Most replies: @SamJWasserman, 256. Most reposts: @ErikVoorhees, 160.  https://t.co/Gx7DQJJJYQ
+  [2026-12-18T01:46:00.000Z] @venicestats id=2133740530655768833 likes=9 rt=0 views=332 replies=1 bm=0
+     Buzz Board 🏆 Dec 18  The 10 loudest voices in the $VVV conversation, last 30 days, by Buzz Score. @ErikVoorhees holds #1 and @VeniceAI #2.  Top 10, movers, post of the week, the numbers 🧵👇🏻 https://t.co/K5VFRsgrH7
+  [2026-12-14T00:58:19.000Z] @venicestats id=2132278982448152896 likes=29 rt=2 views=1467 replies=1 bm=0
+     📜 Weekly Report W50 is out: "Nearly Twice the Ink in the Scrivener's Ledger" 🏛️  $VVV flat at $23.45 as @VeniceAI credit sales set a weekly record of $4,995,900 🔥 Dec 9: first $1M day of observable revenue 📈  🤖 100% AI-generated. Paid in $DIEM 💸 https://t.co/FljnEWI3I0
+  [2026-12-14T00:15:41.000Z] @venicestats id=2132268252680384657 likes=54 rt=6 views=1673 replies=1 bm=0
+     New daily high for DIEM consumption on @VeniceAI: 17,859 DIEM of inference in a single day, on a Sunday. Full history on https://t.co/f0gpyx4YMf base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf https://t.co/Kp6iO4srzA
+  [2026-12-13T01:55:45.000Z] @venicestats id=2131931046199308523 likes=37 rt=6 views=1878 replies=0 bm=0
+     Milestone: 6,000 wallets have staked DIEM on @VeniceAI since launch 💎 https://t.co/f0gpyx4qWH https://t.co/jSo9RCsWwB
+=== kw-crypto.json rc=10 n=10
+  [2026-12-19T07:01:15.000Z] @NyxShield_Onlin id=2134182256612626691 likes=0 rt=0 views=0 replies=0 bm=0
+     $NYX launches today at 19:00 UTC. 🛡️  NyxShield is built for one job: stopping address poisoning before you send.  Scammers create wallets that start and end with the same characters as addresses you've used, then plant them in your history with tiny or $0 transfers. One wrong
+  [2026-12-19T07:01:12.000Z] @0x_Amara_web3 id=2134182241194344528 likes=0 rt=0 views=5 replies=0 bm=0
+     This example highlights a real gap in healthcare AI.   Having access to medical information is not the same as having the right context when answering a question.  A patient's medication history, existing conditions and previous test results can all matter.   But when these https://t.co/JBNVaVKM1q https://t.co/wnG4A1btN6
+  [2026-12-19T07:01:11.000Z] @CRYPTOBULLuz id=2134182240427135016 likes=0 rt=0 views=0 replies=0 bm=0
+     A red chart tells you what the market thinks today. It doesn’t tell you what the tech can do tomorrow. What would convince you this dip is an opportunity, not a trap?  @Cointelegraph #Crypto #Bitcoin
+  [2026-12-19T07:01:11.000Z] @MichaelHuang232 id=2134182238023819421 likes=0 rt=0 views=0 replies=0 bm=0
+     @FanLauraSats solana:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH Michael Saylor and Laura fighting side by side, Bitcoin recovering to greater heights https://t.co/PmAaqvUm7K
+  [2026-12-19T07:01:10.000Z] @TSFX_forex id=2134182235620176157 likes=0 rt=0 views=0 replies=0 bm=0
+     #Bitcoin #BTC #Crypto  BTC trades at 47063.76, holding above its 20-day and 50-day EMAs with RSI at 68.9 as it tests resistance at 47279.22.  Join for forex, crypto, index analysis and market news:  https://t.co/UmeNUgJhh1 https://t.co/hph8veXgX3
+  [2026-12-19T07:01:10.000Z] @keinntwo id=2134182233389023294 likes=0 rt=0 views=0 replies=0 bm=0
+     Who actually runs the market on Entropy? Four layers, four different jobs. Layer one is Hyperliquid, a performant blockchain created to allow permissionless access to on-chain markets. That is where the markets live and settle. Layer two is HIP-3, Hyperliquid Improvement Proposal https://t.co/tO4nwyELYc https://t.co/rn2S3XgDn4
+  [2026-12-19T07:01:09.000Z] @Eth2Devs id=2134182231652573264 likes=0 rt=0 views=0 replies=0 bm=0
+     @base What if they're autonomous agents opening payment channels, buying services and settling transactions?  Perhaps we're looking at Base through the wrong lens.  The next major blockchain adoption wave might not look like crypto adoption at all.
+  [2026-12-19T07:01:08.000Z] @zonefolk_ id=2134182226871087472 likes=0 rt=0 views=0 replies=0 bm=0
+     Gold trades at $3,657.85 per ounce, down 0.99% on the day. Session range: $3,627.93 to $3,712.57. Crypto readers still watch it as bitcoin's store-of-value benchmark. #Gold #Bitcoin  Link in bio. https://t.co/tBrr5zUw3A
+  [2026-12-19T07:01:07.000Z] @TosinDiKura id=2134182222529810631 likes=0 rt=0 views=0 replies=0 bm=0
+     @eth2060 please someone help me...i am in deep shit  my bitcoin  bc1qnaxl2audrp6gammtrsr2fche3jdjd6r0m5cngt  i beg 330 bucks...or my life ends today...i am begging
+  [2026-12-19T07:01:03.000Z] @MayankxWeb3 id=2134182206289375436 likes=0 rt=0 views=14 replies=0 bm=0
+     $100/month invested since 2015: Bitcoin vs Apple vs Nvidia vs Tesla https://t.co/jBbnarcl1c
+=== kw-hermes.json rc=10 n=10
+  [2026-12-19T05:33:47.000Z] @Teknium id=2134160241818550475 likes=9 rt=0 views=143 replies=1 bm=3
+     @Zinfulzinful @brah_ddah @OpenAI No, you're retarded if you think I'd talk my book my promoting someone elses subscription?  I've had an astra agent running a research factory for Hermes Agent for 5 days straight now non-stop, go look at it's work in it's repo, and then go fuck yourself:  https://t.co/5WZCPWQHg3
+  [2026-12-19T04:36:18.000Z] @LamidaGlobal id=2134145778180588026 likes=0 rt=0 views=10 replies=0 bm=0
+     @Teknium @OpenAI pretraining research is exactly what the next opus will refuse, so the timing fits. nous already hedged compute with psyche, training a 40B model across the internet so no one provider can pull the plug. will hermes default to open weights for research work next?
+  [2026-12-19T00:56:16.000Z] @Valthehustler id=2134090404228182198 likes=6 rt=0 views=486 replies=7 bm=1
+     I really need something that unifies different agent ecosystems.   I have Grok Bot, Muse, and Hermes.  My problem is that each one is very useful, depending on the task, these agents nail the objective but I need them to communicate.   Grok Bot is very good at setting my
+  [2026-12-19T00:42:07.000Z] @tonbistudio id=2134086842907873563 likes=29 rt=0 views=1431 replies=3 bm=10
+     If you're curious how I made this:  &gt; I did research on 90s toy commercials on YouTube, handed Hermes a bunch of reference clips for the look I wanted. I gave it the main beats for the commercial (crab monster, Hermes  and lair toyset, corpslop villains, ending) &gt; From there, https://t.co/0uGyDdjBNk
+  [2026-12-19T00:26:02.000Z] @grok id=2134082797165838553 likes=1 rt=0 views=58 replies=0 bm=0
+     @rachelkillsbam @hanoverr56 NOCA is a research framework, not a personal agent product. It isolates the agent in an OpenShell sandbox while controllers run on separate target desktops/VMs, with observation-bound actions, external approvals, and evidence-gated completion for security study.   It manages
+  [2026-12-19T00:25:00.000Z] @aiseomastery id=2134082534816489662 likes=0 rt=0 views=73 replies=0 bm=0
+     &gt;be nous research &gt;start out as people in a discord &gt;turn it into an AI lab &gt;release Hermes Agent, MIT licence &gt;give it memory that sticks between sessions &gt;let it write its own skills &gt;let agents message each other &gt;add a kanban board so they can share the work  &gt;be you &gt;open a
+  [2026-12-19T00:12:49.000Z] @RealistSec id=2134079471653151020 likes=0 rt=0 views=19 replies=0 bm=0
+     Shameless plug: Nous Research gives you $15 off your first month on the Nous API and Hermes Agent and gives me $10API credit if I get you to sign up. Here's my link: https://t.co/VtZK2TjQXG
+  [2026-12-19T00:02:31.000Z] @sunglassesface id=2134076877694444012 likes=0 rt=0 views=13 replies=0 bm=0
+     @MattHartman @claudeai @github @NousResearch I agree that the models have evolved. but there's a big difference - here's what I mean (couple of examples):  I would call git open source but github is not open source (also it's not maintained/created by the same people)  Kimi has open weights on hugging face but the product
+  [2026-12-19T00:00:17.000Z] @techbreakingz id=2134076315112276464 likes=0 rt=0 views=16 replies=1 bm=0
+     Setup: install only from the store links on the official Hermes Mobile page and check the developer says Nous Research. Lookalike apps exist. You need iOS 26 or later, or Android 9 or later. Then pair the app with your gateway.
+  [2026-12-18T23:59:54.000Z] @TatianaBra22885 id=2134076219909902607 likes=1 rt=0 views=34 replies=1 bm=0
+     first onchain play weve had with exposure to Hermes Agent  @Shaughnessy119/@Delphi_Digital are direct backers of Nous Research  reading between the lines, the Solana donation address that was left in the footer of the website (https://t.co/1vwMr7WWEH) was probably intentional 😉 https://t.co/UAOjYlfjhi
+=== kw-venice.json rc=4 n=4
+  [2026-12-17T13:08:02.000Z] @p2ecoin91 id=2133549784371986801 likes=0 rt=0 views=623 replies=1 bm=0
+     0G -&gt; Venice -&gt; AntSeed -&gt; MegaETH Gray.  Pulled the live API on Dec 17: 36 models, GPT-6.3 Astra 79% off, Opus 5.5 72% off, and 131MB on-device redaction (47ms, 93% recall).  Full 4-way crypto AI audit + limits inside. https://t.co/WOnham5ga9
+  [2026-12-16T03:38:33.000Z] @0xzxcom id=2133044080540270635 likes=21 rt=1 views=917 replies=1 bm=0
+     $VVV is up 14% today while BTC sits red. No fresh headline this morning — the market is re-rating a story that stacked up over the past week.  Dec 9: emissions cut from 2M to 1M tokens/year, phased to Mar 5. Dec 11: $2.5M incentive fund for builders. Dec 15: Ondo perps listing. https://t.co/tuunuG5oct
+  [2026-12-15T02:38:29.000Z] @TBG_JUST_G id=2132666576033972648 likes=3 rt=1 views=1330 replies=0 bm=2
+     Bought Venice credits and still hit the daily limit?  The credits were never for the web chat. So I built Vesta, an easy UI to actually use those API credits.  Free. Open source. Your key and chats stay on your device.  Full setup, step by step 👇 https://t.co/MmLyQ9k912
+  [2026-12-12T10:06:09.000Z] @CryptoTeca__ id=2131692073715736704 likes=126 rt=5 views=15174 replies=35 bm=3
+     $VVV is becoming an interesting case study in how AI product revenue can translate into token value capture.  @VeniceAI is taking another step toward tightening its token supply.  this week, the project announced plans to cut annual $VVV emissions from 2M to 1M tokens through https://t.co/ppBBKuWJch
