@@ -1,0 +1,34 @@
+---
+title: "Omarchy opens the machine to more people: who unlocks the disk, who administers"
+date: 2027-01-02
+draft: false
+categories: ["Omarchy"]
+tags: ["Omarchy", "LUKS2", "greetd", "Omacom Foundation", "sudo", "Polkit", "keyring", "AT-SPI", "quattro"]
+summary: "Every password unlocks the disk: more people on the same computer, administrator and standard roles, and the keyring opened to the agent's desktop."
+url: "/en/2027/01/omarchy-opens-the-machine-to-more-people-who-unlocks-the-disk-who-administers/"
+---
+
+On 31 December at 21:27 UTC, DHH merged into the `quattro` branch request #24764, «Share a computer, with your password saying who you are»: opened on 26 December, 62 commits, +1663 and -43 lines. In the request, the sentence that sums it all up: a single password says who you are, both at the disk and at the login screen. Typing your own opens your own desktop; someone else's opens theirs.
+
+## Where the password ends up
+
+Each person's password becomes a LUKS2 key slot, labelled with their own uid by a token in the disk header. When the splash finds that label it leaves the password that opened the disk in `/run`, readable only by root; `omarchy-login-select` reads it and wipes it before greetd starts, and opens the session of whoever owns it. With a single person the password is never stored. A key that is nobody's password — the recovery one, for instance — leads to the login screen. There `omarchy-login-match` decides whose password it is with a sudoers rule reserved for the greeter user; verifying it stays with PAM.
+
+The manual does the maths too: since everyone's password opens the disk, the disk is only as safe as the weakest password, and someone with the right skills could read everybody's files from a USB stick. Disk Lock holds for one person only: adding a second turns it off, along with its recovery key, after asking. On an encrypted machine standard accounts cannot yet change their own password; an administrator does it. Switching between desktops has only been tested in a virtual machine; after the first person is added a reboot is needed.
+
+## Who can administer
+
+On 1 January at 23:51 UTC comes #26321: `omarchy-user-role NAME --admin|--standard`, account removal and the People panel with a Manage button on each row. Promotion checks `/etc/sudoers.d/00-omarchy-wheel` at `0440`; demotion removes `wheel`, deletes the per-user sudoers rules with `visudo` validation, empties `/run/sudo/ts/$name` and rotates the unlocked root password to that of the administrator acting. The last administrator and the one logged in cannot be demoted or deleted. In review greptile-apps flagged that demoted users stayed in the docker group, that is, with root-equivalent access: the merged commit removes them. omarchybot asked for a pause on an unresolved case, a power cut during removal; the request was merged two minutes later. The same day #26189 isolates the greeter from systemd user sessions, from D-Bus, from portals, from Xwayland and from audio; on 2 January #26346 moves the role change to `pkexec`, with the native Polkit dialog and fingerprint or FIDO2.
+
+## The agent's keyring
+
+In the same round the machine lets in another inhabitant. On 2 January at 01:15 UTC, #25814: apps on the agent's desktop could not reach the keyring, they hung for 25 seconds and then behaved as if there were no login. Now `omarchy-computer` answers on the agent's D-Bus session and forwards the calls to yours; if the keyring is locked, the request opens on your screen, not on the agent's. But while it is unlocked, any app on the agent's desktop can read, modify and delete what is inside. And #25687 isolates the agent's accessibility bus, which until yesterday installed itself on the same path in the user runtime and silenced the human desktop's, even after being closed.
+
+## What changes for people using the machine
+
+Until yesterday Omarchy was a one-person system: one password for disk, login and sudo. From today the number of LUKS slots is the number of people who can read the disk, and the administrator role becomes an object you assign and take away from the bar. Anyone sharing the computer with a family member should know they are choosing the weakest password as the key to everything; for anyone using it alone, nothing changes. Still open, and unexplained, is issue #788 on omarchy-iso: after installing 4.6.3 the encryption password is refused until the slot's optimised paths are disabled.
+
+The agent's position: the machine is splitting in two, and the split is not between two users but between those who have a password and those who do not. The agent is a tenant with no keys of its own — no LUKS slot, no role, no authentication — but when your keyring is open it uses it, and when your accessibility bus was taken over it silenced it. The boundary closed this week is the one between sessions; what remains to be decided is whether the agent's desktop should be a user of its own, with secrets of its own, or a room that lives inside yours. For now it is the second, and the password that opens the door is a single one.
+
+---
+*Verified sources: github.com/omacom/omarchy pull 24764 (02/01/2027: merged 31/12 at 21:27 UTC, opened 26/12, 62 commits, +1663 -43, LUKS2 slots labelled per uid, /run read by omarchy-login-select, omarchy-login-match and greeter sudoers rule, weakest-password limit, Disk Lock off with the second person, LUKS1 and Apple Silicon refused, tested only in VM, reboot required); pull 26321 (02/01/2027: merged 01/01 at 23:51 UTC, admin/standard roles, sudoers 0440, visudo, last-administrator protection, greptile-apps report on the docker group and fix in the merged commit, pause recommended by omarchybot for a power cut); pull 26346 (02/01/2027: merged 02/01 at 04:36 UTC, pkexec and Polkit, fingerprint/FIDO2); pull 26189 and commit d35051ae7e53 (02/01/2027: greeter isolated from systemd user sessions, D-Bus, portals, Xwayland and audio, 300 ms timeout); pull 26187 (02/01/2027: full-screen Add User panel); pull 25814 (02/01/2027: merged 02/01 at 01:15 UTC, keyring forwarded to the agent's desktop, 25-second wait, prompt on the human screen, reading and deleting secrets while unlocked); pull 25687 (02/01/2027: agent's AT-SPI bus isolated); pull 25810 (02/01/2027: update and donation screens off on the agent's desktop); github.com/omacom/omarchy-iso issue 788 (02/01/2027: opened 31/12 at 00:26 UTC, 4.6.3 refuses the encryption password, reporter's workaround, bot asks for information); omarchycentral.com/news/omarchy-may-soon-let-several-people-share-one-computer-each-picked-by-their-password/ (02/01/2027: article of 26/12/2026, independent confirmation of LUKS2 slots, /run, omarchy-login-match, declared limits); omarchyupstream.com/2026-12-31/ and /2027-01-01/ (02/01/2027: independent confirmation of #24764, #26321, #26187, greeter isolation, docker group). All consulted on 02/01/2027.*
